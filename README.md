@@ -1,0 +1,1 @@
+clone deste projeto: https://github.com/echer/Minera-o-de-Texto-e-An-lise-de-Redes-com-IA-26E4_3-.git
