@@ -1,0 +1,22 @@
+﻿id_amostra,entidade_original,tipo_entidade,contexto_funcao,evidencia_textual,rodada,nome_canonico,decisao_dicionario
+12,Google Play,Organização,Loja/plataforma de distribuição de aplicativos,"apps do Google Play; confira a lista Conforme revelou a Kaspersky, com o malware Fleckpe,",R1,Google Play,Excluir da rede de organizações
+13,Google Cloud,Organização,Unidade do Google na qual Young foi vice-presidente,"Google Cloud da Alphabet por sete anos. Enquanto estava no Google, trabalhou na co",R1,Google Cloud,Excluir da rede de organizações
+13,YouTube,Organização,Plataforma citada entre os produtos de infraestrutura,YouTube. O engenheiro se desligou oficialmente no início de junho. As recente,R1,YouTube,Excluir da rede de organizações
+33,Diário Oficial da União,Organização,Publicação oficial em que a portaria foi publicada,Diário Oficial da União na noite de segunda-feira (22) e tem validade de 180 dias. A portaria,R1,Diário Oficial da União,Excluir da rede de organizações
+51,Instagram,Organização,Plataforma de rede social mencionada,"Instagram e Snapchat, o público presta mais atenção a celebridades, influenciad",R1,Instagram,Excluir da rede de organizações
+51,Snapchat,Organização,Plataforma de rede social mencionada,"Snapchat, o público presta mais atenção a celebridades, influenciadores e pers",R1,Snapchat,Excluir da rede de organizações
+51,TikTok,Organização,Plataforma de rede social analisada na pesquisa,"TikTok, revela pesquisa O número de pessoas em todo o mundo que inicialmente",R1,TikTok,Excluir da rede de organizações
+60,Minecraft,Organização,Jogo/plataforma de videogame mencionado como ambiente do bot,Minecraft e surpreende pesquisadores; entenda Leia mais: O ChatGPT é uma ferram,R1,Minecraft,Excluir da rede de organizações
+64,Twitter,Organização,Plataforma na qual imagens foram comparadas/compartilhadas,"Twitter comparou imagens de satélites capturadas entre os dias 05 e 06, mostr",R1,Twitter,Excluir da rede de organizações
+73,Diário Oficial da União,Organização,Publicação oficial em que a MP foi publicada,Diário Oficial da União e terá de ser aprovada pelo Congresso Nacional em 120 dias para não p,R1,Diário Oficial da União,Excluir da rede de organizações
+13,Google Cloud,Organização,Unidade/serviço empresarial de nuvem do Google,vice-presidente de engenharia do Google Cloud,R2,Google Cloud,Excluir da rede de organizações
+13,YouTube,Organização,Plataforma citada entre os produtos cuja infraestrutura foi desenvolvida,anúncios e YouTube,R2,YouTube,Excluir da rede de organizações
+30,Ishtar,Pessoa,Deusa histórica representada em fragmento de monumento,a deusa Ishtar dentro de um símbolo de estrela,R2,Ishtar,Excluir do conjunto de pessoas
+30,Adad-Nirari III,Pessoa,Rei assírio associado ao palácio descoberto em Nimrud,um rei assirio conhecido como Adad-Nirari III,R2,Adad-Nirari III,Excluir do conjunto de pessoas
+33,Diário Oficial da União,Organização,Veículo oficial em que a portaria foi publicada,publicada numa edição extra do Diário Oficial da União,R2,Diário Oficial da União,Excluir da rede de organizações
+51,TikTok,Organização,Plataforma de rede social analisada na pesquisa,principalmente o TikTok,R2,TikTok,Excluir da rede de organizações
+51,Instagram,Organização,Plataforma de rede social citada na pesquisa,"TikTok, Instagram e Snapchat",R2,Instagram,Excluir da rede de organizações
+51,Snapchat,Organização,Plataforma de rede social citada na pesquisa,Instagram e Snapchat,R2,Snapchat,Excluir da rede de organizações
+56,Disney World,Organização,Parque/complexo empresarial citado como grande empregador,A Disney World é o maior empregador,R2,Disney World,Excluir da rede de organizações
+73,Diário Oficial da União,Organização,Publicação oficial em que a medida provisória foi publicada,publicada em edição extra do Diário Oficial da União,R2,Diário Oficial da União,Excluir da rede de organizações
+74,Twitter,Organização,Plataforma em que Ricky Gervais compartilhou seu relato,compartilhou no Twitter sua experiência,R2,Twitter,Excluir da rede de organizações

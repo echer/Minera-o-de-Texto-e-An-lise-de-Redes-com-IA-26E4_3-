@@ -1,0 +1,58 @@
+﻿id_amostra,total_entidades,entidades_canonicas
+2,20,Organização: Abin | Organização: Agência Brasília de Inteligência | Organização: CPI Mista dos Atos Golpistas | Organização: CPI dos Atos Golpistas | Organização: CPMI do 8 de Janeiro | Organização: Congresso Nacional | Organização: Gabinete de Segurança Institucional | Organização: Palácio do Planalto | Organização: Supremo Tribunal Federal | Organização: União Brasil | Pessoa: Arthur Maia | Pessoa: Flávio Dino | Pessoa: G. Dias | Pessoa: Jair Bolsonaro | Pessoa: Jean Lawand Júnior | Pessoa: Lawand | Pessoa: Marco Edson Gonçalves Dias | Pessoa: Mauro Cid | Pessoa: Randolfe Rodrigues | Pessoa: Saulo Moura da Cunha
+3,3,Organização: Ministério da Saúde | Organização: Prefeitura do Rio de Janeiro | Pessoa: Daniel Soranz
+4,2,Organização: Ministério da Saúde | Pessoa: Nísia Trindade
+6,5,Organização: União (ente federativo) | Pessoa: Alexandre de Moraes | Pessoa: André Mendonça | Pessoa: Edson Fachin | Pessoa: Nunes Marques
+8,3,Organização: Associação Brasileira de Defesa do Consumidor | Organização: Organização Mundial da Saúde | Organização: Proteste
+9,11,Organização: Exército | Organização: Exército Brasileiro | Organização: Gabinete de Segurança Institucional | Organização: Ministério da Defesa | Organização: Partido dos Trabalhadores | Pessoa: Gonçalves Dias | Pessoa: José Múcio | Pessoa: Luiz Inácio Lula da Silva | Pessoa: Marcos Antônio Amaro dos Santos | Pessoa: Ricardo Cappelli | Pessoa: Tomás Paiva
+10,5,Organização: Agência Nacional de Transportes Aquaviários | Organização: Movimento Democrático Brasileiro | Pessoa: Fernando Fialho | Pessoa: Juscelino Filho | Pessoa: Roseana Sarney
+11,4,Organização: Organização Mundial da Saúde | Organização: Pfizer | Organização: Prefeitura | Organização: Prefeitura de São Paulo
+12,3,Organização: Google | Organização: Kaspersky | Pessoa: Dmitry Kalinin
+13,4,Organização: Alphabet | Organização: Google | Organização: Snap | Pessoa: Young
+14,2,Organização: Universidade Norueguesa de Ciência e Tecnologia | Pessoa: Frode Stenseng
+15,2,Organização: Instituto Adolfo Lutz | Pessoa: Julio Croda
+16,1,Organização: Universidade Yale
+17,4,Pessoa: Diahnne Abbott | Pessoa: Grace Hightower | Pessoa: Robert De Niro | Pessoa: Toukie Smith
+18,4,Organização: Instituto SETI | Organização: Smith College | Organização: Universidade de Washington | Organização: Universidade de Yale
+19,7,Organização: Congresso Nacional | Organização: Procuradoria-Geral da República | Organização: Supremo Tribunal Federal | Pessoa: Alexandre de Moraes | Pessoa: Cármen Lúcia | Pessoa: Dias Toffoli | Pessoa: Edson Fachin
+20,9,Organização: Movimento Democrático Brasileiro | Organização: Partido Liberal | Organização: Partido dos Trabalhadores | Pessoa: Antonio Carlos Rodrigues | Pessoa: Dilma Rousseff | Pessoa: Jair Bolsonaro | Pessoa: Marta Suplicy | Pessoa: Ricardo Nunes | Pessoa: Ricardo Salles
+21,1,Organização: Decathlon
+22,7,Organização: Google | Organização: Governo do Canadá | Organização: Meta | Organização: News Media Alliance | Organização: Parlamento canadense | Pessoa: Danielle Coffey | Pessoa: Pablo Rodriguez
+24,5,Organização: Amazon | Organização: Clubhouse | Organização: LinkedIn | Organização: Meta | Pessoa: Ryan Roslansky
+25,1,Organização: NASA
+29,7,Organização: Centro de Intervenções e Cirurgia Cerebrovascular do Hospital Infantil de Boston | Organização: Escola de Medicina de Harvard | Organização: Harvard | Organização: Hospital Infantil de Boston | Pessoa: Darren Orbach | Pessoa: Denver Coleman | Pessoa: Kenyatta Coleman
+30,1,Organização: Estado Islâmico
+31,5,Organização: Partido dos Trabalhadores | Organização: Polícia Rodoviária Federal | Pessoa: Rogério Carvalho | Pessoa: Silvinei Vasques | Pessoa: coronel Cid
+32,18,Organização: Câmara dos Deputados | Organização: Departamento Intersindical de Assessoria Parlamentar | Organização: Ministério da Integração e do Desenvolvimento Regional | Organização: Ministério das Comunicações | Organização: Ministério do Turismo | Organização: Movimento Democrático Brasileiro | Organização: Partido Comunista do Brasil | Organização: Partido Democrático Trabalhista | Organização: Partido Social Democrático | Organização: Partido Socialismo e Liberdade | Organização: Partido Socialista Brasileiro | Organização: Partido dos Trabalhadores | Organização: Rede | Organização: União Brasil | Pessoa: Daniela Carneiro | Pessoa: Juscelino Filho | Pessoa: Luiz Inácio Lula da Silva | Pessoa: Waldez Góes
+33,7,Organização: Ministério da Agricultura e Pecuária | Organização: Ministério da Saúde | Organização: Ministério do Meio Ambiente e Mudança do Clima | Organização: Organização Mundial de Saúde Animal | Pessoa: Carlos Fávaro | Pessoa: Marina Silva | Pessoa: Nísia Trindade
+34,8,Organização: Câmara dos Deputados | Organização: Operação Hefesto | Organização: Polícia Federal | Organização: Supremo Tribunal Federal | Pessoa: Arthur Lira | Pessoa: Luciano Cavalcante | Pessoa: Luiz Inácio Lula da Silva | Pessoa: Renan Calheiros
+38,5,Organização: TV Brasil | Organização: Tribunal Superior Eleitoral | Pessoa: Braga Netto | Pessoa: Cármen Lúcia | Pessoa: Jair Bolsonaro
+40,3,Organização: Instituto Butantan | Organização: Ministério da Saúde | Pessoa: Nísia Trindade
+41,1,Organização: Associação Nacional dos Fabricantes de Veículos Automotores
+42,4,Organização: Fundação Oswaldo Cruz | Organização: Ministério da Saúde | Pessoa: Luiz Artur Caldeira | Pessoa: Marcelo Gomes
+44,4,Organização: American Heart Association | Organização: American Stroke Association | Organização: Duke University Medical Center | Pessoa: Nada El Husseini
+46,8,Organização: Genial/Quaest | Organização: Quaest | Organização: Tribunal Superior Eleitoral | Pessoa: Jair Bolsonaro | Pessoa: Luiz Inácio Lula da Silva | Pessoa: Michele Bolsonaro | Pessoa: Romeu Zema | Pessoa: Tarcísio de Freitas
+47,5,Organização: Partido dos Trabalhadores | Organização: Serasa | Organização: Stellantis | Pessoa: Jair Bolsonaro | Pessoa: Luiz Inácio Lula da Silva
+48,2,Organização: Organização Mundial da Saúde | Organização: Organização das Nações Unidas
+49,21,Organização: Movimento Democrático Brasileiro | Organização: Partido Democrático Trabalhista | Organização: Partido Liberal | Organização: Partido Social Democrático | Organização: Partido Socialista Brasileiro | Organização: Partido da Social Democracia Brasileira | Organização: Partido dos Trabalhadores | Organização: Rede | Organização: Rede Sustentabilidade | Organização: Republicanos | Organização: Senado Federal | Organização: União Brasil | Pessoa: André Mendonça | Pessoa: Carlos Portinho | Pessoa: Ciro Nogueira | Pessoa: Cristiano Zanin | Pessoa: Luiz Inácio Lula da Silva | Pessoa: Mecias de Jesus | Pessoa: Plínio Valério | Pessoa: Sergio Moro | Pessoa: Zanin
+52,6,Organização: Agência Internacional de Energia Atômica | Organização: OpenAI | Organização: Organização das Nações Unidas | Pessoa: Greg Brockman | Pessoa: Ilya Sutskever | Pessoa: Sam Altman
+53,1,Organização: NASA
+55,3,Organização: Assembleia Mundial da Saúde | Organização: Organização Mundial da Saúde | Pessoa: Tedros Adhanom Ghebreyesus
+56,3,Organização: Disney | Pessoa: Bob Iger | Pessoa: Ron DeSantis
+58,10,Organização: Governo do Distrito Federal | Organização: Ministério da Justiça | Organização: Partido dos Trabalhadores | Organização: Polícia Federal | Organização: Polícia Rodoviária Federal | Organização: Supremo Tribunal Federal | Pessoa: Alexandre de Moraes | Pessoa: Anderson Torres | Pessoa: Flávio Reis | Pessoa: Luiz Inácio Lula da Silva
+59,3,Organização: Organização Mundial da Saúde | Pessoa: Michael Ryan | Pessoa: Tedros Adhanom Ghebreyesus
+60,2,Organização: OpenAI | Pessoa: Linxi “Jim” Fan
+61,2,Organização: Ministério dos Direitos Humanos e da Cidadania | Pessoa: Alexandre da Silva
+62,8,Organização: Câmara dos Deputados | Organização: Justiça Federal | Organização: Partido Progressistas | Organização: Polícia Federal | Organização: Progressistas | Pessoa: Arthur Lira | Pessoa: Benedito de Lira | Pessoa: Luciano Ferreira Cavalcante
+63,3,Organização: Fundação Nacional dos Povos Indígenas | Organização: O Estado de S. Paulo | Pessoa: Herivaneo Vieira de Oliveira
+64,4,Organização: NASA | Organização: Organização das Nações Unidas | Pessoa: Antonio Guterres | Pessoa: Iban Ameztoy
+65,5,Organização: 99 | Organização: Amasp | Organização: Associação de Motoristas de Aplicativos de São Paulo | Organização: Uber | Pessoa: Eduardo Lima de Souza
+66,3,Organização: Agência Nacional de Vigilância Sanitária | Organização: Anvisa | Organização: Associação Brasileira de Redes de Farmácias e Drogarias
+67,5,Organização: Justiça Federal | Organização: Ministério Público Federal | Organização: Operação Lava Jato | Organização: Tribunal Regional Federal da 4ª Região | Pessoa: Eduardo Appio
+68,7,Organização: Agência Europeia de Medicamentos | Organização: Anvisa | Organização: Food and Drug Administration | Organização: GSK | Organização: Moderna | Organização: Pfizer | Pessoa: Peter Marks
+69,2,Organização: Fundação Oswaldo Cruz | Pessoa: Marcelo Gomes
+70,7,Organização: CTAI | Organização: Câmara Técnica de Assessoramento em Imunização | Organização: Ministério da Saúde | Organização: Organização Mundial da Saúde | Organização: PNI | Organização: Programa Nacional de Imunizações | Organização: Sociedade Brasileira de Imunizações
+71,2,Pessoa: Michael Meaney | Pessoa: Moshe Szyf
+72,15,Organização: Câmara dos Vereadores | Organização: Partido Liberal | Organização: Partido Podemos | Organização: Partido Social Liberal | Organização: Podemos | Organização: Segunda Turma do STF | Organização: Segunda Turma do Supremo Tribunal Federal | Organização: Supremo Tribunal Federal | Organização: Tribunal Superior Eleitoral | Pessoa: Ari Vequi | Pessoa: Deltan Dallagnol | Pessoa: Fernando Francischini | Pessoa: Luciano Hang | Pessoa: Nunes Marques | Pessoa: Valdevan Noventa
+73,5,"Organização: Congresso Nacional | Organização: Ministério da Fazenda | Organização: Ministério do Desenvolvimento, Indústria, Comércio e Serviços | Pessoa: Geraldo Alckmin | Pessoa: Luiz Inácio Lula da Silva"
+74,1,Pessoa: Ricky Gervais

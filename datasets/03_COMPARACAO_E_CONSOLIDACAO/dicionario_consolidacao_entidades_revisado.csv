@@ -1,0 +1,265 @@
+﻿tipo_entidade_original,nome_original,nome_canonico_revisado,decisao_revisada,justificativa_revisada,ocorrencias_rodada1,ocorrencias_rodada2,ids_amostra
+Organização,EMA,Agência Europeia de Medicamentos,Consolidar,Variação/sigla institucional suficientemente clara no contexto da amostra.,0,1,68
+Organização,AIEA,Agência Internacional de Energia Atômica,Consolidar,Variação/sigla institucional suficientemente clara no contexto da amostra.,0,1,52
+Organização,Antaq,Agência Nacional de Transportes Aquaviários,Consolidar,Variação/sigla institucional suficientemente clara no contexto da amostra.,0,1,10
+Organização,amazon,Amazon,Consolidar,Variação/sigla institucional suficientemente clara no contexto da amostra.,0,1,24
+Organização,Abrafarma,Associação Brasileira de Redes de Farmácias e Drogarias,Consolidar,Variação/sigla institucional suficientemente clara no contexto da amostra.,0,1,66
+Organização,Anfavea,Associação Nacional dos Fabricantes de Veículos Automotores,Consolidar,Variação/sigla institucional suficientemente clara no contexto da amostra.,0,1,41
+Organização,Diap,Departamento Intersindical de Assessoria Parlamentar,Consolidar,Variação/sigla institucional suficientemente clara no contexto da amostra.,0,1,32
+Organização,FDA,Food and Drug Administration,Consolidar,Variação/sigla institucional suficientemente clara no contexto da amostra.,0,1,68
+Organização,Funai,Fundação Nacional dos Povos Indígenas,Consolidar,Variação/sigla institucional suficientemente clara no contexto da amostra.,0,1,63
+Organização,Fiocruz,Fundação Oswaldo Cruz,Consolidar,Variação/sigla institucional suficientemente clara no contexto da amostra.,0,2,42;69
+Organização,GSI,Gabinete de Segurança Institucional,Consolidar,Variação/sigla institucional suficientemente clara no contexto da amostra.,0,2,2;9
+Organização,MDB,Movimento Democrático Brasileiro,Consolidar,Variação/sigla institucional suficientemente clara no contexto da amostra.,0,4,10;20;32;49
+Organização,OMS,Organização Mundial da Saúde,Consolidar,Variação/sigla institucional suficientemente clara no contexto da amostra.,0,5,11;48;55;59;70
+Organização,Organização Mundial de Saúde,Organização Mundial da Saúde,Consolidar,Variação/sigla institucional suficientemente clara no contexto da amostra.,0,1,59
+Organização,ONU,Organização das Nações Unidas,Consolidar,Variação/sigla institucional suficientemente clara no contexto da amostra.,0,3,48;52;64
+Organização,PCdoB,Partido Comunista do Brasil,Consolidar,Variação/sigla institucional suficientemente clara no contexto da amostra.,0,1,32
+Organização,PDT,Partido Democrático Trabalhista,Consolidar,Variação/sigla institucional suficientemente clara no contexto da amostra.,0,2,32;49
+Organização,PL,Partido Liberal,Consolidar,Variação/sigla institucional suficientemente clara no contexto da amostra.,0,2,20;49
+Organização,PSD,Partido Social Democrático,Consolidar,Variação/sigla institucional suficientemente clara no contexto da amostra.,0,2,32;49
+Organização,PSOL,Partido Socialismo e Liberdade,Consolidar,Variação/sigla institucional suficientemente clara no contexto da amostra.,0,1,32
+Organização,PSB,Partido Socialista Brasileiro,Consolidar,Variação/sigla institucional suficientemente clara no contexto da amostra.,0,2,32;49
+Organização,PSDB,Partido da Social Democracia Brasileira,Consolidar,Variação/sigla institucional suficientemente clara no contexto da amostra.,0,1,49
+Organização,PT,Partido dos Trabalhadores,Consolidar,Variação/sigla institucional suficientemente clara no contexto da amostra.,0,7,9;20;31;32;47;49;58
+Organização,PF,Polícia Federal,Consolidar,Variação/sigla institucional suficientemente clara no contexto da amostra.,0,3,34;58;62
+Organização,PRF,Polícia Rodoviária Federal,Consolidar,Variação/sigla institucional suficientemente clara no contexto da amostra.,0,1,31
+Organização,PP,Progressistas,Consolidar,Variação/sigla institucional suficientemente clara no contexto da amostra.,0,1,62
+Organização,SBIm,Sociedade Brasileira de Imunizações,Consolidar,Variação/sigla institucional suficientemente clara no contexto da amostra.,0,1,70
+Organização,STF,Supremo Tribunal Federal,Consolidar,Variação/sigla institucional suficientemente clara no contexto da amostra.,0,3,19;58;72
+Organização,TRF-4,Tribunal Regional Federal da 4ª Região,Consolidar,Variação/sigla institucional suficientemente clara no contexto da amostra.,0,1,67
+Organização,TSE,Tribunal Superior Eleitoral,Consolidar,Variação/sigla institucional suficientemente clara no contexto da amostra.,0,3,38;46;72
+Organização,Instituti Butantan,Instituto Butantan,Corrigir grafia,Erro ortográfico evidente na grafia extraída; padronização do nome institucional.,0,1,40
+Organização,Segunda Turma,Segunda Turma do Supremo Tribunal Federal,Corrigir para Segunda Turma do STF,O contexto do ID 72 identifica a turma como órgão do STF.,0,1,72
+Organização,Integração e Desenvolvimento Regional,Ministério da Integração e do Desenvolvimento Regional,Corrigir para nome institucional,A forma extraída é o nome abreviado da pasta ministerial; a notícia identifica o ministério no contexto.,0,1,32
+Organização,Comunicações,Ministério das Comunicações,Corrigir para nome institucional,A forma extraída é o nome abreviado da pasta ministerial; a notícia identifica o ministério no contexto.,0,1,32
+Organização,"Desenvolvimento, Indústria, Comércio e Serviços","Ministério do Desenvolvimento, Indústria, Comércio e Serviços",Corrigir para nome institucional,A forma extraída é o nome abreviado da pasta ministerial; a notícia identifica o ministério no contexto.,0,1,73
+Organização,Meio Ambiente e Mudança do Clima,Ministério do Meio Ambiente e Mudança do Clima,Corrigir para nome institucional,A forma extraída é o nome abreviado da pasta ministerial; a notícia identifica o ministério no contexto.,0,1,33
+Organização,Turismo,Ministério do Turismo,Corrigir para nome institucional,A forma extraída é o nome abreviado da pasta ministerial; a notícia identifica o ministério no contexto.,0,1,32
+Organização,Clubhouse,Clubhouse,Excluir da rede de organizações,Aplicativo/plataforma; não há base para tratá-lo como organização nesta extração.,1,1,24
+Organização,Disney World,Disney World,Excluir da rede de organizações,Parque/destino; não é a organização Disney.,0,1,56
+Organização,Diário Oficial da União,Diário Oficial da União,Excluir da rede de organizações,"Veículo oficial de publicação, não organização; pode ser preservado como fonte documental, fora do conjunto de nós.",2,2,33;73
+Organização,Google Cloud,Google Cloud,Excluir da rede de organizações,Serviço/unidade de produto; a notícia também menciona Google e Alphabet.,1,1,13
+Organização,Google Play,Google Play,Excluir da rede de organizações,Loja/plataforma; manter Google como organização quando explicitamente citado.,1,0,12
+Organização,Instagram,Instagram,Excluir da rede de organizações,Plataforma/rede social; não equivale automaticamente à empresa Meta.,1,1,51
+Organização,Minecraft,Minecraft,Excluir da rede de organizações,Produto/jogo; não é organização mencionada como tal.,1,0,60
+Organização,Snap,Snap,Excluir da rede de organizações,Marca/empresa abreviada; confirmar se o texto designa Snap Inc. ou o serviço.,1,1,13
+Organização,Snapchat,Snapchat,Excluir da rede de organizações,Plataforma/rede social; não equivale automaticamente à empresa Snap.,1,1,51
+Organização,TikTok,TikTok,Excluir da rede de organizações,Plataforma/rede social; não equivale automaticamente à empresa ByteDance.,1,1,51
+Organização,Twitter,Twitter,Excluir da rede de organizações,Plataforma/rede social; não equivale automaticamente à empresa.,1,1,64;74
+Organização,YouTube,YouTube,Excluir da rede de organizações,Plataforma/serviço; não equivale automaticamente à empresa Google.,1,1,13
+Organização,Abin,Abin,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,2
+Organização,Agência Brasília de Inteligência,Agência Brasília de Inteligência,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,2
+Organização,Agência Europeia de Medicamentos,Agência Europeia de Medicamentos,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,68
+Organização,Agência Internacional de Energia Atômica,Agência Internacional de Energia Atômica,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,52
+Organização,Agência Nacional de Transportes Aquaviários,Agência Nacional de Transportes Aquaviários,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,10
+Organização,Agência Nacional de Vigilância Sanitária,Agência Nacional de Vigilância Sanitária,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,66
+Organização,Alphabet,Alphabet,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,13
+Organização,Amasp,Amasp,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,65
+Organização,Amazon,Amazon,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,0,24
+Organização,American Heart Association,American Heart Association,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,44
+Organização,American Stroke Association,American Stroke Association,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,44
+Organização,Anvisa,Anvisa,Manter,Manter a forma original; não há equivalência segura demonstrada.,2,2,66;68
+Organização,Assembleia Mundial da Saúde,Assembleia Mundial da Saúde,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,0,55
+Organização,Associação Brasileira de Defesa do Consumidor,Associação Brasileira de Defesa do Consumidor,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,8
+Organização,Associação Brasileira de Redes de Farmácias e Drogarias,Associação Brasileira de Redes de Farmácias e Drogarias,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,66
+Organização,Associação Nacional dos Fabricantes de Veículos Automotores,Associação Nacional dos Fabricantes de Veículos Automotores,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,0,41
+Organização,Associação de Motoristas de Aplicativos de São Paulo,Associação de Motoristas de Aplicativos de São Paulo,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,0,65
+Organização,CPI Mista dos Atos Golpistas,CPI Mista dos Atos Golpistas,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,2
+Organização,CPI dos Atos Golpistas,CPI dos Atos Golpistas,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,0,2
+Organização,CPMI do 8 de Janeiro,CPMI do 8 de Janeiro,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,0,2
+Organização,CTAI,CTAI,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,70
+Organização,Centro de Intervenções e Cirurgia Cerebrovascular do Hospital Infantil de Boston,Centro de Intervenções e Cirurgia Cerebrovascular do Hospital Infantil de Boston,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,29
+Organização,Congresso Nacional,Congresso Nacional,Manter,Manter a forma original; não há equivalência segura demonstrada.,2,2,2;19;73
+Organização,Câmara Técnica de Assessoramento em Imunização,Câmara Técnica de Assessoramento em Imunização,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,70
+Organização,Câmara dos Deputados,Câmara dos Deputados,Manter,Manter a forma original; não há equivalência segura demonstrada.,2,2,32;34;62
+Organização,Câmara dos Vereadores,Câmara dos Vereadores,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,72
+Organização,Decathlon,Decathlon,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,21
+Organização,Departamento Intersindical de Assessoria Parlamentar,Departamento Intersindical de Assessoria Parlamentar,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,32
+Organização,Disney,Disney,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,56
+Organização,Duke University Medical Center,Duke University Medical Center,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,44
+Organização,Escola de Medicina de Harvard,Escola de Medicina de Harvard,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,29
+Organização,Estado Islâmico,Estado Islâmico,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,30
+Organização,Exército Brasileiro,Exército Brasileiro,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,0,9
+Organização,Food and Drug Administration,Food and Drug Administration,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,0,68
+Organização,Fundação Nacional dos Povos Indígenas,Fundação Nacional dos Povos Indígenas,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,0,63
+Organização,Fundação Oswaldo Cruz,Fundação Oswaldo Cruz,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,0,69
+Organização,GSK,GSK,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,68
+Organização,Gabinete de Segurança Institucional,Gabinete de Segurança Institucional,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,2;9
+Organização,Genial/Quaest,Genial/Quaest,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,46
+Organização,Google,Google,Manter,Manter a forma original; não há equivalência segura demonstrada.,3,2,12;13;22
+Organização,Governo do Canadá,Governo do Canadá,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,0,22
+Organização,Governo do Distrito Federal,Governo do Distrito Federal,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,58
+Organização,Harvard,Harvard,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,29
+Organização,Hospital Infantil de Boston,Hospital Infantil de Boston,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,29
+Organização,Instituto Adolfo Lutz,Instituto Adolfo Lutz,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,15
+Organização,Instituto SETI,Instituto SETI,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,18
+Organização,Justiça Federal,Justiça Federal,Manter,Manter a forma original; não há equivalência segura demonstrada.,2,1,62;67
+Organização,Kaspersky,Kaspersky,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,12
+Organização,LinkedIn,LinkedIn,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,24
+Organização,Meta,Meta,Manter,Manter a forma original; não há equivalência segura demonstrada.,2,1,22;24
+Organização,Ministério Público Federal,Ministério Público Federal,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,67
+Organização,Ministério da Agricultura e Pecuária,Ministério da Agricultura e Pecuária,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,33
+Organização,Ministério da Defesa,Ministério da Defesa,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,0,9
+Organização,Ministério da Fazenda,Ministério da Fazenda,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,73
+Organização,Ministério da Justiça,Ministério da Justiça,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,0,58
+Organização,Ministério da Saúde,Ministério da Saúde,Manter,Manter a forma original; não há equivalência segura demonstrada.,6,6,3;4;33;40;42;70
+Organização,"Ministério do Desenvolvimento, Indústria, Comércio e Serviços","Ministério do Desenvolvimento, Indústria, Comércio e Serviços",Manter,Manter a forma original; não há equivalência segura demonstrada.,1,0,73
+Organização,Ministério dos Direitos Humanos e da Cidadania,Ministério dos Direitos Humanos e da Cidadania,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,61
+Organização,Moderna,Moderna,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,68
+Organização,Movimento Democrático Brasileiro,Movimento Democrático Brasileiro,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,0,49
+Organização,NASA,NASA,Manter,Manter a forma original; não há equivalência segura demonstrada.,3,3,25;53;64
+Organização,News Media Alliance,News Media Alliance,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,22
+Organização,O Estado de S. Paulo,O Estado de S. Paulo,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,0,63
+Organização,OpenAI,OpenAI,Manter,Manter a forma original; não há equivalência segura demonstrada.,2,1,52;60
+Organização,Operação Hefesto,Operação Hefesto,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,34
+Organização,Operação Lava Jato,Operação Lava Jato,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,67
+Organização,Organização Mundial da Saúde,Organização Mundial da Saúde,Manter,Manter a forma original; não há equivalência segura demonstrada.,5,5,8;11;48;55;59;70
+Organização,Organização Mundial de Saúde Animal,Organização Mundial de Saúde Animal,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,33
+Organização,Organização das Nações Unidas,Organização das Nações Unidas,Manter,Manter a forma original; não há equivalência segura demonstrada.,3,0,48;52;64
+Organização,PNI,PNI,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,70
+Organização,Palácio do Planalto,Palácio do Planalto,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,0,2
+Organização,Parlamento canadense,Parlamento canadense,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,22
+Organização,Partido Democrático Trabalhista,Partido Democrático Trabalhista,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,0,49
+Organização,Partido Liberal,Partido Liberal,Manter,Manter a forma original; não há equivalência segura demonstrada.,2,0,20;72
+Organização,Partido Podemos,Partido Podemos,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,0,72
+Organização,Partido Progressistas,Partido Progressistas,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,0,62
+Organização,Partido Social Democrático,Partido Social Democrático,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,0,49
+Organização,Partido Social Liberal,Partido Social Liberal,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,0,72
+Organização,Partido Socialista Brasileiro,Partido Socialista Brasileiro,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,0,49
+Organização,Partido dos Trabalhadores,Partido dos Trabalhadores,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,0,49
+Organização,Pfizer,Pfizer,Manter,Manter a forma original; não há equivalência segura demonstrada.,2,2,11;68
+Organização,Podemos,Podemos,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,72
+Organização,Polícia Federal,Polícia Federal,Manter,Manter a forma original; não há equivalência segura demonstrada.,2,3,34;58;62
+Organização,Polícia Rodoviária Federal,Polícia Rodoviária Federal,Manter,Manter a forma original; não há equivalência segura demonstrada.,2,1,31;58
+Organização,Prefeitura de São Paulo,Prefeitura de São Paulo,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,0,11
+Organização,Prefeitura do Rio de Janeiro,Prefeitura do Rio de Janeiro,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,0,3
+Organização,Procuradoria-Geral da República,Procuradoria-Geral da República,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,19
+Organização,Programa Nacional de Imunizações,Programa Nacional de Imunizações,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,70
+Organização,Proteste,Proteste,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,8
+Organização,Quaest,Quaest,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,0,46
+Organização,Rede,Rede,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,2,32;49
+Organização,Rede Sustentabilidade,Rede Sustentabilidade,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,0,49
+Organização,Republicanos,Republicanos,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,49
+Organização,Segunda Turma do STF,Segunda Turma do STF,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,0,72
+Organização,Senado Federal,Senado Federal,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,0,49
+Organização,Serasa,Serasa,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,47
+Organização,Smith College,Smith College,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,18
+Organização,Sociedade Brasileira de Imunizações,Sociedade Brasileira de Imunizações,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,70
+Organização,Stellantis,Stellantis,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,47
+Organização,Supremo Tribunal Federal,Supremo Tribunal Federal,Manter,Manter a forma original; não há equivalência segura demonstrada.,2,5,2;19;34;58;72
+Organização,TV Brasil,TV Brasil,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,38
+Organização,Tribunal Regional Federal da 4ª Região,Tribunal Regional Federal da 4ª Região,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,67
+Organização,Tribunal Superior Eleitoral,Tribunal Superior Eleitoral,Manter,Manter a forma original; não há equivalência segura demonstrada.,3,3,38;46;72
+Organização,Uber,Uber,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,65
+Organização,Universidade Norueguesa de Ciência e Tecnologia,Universidade Norueguesa de Ciência e Tecnologia,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,14
+Organização,Universidade Yale,Universidade Yale,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,16
+Organização,Universidade de Washington,Universidade de Washington,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,18
+Organização,Universidade de Yale,Universidade de Yale,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,18
+Organização,União Brasil,União Brasil,Manter,Manter a forma original; não há equivalência segura demonstrada.,2,2,32;49
+Organização,Exército,Exército,Manter com contexto,Instituição militar citada; registrar como Exército sem inferir país/denominação completa se o texto não explicitar.,0,1,9
+Organização,99,99,Revisão necessária,"A notícia trata de empresa de transporte por aplicativo; a grafia 99 pode ser marca/empresa, mas confirmar a menção literal e manter separada de Uber.",1,1,65
+Organização,Prefeitura,Prefeitura,Revisão necessária,Forma genérica; não atribuir automaticamente à Prefeitura de São Paulo sem preservar o contexto.,0,1,11
+Organização,União,União,Revisão necessária,"No ID 32, o texto identifica explicitamente o partido União Brasil; não usar 'União' isoladamente.",0,2,2;6
+Pessoa,Lula,Luiz Inácio Lula da Silva,Consolidar,Forma abreviada claramente identificável no contexto da notícia.,0,5,9;32;46;47;49
+Pessoa,DeSantis,Ron DeSantis,Consolidar,Forma abreviada claramente identificável no contexto da notícia.,0,1,56
+Pessoa,Adad-Nirari III,Adad-Nirari III,Excluir do conjunto de pessoas,Referência histórica/divindade em notícia arqueológica; não corresponde a pessoa contemporânea/institucional no escopo definido.,0,1,30
+Pessoa,Ishtar,Ishtar,Excluir do conjunto de pessoas,Referência histórica/divindade em notícia arqueológica; não corresponde a pessoa contemporânea/institucional no escopo definido.,0,1,30
+Pessoa,Alexandre da Silva,Alexandre da Silva,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,61
+Pessoa,Alexandre de Moraes,Alexandre de Moraes,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,3,6;19;58
+Pessoa,Anderson Torres,Anderson Torres,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,58
+Pessoa,André Mendonça,André Mendonça,Manter,Manter a forma original; não há equivalência segura demonstrada.,2,2,6;49
+Pessoa,Antonio Carlos Rodrigues,Antonio Carlos Rodrigues,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,20
+Pessoa,Antonio Guterres,Antonio Guterres,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,64
+Pessoa,Ari Vequi,Ari Vequi,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,72
+Pessoa,Arthur Lira,Arthur Lira,Manter,Manter a forma original; não há equivalência segura demonstrada.,2,2,34;62
+Pessoa,Arthur Maia,Arthur Maia,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,2
+Pessoa,Benedito de Lira,Benedito de Lira,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,62
+Pessoa,Bob Iger,Bob Iger,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,56
+Pessoa,Braga Netto,Braga Netto,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,38
+Pessoa,Carlos Fávaro,Carlos Fávaro,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,33
+Pessoa,Carlos Portinho,Carlos Portinho,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,49
+Pessoa,Ciro Nogueira,Ciro Nogueira,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,49
+Pessoa,Cristiano Zanin,Cristiano Zanin,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,0,49
+Pessoa,Cármen Lúcia,Cármen Lúcia,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,2,19;38
+Pessoa,Daniel Soranz,Daniel Soranz,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,3
+Pessoa,Daniela Carneiro,Daniela Carneiro,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,32
+Pessoa,Danielle Coffey,Danielle Coffey,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,22
+Pessoa,Darren Orbach,Darren Orbach,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,29
+Pessoa,Deltan Dallagnol,Deltan Dallagnol,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,72
+Pessoa,Denver Coleman,Denver Coleman,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,29
+Pessoa,Diahnne Abbott,Diahnne Abbott,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,17
+Pessoa,Dias Toffoli,Dias Toffoli,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,19
+Pessoa,Dilma Rousseff,Dilma Rousseff,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,20
+Pessoa,Dmitry Kalinin,Dmitry Kalinin,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,12
+Pessoa,Edson Fachin,Edson Fachin,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,2,6;19
+Pessoa,Eduardo Appio,Eduardo Appio,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,67
+Pessoa,Eduardo Lima de Souza,Eduardo Lima de Souza,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,65
+Pessoa,Fernando Fialho,Fernando Fialho,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,10
+Pessoa,Fernando Francischini,Fernando Francischini,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,72
+Pessoa,Flávio Dino,Flávio Dino,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,2
+Pessoa,Flávio Reis,Flávio Reis,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,58
+Pessoa,Frode Stenseng,Frode Stenseng,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,14
+Pessoa,G. Dias,G. Dias,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,0,2
+Pessoa,Geraldo Alckmin,Geraldo Alckmin,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,73
+Pessoa,Gonçalves Dias,Gonçalves Dias,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,9
+Pessoa,Grace Hightower,Grace Hightower,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,17
+Pessoa,Greg Brockman,Greg Brockman,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,52
+Pessoa,Herivaneo Vieira de Oliveira,Herivaneo Vieira de Oliveira,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,63
+Pessoa,Iban Ameztoy,Iban Ameztoy,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,64
+Pessoa,Ilya Sutskever,Ilya Sutskever,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,52
+Pessoa,Jair Bolsonaro,Jair Bolsonaro,Manter,Manter a forma original; não há equivalência segura demonstrada.,3,5,2;20;38;46;47
+Pessoa,Jean Lawand Júnior,Jean Lawand Júnior,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,2
+Pessoa,José Múcio,José Múcio,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,9
+Pessoa,Julio Croda,Julio Croda,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,15
+Pessoa,Juscelino Filho,Juscelino Filho,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,2,10;32
+Pessoa,Kenyatta Coleman,Kenyatta Coleman,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,29
+Pessoa,Lawand,Lawand,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,0,2
+Pessoa,Linxi “Jim” Fan,Linxi “Jim” Fan,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,60
+Pessoa,Luciano Cavalcante,Luciano Cavalcante,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,34
+Pessoa,Luciano Ferreira Cavalcante,Luciano Ferreira Cavalcante,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,62
+Pessoa,Luciano Hang,Luciano Hang,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,72
+Pessoa,Luiz Artur Caldeira,Luiz Artur Caldeira,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,42
+Pessoa,Luiz Inácio Lula da Silva,Luiz Inácio Lula da Silva,Manter,Manter a forma original; não há equivalência segura demonstrada.,6,2,9;32;34;47;49;58;73
+Pessoa,Marcelo Gomes,Marcelo Gomes,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,2,42;69
+Pessoa,Marco Edson Gonçalves Dias,Marco Edson Gonçalves Dias,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,2
+Pessoa,Marcos Antônio Amaro dos Santos,Marcos Antônio Amaro dos Santos,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,9
+Pessoa,Marina Silva,Marina Silva,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,33
+Pessoa,Marta Suplicy,Marta Suplicy,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,20
+Pessoa,Mauro Cid,Mauro Cid,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,2
+Pessoa,Mecias de Jesus,Mecias de Jesus,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,49
+Pessoa,Michael Meaney,Michael Meaney,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,71
+Pessoa,Michael Ryan,Michael Ryan,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,59
+Pessoa,Michele Bolsonaro,Michele Bolsonaro,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,46
+Pessoa,Moshe Szyf,Moshe Szyf,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,71
+Pessoa,Nada El Husseini,Nada El Husseini,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,44
+Pessoa,Nunes Marques,Nunes Marques,Manter,Manter a forma original; não há equivalência segura demonstrada.,2,2,6;72
+Pessoa,Nísia Trindade,Nísia Trindade,Manter,Manter a forma original; não há equivalência segura demonstrada.,2,3,4;33;40
+Pessoa,Pablo Rodriguez,Pablo Rodriguez,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,22
+Pessoa,Peter Marks,Peter Marks,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,68
+Pessoa,Plínio Valério,Plínio Valério,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,49
+Pessoa,Randolfe Rodrigues,Randolfe Rodrigues,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,2
+Pessoa,Renan Calheiros,Renan Calheiros,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,34
+Pessoa,Ricardo Cappelli,Ricardo Cappelli,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,9
+Pessoa,Ricardo Nunes,Ricardo Nunes,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,20
+Pessoa,Ricardo Salles,Ricardo Salles,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,20
+Pessoa,Ricky Gervais,Ricky Gervais,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,74
+Pessoa,Robert De Niro,Robert De Niro,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,17
+Pessoa,Rogério Carvalho,Rogério Carvalho,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,31
+Pessoa,Romeu Zema,Romeu Zema,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,46
+Pessoa,Ron DeSantis,Ron DeSantis,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,0,56
+Pessoa,Roseana Sarney,Roseana Sarney,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,10
+Pessoa,Ryan Roslansky,Ryan Roslansky,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,0,24
+Pessoa,Sam Altman,Sam Altman,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,52
+Pessoa,Saulo Moura da Cunha,Saulo Moura da Cunha,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,2
+Pessoa,Sergio Moro,Sergio Moro,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,49
+Pessoa,Silvinei Vasques,Silvinei Vasques,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,31
+Pessoa,Tarcísio de Freitas,Tarcísio de Freitas,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,46
+Pessoa,Tedros Adhanom Ghebreyesus,Tedros Adhanom Ghebreyesus,Manter,Manter a forma original; não há equivalência segura demonstrada.,2,2,55;59
+Pessoa,Tomás Paiva,Tomás Paiva,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,9
+Pessoa,Toukie Smith,Toukie Smith,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,17
+Pessoa,Valdevan Noventa,Valdevan Noventa,Manter,Manter a forma original; não há equivalência segura demonstrada.,1,1,72
+Pessoa,Waldez Góes,Waldez Góes,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,32
+Pessoa,Zanin,Zanin,Manter,Manter a forma original; não há equivalência segura demonstrada.,0,1,49
+Pessoa,coronel Cid,coronel Cid,Manter com ressalva,Forma de referência no texto; não expandir automaticamente para nome completo sem validar a identificação no próprio artigo.,0,1,31
+Pessoa,Young,Young,Revisão necessária,Sobrenome isolado sem identificação inequívoca no texto disponível; não expandir para nome completo por inferência.,0,1,13

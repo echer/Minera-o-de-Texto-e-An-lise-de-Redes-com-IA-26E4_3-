@@ -1,0 +1,9 @@
+﻿Indicador,Valor
+Notícias com entidades processadas,57
+Pares de entidades (arestas) gerados,1133
+Arestas com coocorrência em Saúde,100
+Arestas com coocorrência em Ciência e Tecnologia,109
+Arestas com coocorrência em Política,924
+Arestas presentes em pelo menos 2 campos,0
+Arestas presentes nos 3 campos,0
+Registros sem correspondência com nodes.csv,0

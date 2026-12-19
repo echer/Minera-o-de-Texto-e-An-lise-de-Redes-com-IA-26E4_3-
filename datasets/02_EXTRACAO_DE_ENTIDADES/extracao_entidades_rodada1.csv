@@ -1,0 +1,201 @@
+﻿id_amostra,entidade_original,tipo_entidade,contexto_funcao,evidencia_textual
+2,Abin,Organização,Agência de inteligência mencionada na notícia,ex-diretor da Abin e coronel Lawand A CPI Mista dos Atos Golpistas de 8 de janeiro aprov
+2,CPI dos Atos Golpistas,Organização,Comissão parlamentar de inquérito,"CPI dos Atos Golpistas aprova convocações de G. Dias, ex-diretor da Abin e coronel Lawand A"
+2,CPMI do 8 de Janeiro,Organização,Comissão parlamentar mista de inquérito mencionada,CPMI do 8 de janeiro rejeitar requerimentos de convocação de personagens centrais nessa in
+2,Congresso Nacional,Organização,"Poder Legislativo federal, mencionado no contexto da CPI","CPI dos Atos Golpistas aprova convocações de G. Dias, ex-diretor da Abin"
+2,Palácio do Planalto,Organização,Sede do Executivo federal mencionada no contexto dos atos,"Palácio do Planalto, no dia dos atos golpistas. Já a Abin fez relatórios de inteligência"
+2,Arthur Maia,Pessoa,Presidente da comissão parlamentar citado na notícia,Arthur Maia (União-BA). A base do governo entendia que esses nomes deveriam ser o
+2,G. Dias,Pessoa,Ex-diretor da Abin convocado pela CPI,"convocações de G. Dias, ex-diretor da Abin e coronel Lawand A CPI Mista dos Atos Golpistas d"
+2,Lawand,Pessoa,Coronel convocado pela CPI,"coronel Lawand A CPI Mista dos Atos Golpistas de 8 de janeiro aprovou, nesta terça-f"
+3,Ministério da Saúde,Organização,Órgão federal que divulga os dados da campanha,"Segundo o Ministério da Saúde, na primeira metade da ação, iniciada em 10 de abril e que se encerra"
+3,Prefeitura do Rio de Janeiro,Organização,Administração municipal que promove o Dia D de vacinação,"cidade do Rio de Janeiro (24%), que decidiu fazer uma mobilização, chamada de Dia D, para ampl"
+3,Daniel Soranz,Pessoa,Secretário municipal de Saúde do Rio de Janeiro,"secretário municipal de Saúde do Rio, Daniel Soranz."
+4,Ministério da Saúde,Organização,Órgão federal ligado à vacinação,"ministra da Saúde, Nísia Trindade, defendeu neste domingo (7), em pronunciamento em red"
+4,Nísia Trindade,Pessoa,Ministra da Saúde que comenta a vacinação,"Nísia Trindade sobre Covid A ministra da Saúde, Nísia Trindade, defendeu neste domin"
+6,Alexandre de Moraes,Pessoa,Ministro do STF citado no julgamento do marco temporal,"Moraes acerta. E o conservador pró-indígenas o. Assim, até agora, são dois m"
+6,André Mendonça,Pessoa,Ministro do STF que pediu vista,"André Mendonça pediu vista. Tem um prazo de 90 dias para entregar seu voto, mas deu"
+6,Edson Fachin,Pessoa,Ministro do STF citado no julgamento,Edson Fachin) e um a favor: Nunes Marques. André Mendonça pediu vista. Tem um praz
+6,Nunes Marques,Pessoa,Ministro do STF citado no julgamento,Nunes Marques. André Mendonça pediu vista. Tem um prazo de 90 dias para entregar se
+8,Proteste,Organização,Associação de defesa do consumidor que alerta sobre produtos,alerta Proteste Quem nunca ouviu a recomendação de tomar um comprimido de vitamina C
+9,Exército Brasileiro,Organização,Força militar cujo comandante é mencionado,"comandante do Exército, general Tomás Paiva. Amaro e o presidente tiveram, inclusive, uma co"
+9,Gabinete de Segurança Institucional,Organização,Órgão federal cujo comando é objeto da notícia,GSI O presidente Lula (PT) confirmou o general Marcos Antônio Amaro dos S
+9,Ministério da Defesa,Organização,Ministério chefiado por José Múcio,"ministro da Defesa, Lula e Amaro. O futuro ministro aceitou o posto e foi chamado para p"
+9,Gonçalves Dias,Pessoa,General que deixou o comando do GSI,"general Gonçalves Dias. Conforme o UOL revelou, o nome de Amaro foi sugerido a Lula pelo com"
+9,José Múcio,Pessoa,Ministro da Defesa presente no encontro,"José Múcio, ministro da Defesa, Lula e Amaro. O futuro ministro aceitou o posto"
+9,Luiz Inácio Lula da Silva,Pessoa,Presidente que confirmou a nomeação,presidente Lula (PT) confirmou o general Marcos Antônio Amaro dos Santos no comando d
+9,Marcos Antônio Amaro dos Santos,Pessoa,General confirmado no comando do GSI,general Marcos Antônio Amaro dos Santos no comando do GSI (Gabinete de Segurança Institucional). O convite fo
+9,Ricardo Cappelli,Pessoa,Responsável interino pelo GSI antes da nomeação,"Ricardo Cappelli há 15 dias, com a saída do general Gonçalves Dias. Conforme o UOL rev"
+9,Tomás Paiva,Pessoa,Comandante do Exército que sugeriu o nome de Amaro,"general Tomás Paiva. Amaro e o presidente tiveram, inclusive, uma conversa antes de o pre"
+10,Agência Nacional de Transportes Aquaviários,Organização,Órgão em que Fernando Fialho foi diretor,Antaq (Agência Nacional de Transportes Aquaviários). De abril de 2012 a dez
+10,Fernando Fialho,Pessoa,Sogro do ministro que despachava no ministério,"Fernando Fialho atende na sede da pasta, em Brasília. Segundo essas informações, o so"
+10,Juscelino Filho,Pessoa,Ministro das Comunicações citado na notícia,"ministro das Comunicações, Juscelino Filho, faz despachos do gabinete do genro mesmo sem ter cargo público ou te"
+10,Roseana Sarney,Pessoa,Governadora do Maranhão durante o período mencionado,Roseana Sarney (MDB).
+11,Organização Mundial da Saúde,Organização,Organismo que acompanha a variante XBB.1.16,"OMS (Organização Mundial da Saúde) como variante de interesse, mas não ho"
+11,Pfizer,Organização,Farmacêutica fabricante da vacina bivalente mencionada,Pfizer se destina especialmente a quem: Lembrando que deve haver intervalo d
+11,Prefeitura de São Paulo,Organização,Administração municipal que informou o primeiro caso da variante,"Prefeitura informou que a cidade teve o primeiro caso da nova cepa, a XBB.1.16, conhecida"
+12,Google,Organização,Empresa proprietária da plataforma,"Google Play; confira a lista Conforme revelou a Kaspersky, com o malware Fleckpe,"
+12,Google Play,Organização,Loja/plataforma de distribuição de aplicativos,"apps do Google Play; confira a lista Conforme revelou a Kaspersky, com o malware Fleckpe,"
+13,Alphabet,Organização,Controladora do Google mencionada no texto,"Alphabet por sete anos. Enquanto estava no Google, trabalhou na construção da"
+13,Google,Organização,Empresa na qual o executivo trabalhou,Google  Resumo:  Leia mais!  Young foi vice-presidente de engenharia do Goog
+13,Google Cloud,Organização,Unidade do Google na qual Young foi vice-presidente,"Google Cloud da Alphabet por sete anos. Enquanto estava no Google, trabalhou na co"
+13,Snap,Organização,Empresa que realizou a contratação,Snap contrata chefe de engenharia do Google  Resumo:  Leia mais!  Young fo
+13,YouTube,Organização,Plataforma citada entre os produtos de infraestrutura,YouTube. O engenheiro se desligou oficialmente no início de junho. As recente
+17,Robert De Niro,Pessoa,Ator mencionado na notícia sobre paternidade tardia,Robert de Niro é pai aos 79 anos: veja os riscos para o homem ter um filho depois do
+19,Supremo Tribunal Federal,Organização,Tribunal que marcou julgamento das denúncias,STF marca para 9 de maio julgamento de quarto bloco de denúncias por atos golpi
+20,Partido Liberal,Organização,Partido político mencionado,"PL, Salles critica aproximação de Bolsonaro com Nunes O deputado federal"
+20,Jair Bolsonaro,Pessoa,Ex-presidente citado na articulação política,Bolsonaro com Nunes O deputado federal Ricardo Salles (PL) mostrou sua insatisf
+20,Ricardo Nunes,Pessoa,Político mencionado na aproximação com Bolsonaro,"Nunes O deputado federal Ricardo Salles (PL) mostrou sua insatisfação, nest"
+20,Ricardo Salles,Pessoa,Político citado na disputa partidária,Salles critica aproximação de Bolsonaro com Nunes O deputado federal Ricardo Salles
+21,Decathlon,Organização,Empresa responsável pelo conceito de bicicleta,Conceito da Decathlon pode mudar tudo; veja Leia mais: O conceito é uma resposta da marca à
+22,Google,Organização,Empresa que criticou a abrangência da lei,"O Google argumentou que a nova lei do Canadá é mais ampla do que a australiana, destacand"
+22,Governo do Canadá,Organização,Governo responsável pela proposta legislativa,"lei do Canadá é mais ampla do que a australiana, destacando que essa proposta aplic"
+22,Meta,Organização,Empresa de tecnologia incluída no debate sobre Big Techs,Big Techs a pagar para exibir notícias Leia mais: O Google argumentou que a no
+22,News Media Alliance,Organização,Grupo da indústria de mídia citado no debate,"News Media Alliance, Danielle Coffey, afirma que Parlamento canadense “deveria ser aplaud"
+22,Parlamento canadense,Organização,Poder legislativo que debateu/aprovou a lei,Parlamento canadense “deveria ser aplaudido por enfrentar a Big Tech”. Estamos encorajados
+22,Danielle Coffey,Pessoa,Presidente do grupo News Media Alliance,"Danielle Coffey, afirma que Parlamento canadense “deveria ser aplaudido por enfrentar"
+22,Pablo Rodriguez,Pessoa,Ministro do Patrimônio que apresentou a lei,"Pablo Rodriguez, ministro do Patrimônio que apresentou a lei anteriormente, contou qu"
+24,Amazon,Organização,Empresa citada por cortes e reestruturações,amazon e o Clubhouse também anunciaram cortes devido restruturações.  Com in
+24,Clubhouse,Organização,Empresa citada por cortes e reestruturações,Clubhouse também anunciaram cortes devido restruturações.  Com informações do G
+24,LinkedIn,Organização,Empresa que anunciou demissões e a saída do serviço InCareer na China,LinkedIn anuncia demissões e saída da China  Leia mais!  Também estamos remove
+24,Meta,Organização,Empresa citada por uma rodada de demissões,Meta divulgou uma terceira rodada de demissões. A amazon e o Clubhouse tam
+24,Ryan Roslansky,Pessoa,Executivo do LinkedIn citado no anúncio,"Roslansky acrescentou que, apesar dos cortes, mais 250 vagas surgirão das mudan"
+25,NASA,Organização,Agência espacial que desenvolve o robô explorador,NASA vai buscar vida em lua de Saturno O Exobiology Extant Life Surveyor (
+29,Escola de Medicina de Harvard,Organização,Instituição em que Darren Orbach é professor associado,Escola de Medicina de Harvard e principal autor do artigo que relata o caso. “Temos o prazer de inf
+29,Hospital Infantil de Boston,Organização,Hospital associado ao centro médico citado,"Hospital Infantil de Boston, professor associado de radiologia da Escola de Medicina de Harvard e"
+29,Darren Orbach,Pessoa,Codiretor do Centro de Intervenções e Cirurgia Cerebrovascular e autor do artigo,"Darren Orbach, codiretor do Centro de Intervenções e Cirurgia Cerebrovascular do Ho"
+29,Denver Coleman,Pessoa,Bebê submetida à cirurgia intrauterina,"Denver Coleman, nascida em meados de março, recebeu alta hospitalar algumas semanas"
+29,Kenyatta Coleman,Pessoa,Mãe da bebê e entrevistada na notícia,"Kenyatta Coleman, à CNN. “Foi o momento mais bonito poder segurá-la, olhar para ela e"
+30,Estado Islâmico,Organização,Grupo extremista associado à destruição da cidade,"Estado Islâmico Os achados estavam na cidade de Nimrud, no atual Iraque, a cerca de 3"
+31,Polícia Rodoviária Federal,Organização,Instituição cuja atuação é discutida,PRF (Polícia Rodoviária Federal) Silvinei Vasques deu suporte para tentat
+31,Silvinei Vasques,Pessoa,Ex-diretor-geral da Polícia Rodoviária Federal citado,"Vasques foi negligente e deu suporte para tentativa de golpe, diz senador O s"
+32,União Brasil,Organização,Partido político que integra a coalizão governista,União ameaça Lula e vota contra governo por mais espaço A União Brasil é o
+32,Luiz Inácio Lula da Silva,Pessoa,Presidente citado no contexto de negociação política,Lula e vota contra governo por mais espaço A União Brasil é o partido que
+33,Diário Oficial da União,Organização,Publicação oficial em que a portaria foi publicada,Diário Oficial da União na noite de segunda-feira (22) e tem validade de 180 dias. A portaria
+33,Ministério da Agricultura e Pecuária,Organização,Ministério envolvido na operação,Ministério da Agricultura e Pecuária é que a população não recolha aves que encontrar doentes ou mortas e
+33,Ministério da Saúde,Organização,Ministério envolvido na operação,Ministério da Saúde. Acrescenta que a cooperação busca evitar a transmissibilidade entre
+33,Organização Mundial de Saúde Animal,Organização,Organismo internacional citado no status sanitário brasileiro,"Organização Mundial de Saúde Animal, por não haver registro na produção comercial."
+33,Carlos Fávaro,Pessoa,Ministro da Agricultura e Pecuária,"Carlos Fávaro, reuniram-se nessa sexta-feira (26) para estabelecer protocolos e def"
+33,Marina Silva,Pessoa,Ministra do Meio Ambiente e Mudança do Clima,"Marina Silva, e o ministro da Agricultura e Pecuária, Carlos Fávaro, reuniram-se n"
+33,Nísia Trindade,Pessoa,Ministra da Saúde que participou da reunião,"Nísia Trindade, e do Meio Ambiente e Mudança do Clima, Marina Silva, e o ministro da"
+34,Câmara dos Deputados,Organização,Casa legislativa presidida por Arthur Lira,"presidente da Câmara dos Deputados, Arthur Lira. Ele ainda trabalha na liderança do PP na"
+34,Arthur Lira,Pessoa,Presidente da Câmara dos Deputados citado na disputa institucional,"Arthur Lira, que acusa retaliação após atritos com Lula de seus aliados principai"
+34,Luiz Inácio Lula da Silva,Pessoa,Presidente citado no contexto de atritos políticos,Lula de seus aliados principais ser alvo da Polícia Federal nesta quinta-f
+38,Tribunal Superior Eleitoral,Organização,Tribunal responsável pelo julgamento eleitoral,"TSE (Tribunal Superior Eleitoral), disse que os fatos ""são incontroversos"
+38,Cármen Lúcia,Pessoa,Ministra do TSE que votou sobre inelegibilidade,"Cármen ao votar por Bolsonaro inelegível A ministra Cármen Lúcia, do TSE (Tr"
+38,Jair Bolsonaro,Pessoa,Ex-presidente cujo caso de inelegibilidade é julgado,"Bolsonaro inelegível A ministra Cármen Lúcia, do TSE (Tribunal Superior Eleitor"
+40,Ministério da Saúde,Organização,Órgão que libera vacinação contra gripe,"Saúde libera vacinação a todos com mais de 6 meses de idade Até o momento, apenas"
+41,Associação Nacional dos Fabricantes de Veículos Automotores,Organização,Entidade que divulgou dados de emplacamentos,"Anfavea liberou o número de emplacamentos de carros eletrificados no Brasil,"
+42,Ministério da Saúde,Organização,Fonte institucional de dados sobre vacinação,"Ministério da Saúde. A pasta informou que até agora apenas 24,56% das crianças de 6 meses"
+44,American Heart Association,Organização,Associação que publicou alerta científico sobre cognição após AVC,"American Heart Association em conjunto com a American Stroke Association, em uma declaração cien"
+44,American Stroke Association,Organização,Associação que publicou o alerta em conjunto,"American Stroke Association, em uma declaração científica publicada nesta segunda-feira na revist"
+44,Duke University Medical Center,Organização,Centro médico em que Nada El Husseini é professora associada,"Duke University Medical Center em Durham, nos Estados Unidos. Mais pesquisas são necessárias para en"
+44,Nada El Husseini,Pessoa,Médica e presidente do comitê de redação da declaração,"Nada El Husseini, presidente do comitê de redação da declaração, em um comunicado. Ela"
+46,Quaest,Organização,Instituto responsável pela pesquisa de opinião,Pesquisa Quaest: 47% dos brasileiros querem Bolsonaro inelegível; 43% são contra Nova
+46,Tribunal Superior Eleitoral,Organização,Tribunal citado no debate sobre inelegibilidade,"TSE), mostra que 47% dos brasileiros acham que o TSE deveria condenar o e"
+46,Jair Bolsonaro,Pessoa,Ex-presidente citado na pesquisa de opinião,Bolsonaro inelegível; 43% são contra Nova pesquisa da Genial/Quaest divulgada n
+47,Serasa,Organização,Empresa/plataforma de informações de crédito mencionada,"Serasa, pessoas que fizeram dívida para comer e utilizaram o cartão de crédi"
+47,Stellantis,Organização,Empresa cuja fábrica foi visitada pelo presidente,"fábrica da Stellantis, no polo automotivo de Goiana, na zona da Mata Norte de Pernambuco. O"
+47,Luiz Inácio Lula da Silva,Pessoa,Presidente que criticou a taxa de juros,"presidente Lula (PT) voltou a criticar a taxa de juros e afirmou que não há ""nenhuma"
+48,Organização Mundial da Saúde,Organização,Organismo citado como fonte de dados sobre diabetes,Organização Mundial da Saúde (OMS). Em paralelo com previsão de aumento de população mundial da ON
+48,Organização das Nações Unidas,Organização,Organismo citado nas projeções populacionais,"ONU, que mostra que até 2050 seremos 9,8 bilhões de pessoas, é provável q"
+49,Movimento Democrático Brasileiro,Organização,Partido citado na composição da base governista,"MDB (10), PT (9), PDT (2), PSB (2) e Rede (1). Ocorre que, em alguns caso"
+49,Partido Democrático Trabalhista,Organização,Partido citado na composição da base governista,"PDT (2), PSB (2) e Rede (1). Ocorre que, em alguns casos, bancada não que"
+49,Partido Social Democrático,Organização,Partido citado na composição da base governista,"PSD (10), União Brasil (11), MDB (10), PT (9), PDT (2), PSB (2) e Rede (1"
+49,Partido Socialista Brasileiro,Organização,Partido citado na composição da base governista,"PSB (2) e Rede (1). Ocorre que, em alguns casos, bancada não quer dizer v"
+49,Partido dos Trabalhadores,Organização,Partido citado na composição da base governista,"PT (9), PDT (2), PSB (2) e Rede (1). Ocorre que, em alguns casos, bancad"
+49,Rede Sustentabilidade,Organização,Partido citado na composição da base governista,"Rede (1). Ocorre que, em alguns casos, bancada não quer dizer voto. Nem a"
+49,Senado Federal,Organização,Casa legislativa responsável pela votação,"senadores: PSD (10), União Brasil (11), MDB (10), PT (9), PDT (2), PSB (2) e Re"
+49,União Brasil,Organização,Partido citado na composição da base governista,"União Brasil (11), MDB (10), PT (9), PDT (2), PSB (2) e Rede (1). Ocorre que, em a"
+49,André Mendonça,Pessoa,Ministro citado como referência de votação anterior,"André Mendonça, com 32 ""nãos"". O placar, entendo, será um termômetro do estado geral"
+49,Cristiano Zanin,Pessoa,Indicado ao Supremo Tribunal Federal,Zanin sob votação em meio a otimismo nascente. E por que o placar importa c
+49,Luiz Inácio Lula da Silva,Pessoa,Presidente mencionado no contexto político,"governo Lula. Se bancada quisesse dizer alguma coisa, Zanin já poderia correr para"
+51,Instagram,Organização,Plataforma de rede social mencionada,"Instagram e Snapchat, o público presta mais atenção a celebridades, influenciad"
+51,Snapchat,Organização,Plataforma de rede social mencionada,"Snapchat, o público presta mais atenção a celebridades, influenciadores e pers"
+51,TikTok,Organização,Plataforma de rede social analisada na pesquisa,"TikTok, revela pesquisa O número de pessoas em todo o mundo que inicialmente"
+52,Agência Internacional de Energia Atômica,Organização,Organismo citado como modelo de regulação internacional,Agência Internacional de Energia Atômica (AIEA) como um exemplo a ser seguido. A AIEA é um órgão oficial da ON
+52,OpenAI,Organização,Empresa que propõe órgão regulador internacional para IA,"OpenAI propõe criação de órgão regulador internacional da IA Na postagem, o"
+52,Organização das Nações Unidas,Organização,Organismo internacional ao qual a AIEA é vinculada,ONU que conta com colaboração internacional para assuntos de energia nucl
+52,Greg Brockman,Pessoa,Presidente da OpenAI,"Greg Brockman; e o cientista-chefe, Ilya Sutskever, dizem que nos próximos dez anos"
+52,Ilya Sutskever,Pessoa,Cientista-chefe da OpenAI,"Ilya Sutskever, dizem que nos próximos dez anos, as IAs terão a mesma capacidade pro"
+52,Sam Altman,Pessoa,Fundador da OpenAI,"Sam Altman; o presidente, Greg Brockman; e o cientista-chefe, Ilya Sutskever, di"
+53,NASA,Organização,Agência espacial citada em boato sobre as esferas,NASA e que teriam sido feitas por uma civilização avançada que existiu na
+55,Assembleia Mundial da Saúde,Organização,Fórum institucional em cuja abertura ocorreu o discurso,"76ª Assembleia Mundial de Saúde, o diretor-geral da Organização Mundial da Saúde (OMS), Tedros Adhano"
+55,Organização Mundial da Saúde,Organização,Organismo internacional cujo diretor-geral faz o alerta,"OMS Nesta semana, em discurso durante a abertura da 76ª Assembleia Mundia"
+55,Tedros Adhanom Ghebreyesus,Pessoa,Diretor-geral da Organização Mundial da Saúde,"Tedros Adhanom Ghebreyesus, alertou sobre a importância de o planeta estar preparado para enfren"
+56,Disney,Organização,Empresa envolvida no processo judicial,Disney; entenda O que está acontecendo?  Leia mais!  Desde que a Disney nos
+56,Bob Iger,Pessoa,CEO da Disney citado sobre o conflito com DeSantis,"CEO da Disney, Bob Iger, chamou as ações de DeSantis de “anti-Flórida” e “anti-negócios”, obs"
+56,Ron DeSantis,Pessoa,Governador da Flórida envolvido no conflito jurídico,"DeSantis de “anti-Flórida” e “anti-negócios”, observando parecer que DeSantis"
+58,Ministério da Justiça,Organização,Ministério chefiado anteriormente por Anderson Torres,ex-ministro da Justiça Anderson Torres sobre as operações da Polícia Rodoviária Federal (PRF
+58,Polícia Federal,Organização,Instituição que conduz a investigação e depoimento,Polícia Federal (PF) definiu uma nova data para o depoimento do ex-ministro da Justiç
+58,Polícia Rodoviária Federal,Organização,Instituição cujas operações eleitorais são investigadas,PRF na eleição A Polícia Federal (PF) definiu uma nova data para o depoim
+58,Anderson Torres,Pessoa,Ex-ministro da Justiça que será ouvido pela Polícia Federal,Anderson Torres sobre blitze da PRF na eleição A Polícia Federal (PF) definiu uma nov
+58,Flávio Reis,Pessoa,Delegado responsável pela investigação,delegado Flávio Reis. Ele apura se houve uma tentativa de usar a PRF para dificultar o des
+59,Organização Mundial da Saúde,Organização,Organismo internacional que declarou o fim da emergência,Organização Mundial de Saúde (OMS) anunciou na sexta-feira (5) que a Covid-19 não é mais uma Emerg
+59,Michael Ryan,Pessoa,Diretor-executivo da OMS citado na notícia,"Michael Ryan , reforçou que não haverá um ponto em que a OMS anunciará o fim da pa"
+59,Tedros Adhanom Ghebreyesus,Pessoa,Diretor-geral da OMS que comenta a situação da Covid-19,"Tedros Adhanom Ghebreyesus , enfatizou que a Covid-19 ainda é uma ameaça à saúde global e que a"
+60,Minecraft,Organização,Jogo/plataforma de videogame mencionado como ambiente do bot,Minecraft e surpreende pesquisadores; entenda Leia mais: O ChatGPT é uma ferram
+60,OpenAI,Organização,Empresa associada ao ChatGPT,ChatGPT joga Minecraft e surpreende pesquisadores; entenda Leia mais: O ChatG
+60,Linxi “Jim” Fan,Pessoa,Pesquisador que desenvolveu o agente com ChatGPT,"Linxi “Jim” Fan, quando pegou a versão mais recente e poderosa da IA generativa e col"
+61,Ministério dos Direitos Humanos e da Cidadania,Organização,Órgão responsável pelos dados de denúncias,Ministério dos Direitos Humanos e da Cidadania obtidos com exclusividade pela GloboNews. Entre janeiro e maio deste
+61,Alexandre da Silva,Pessoa,Secretário nacional de Direitos da Pessoa Idosa citado,"Alexandre da Silva, secretário nacional de Direitos da Pessoa Idosa, a violência contra"
+62,Câmara dos Deputados,Organização,Casa legislativa na qual Lira exerce a presidência,"Câmara dos Deputados, Arthur Lira (PP-AL) disse não se sentir atingido ou pressionado pela"
+62,Justiça Federal,Organização,Instituição cujas decisões são mencionadas,Justiça Federal definiram que não houve sobrepreço ou superfaturamento na investigaçã
+62,Partido Progressistas,Organização,Partido mencionado na vinculação de assessor e liderança,PP-AL) disse não se sentir atingido ou pressionado pela operação da Polí
+62,Polícia Federal,Organização,Instituição que realizou a operação,Polícia Federal desta quinta-feira (1º) que teve como um dos alvos um ex-assessor do
+62,Arthur Lira,Pessoa,Presidente da Câmara dos Deputados citado,Arthur Lira (PP-AL) disse não se sentir atingido ou pressionado pela operação da
+62,Benedito de Lira,Pessoa,Ex-senador e pai de Arthur Lira,"Benedito de Lira (PP-AL). O presidente da Câmara argumentou, ainda, sem detalhar, que"
+62,Luciano Ferreira Cavalcante,Pessoa,Ex-assessor alvo da operação policial,"Luciano Ferreira Cavalcante, que foi nomeado assessor da liderança do PP na Câmara dos Deputados"
+63,Fundação Nacional dos Povos Indígenas,Organização,Órgão público responsável pelas compras citadas,"Funai de Bolsonaro comprou carne de pescoço superfaturada no AM, diz jornal"
+63,O Estado de S. Paulo,Organização,Veículo citado como origem da informação e notas fiscais,"O Estado de S.Paulo. Segundo notas fiscais avaliadas pelo jornal, o quilo da carne de pes"
+63,Herivaneo Vieira de Oliveira,Pessoa,Prefeito de Humaitá citado na notícia,"Herivaneo Vieira de Oliveira. Ao Estadão, ele negou que houvesse venda desse tipo de carne, que cl"
+64,NASA,Organização,Agência espacial responsável pelo satélite MODIS/Terra,"NASA, que mostram as enchentes transbordando das margens do rio para o sul"
+64,Organização das Nações Unidas,Organização,Organismo internacional cujo secretário-geral se pronunciou,"ONU, classificou o acontecimento como “catástrofe humanitária, econômica"
+64,Twitter,Organização,Plataforma na qual imagens foram comparadas/compartilhadas,"Twitter comparou imagens de satélites capturadas entre os dias 05 e 06, mostr"
+64,Antonio Guterres,Pessoa,Secretário-geral da ONU que comentou o desastre,"Antonio Guterres, secretário-geral da ONU, classificou o acontecimento como “catástrof"
+64,Iban Ameztoy,Pessoa,Usuário que compartilhou imagens de satélite,"Iban Ameztoy compartilhou imagens do satélite MODIS/Terra, da NASA, que mostram as"
+65,99,Organização,Empresa de transporte por aplicativo mencionada,empresas Uber e 99 anunciaram ajustes nos pagamentos repassados aos motoristas. No entan
+65,Associação de Motoristas de Aplicativos de São Paulo,Organização,Entidade representada por seu presidente,"presidente da Amasp, Eduardo Lima de Souza, observou que os preços dinâmicos estão signif"
+65,Uber,Organização,Empresa de transporte por aplicativo mencionada,empresas Uber e 99 anunciaram ajustes nos pagamentos repassados aos motoristas. No entan
+65,Eduardo Lima de Souza,Pessoa,Presidente da Amasp citado na notícia,"Eduardo Lima de Souza, observou que os preços dinâmicos estão significativamente mais altos"
+66,Agência Nacional de Vigilância Sanitária,Organização,Agência reguladora que aprovou a norma,Agência Nacional de Vigilância Sanitária (Anvisa) desta semana vai ampliar o acesso da população a testes rápi
+66,Anvisa,Organização,Forma abreviada da agência reguladora,Anvisa) desta semana vai ampliar o acesso da população a testes rápidos para
+66,Associação Brasileira de Redes de Farmácias e Drogarias,Organização,Entidade que estima a quantidade de exames,Associação Brasileira de Redes de Farmácias e Drogarias (Abrafarma) estima que mais de 40 tipos de exames poderão ser re
+67,Justiça Federal,Organização,Sistema judicial cujo prédio e sistema foram bloqueados ao juiz,Justiça Federal até nova decisão.
+67,Ministério Público Federal,Organização,Instituição mencionada no procedimento,"Ministério Público Federal, neste momento do procedimento"". O juiz também ficará sem acesso ao p"
+67,Tribunal Regional Federal da 4ª Região,Organização,Tribunal que determinou o afastamento,"TRF-4 O juiz Eduardo Appio, à frente da Operação Lava Jato, foi afastado ca"
+67,Eduardo Appio,Pessoa,Juiz afastado cautelarmente,"Eduardo Appio é afastado cautelarmente pelo TRF-4 O juiz Eduardo Appio, à frente da"
+68,Agência Europeia de Medicamentos,Organização,Agência que emitiu opinião favorável à vacina,Agência Europeia de Medicamentos (EMA). Farmacêuticas no mundo todo estão há anos trabalhando na criaç
+68,Anvisa,Organização,Agência reguladora brasileira usada como comparação,"Anvisa no Brasil. A liberação de uso da vacina Arexvy, da gigante farmacêuti"
+68,Food and Drug Administration,Organização,Agência reguladora norte-americana que autorizou a vacina,"FDA, que equivale à Anvisa no Brasil. A liberação de uso da vacina Arexvy"
+68,GSK,Organização,Farmacêutica fabricante da vacina Arexvy,"GSK, ""é um feito importante em termos de saúde pública na prevenção de um"
+68,Moderna,Organização,Laboratório citado na pesquisa de vacina contra VSR,Moderna. A busca é para desenvolver imunizantes que protegem maiores de 60 an
+68,Pfizer,Organização,Laboratório citado na pesquisa de vacina contra VSR,Pfizer e Moderna. A busca é para desenvolver imunizantes que protegem maiore
+68,Peter Marks,Pessoa,Dirigente da FDA que comentou a aprovação da vacina,"Peter Marks, dirigente da FDA. 🦠 O VSR é muito disseminado e contagioso e é conhe"
+69,Fundação Oswaldo Cruz,Organização,Instituição responsável pelo boletim InfoGripe,"Fiocruz  Dados do último Boletim InfoGripe da Fiocruz, divulgados nesta sexta"
+69,Marcelo Gomes,Pessoa,Pesquisador e coordenador do InfoGripe,"pesquisador Marcelo Gomes, coordenador do InfoGripe, o sinal de redução predomina principalment"
+70,Câmara Técnica de Assessoramento em Imunização,Organização,Instância técnica do ministério que avaliará a mudança,"Câmara Técnica de Assessoramento em Imunização do ministério (CTAI), que pode debater sobre em breve. A figura do Zé"
+70,Ministério da Saúde,Organização,Órgão que avalia a mudança no esquema vacinal,Ministério da Saúde quer acabar com gotinha; entenda por quê O Ministério da Saúde avalia
+70,Organização Mundial da Saúde,Organização,Organismo cujas recomendações são consideradas,Organização Mundial da Saúde (OMS) e da Sociedade Brasileira de Imunizações (SBIm). Vitaminas para
+70,Programa Nacional de Imunizações,Organização,Programa público de vacinação citado,"Programa Nacional de Imunizações (PNI) já é feito com três doses iniciais da vacina injetável, seguida"
+70,Sociedade Brasileira de Imunizações,Organização,Entidade cujas recomendações são consideradas,Sociedade Brasileira de Imunizações (SBIm). Vitaminas para a memória? Estudo inédito mostra relação entre
+71,Michael Meaney,Pessoa,Cientista que pesquisou a relação entre cuidado materno e expressão gênica,Michael Meaney perceberam que os filhotes das mães que estavam no extremo positivo d
+71,Moshe Szyf,Pessoa,Cientista que pesquisou a relação entre cuidado materno e expressão gênica,Moshe Szyf e Michael Meaney perceberam que os filhotes das mães que estavam no e
+72,Partido Liberal,Organização,Partido mencionado na vinculação de Valdevan Noventa,"PL-SE) e do deputado estadual Fernando Francischini (PSL-PR). As decisões,"
+72,Partido Podemos,Organização,Partido ao qual Deltan Dallagnol é vinculado,"Podemos-PR) tem efeito imediato. Entretanto, mesmo fora do cargo, Deltan ainda t"
+72,Partido Social Liberal,Organização,Partido mencionado na vinculação de Fernando Francischini,"PSL-PR). As decisões, no entanto, foram canceladas posteriormente pela Segun"
+72,Segunda Turma do STF,Organização,Órgão colegiado que cancelou decisões anteriores,"Segunda Turma da Corte. Recentemente, outro alvo de cassação do TSE recorreu ao STF, mas até"
+72,Supremo Tribunal Federal,Organização,Tribunal ao qual podem ser apresentados recursos,"Supremo Tribunal Federal (STF). Por ser a instância mais alta do Judiciário, o STF tem o poder"
+72,Tribunal Superior Eleitoral,Organização,Tribunal que cassou o mandato,Tribunal Superior Eleitoral (TSE) que determinou a perda de mandato do deputado federal Delta Dal
+72,Ari Vequi,Pessoa,Prefeito de Brusque que recorreu ao STF,"Ari Vequi (MDB), que perdeu o mandato devido ao apoio do empresário Luciano Han"
+72,Deltan Dallagnol,Pessoa,Deputado federal cujo mandato foi cassado,Deltan Dallagnol após ter mandato cassado pelo TSE A decisão do Tribunal Superior Elei
+72,Fernando Francischini,Pessoa,Deputado estadual cuja cassação foi revista anteriormente,"Fernando Francischini (PSL-PR). As decisões, no entanto, foram canceladas posteriormente pe"
+72,Luciano Hang,Pessoa,Empresário citado no contexto da campanha municipal,"Luciano Hang na campanha de 2020. No dia 4 de maio, mesmo dia do julgamento no TSE"
+72,Nunes Marques,Pessoa,Ministro do STF citado em decisões anteriores,"Nunes Marques, do STF, chegou a rever duas cassações impostas pelo TSE: do deputado"
+72,Valdevan Noventa,Pessoa,Deputado cuja cassação foi revista anteriormente,Valdevan Noventa (PL-SE) e do deputado estadual Fernando Francischini (PSL-PR). As dec
+73,Congresso Nacional,Organização,Poder Legislativo que deve aprovar a medida provisória,Congresso Nacional em 120 dias para não perder a validade. O vice-presidente Geraldo Alc
+73,Diário Oficial da União,Organização,Publicação oficial em que a MP foi publicada,Diário Oficial da União e terá de ser aprovada pelo Congresso Nacional em 120 dias para não p
+73,Ministério da Fazenda,Organização,Órgão citado na compensação financeira do programa,"Ministério da Fazenda, será compensado com a alta de R$ 0,03 no litro do diesel a partir de"
+73,"Ministério do Desenvolvimento, Indústria, Comércio e Serviços",Organização,Ministério chefiado por Geraldo Alckmin,"ministro do Desenvolvimento, Indústria, Comércio e Serviços, antecipou durante a tarde que o governo ampliaria o recurso"
+73,Geraldo Alckmin,Pessoa,Vice-presidente e ministro citado,"Geraldo Alckmin, que também é ministro do Desenvolvimento, Indústria, Comércio e Serv"
+73,Luiz Inácio Lula da Silva,Pessoa,Presidente que assinou a medida provisória,presidente Luiz Inácio Lula da Silva assinou nesta sexta-feira (30) medida provisória (MP) que libera mais
+74,Ricky Gervais,Pessoa,Ator e comediante que relatou a infecção,Ricky Gervais relata os efeitos da infecção pelo norovirus; conheça o germe  O come

@@ -1,0 +1,302 @@
+﻿id_amostra,entidade_original,tipo_entidade,contexto_funcao,evidencia_textual
+2,CPI Mista dos Atos Golpistas,Organização,Comissão parlamentar de inquérito que aprovou convocações,A CPI Mista dos Atos Golpistas de 8 de janeiro aprovou
+2,Gabinete de Segurança Institucional,Organização,Órgão do governo federal; nome por extenso do GSI,ex-ministro do Gabinete de Segurança Institucional (GSI)
+2,GSI,Organização,Sigla do Gabinete de Segurança Institucional,"(GSI), Marco Edson Gonçalves Dias"
+2,Marco Edson Gonçalves Dias,Pessoa,Ex-ministro do GSI convocado pela comissão,"a convocação do ex-ministro do Gabinete de Segurança Institucional (GSI), Marco Edson Gonçalves Dias"
+2,Agência Brasília de Inteligência,Organização,Órgão de inteligência citado como local de atuação de Saulo Moura da Cunha,ex-diretor-adjunto da Agência Brasília de Inteligência (Abin)
+2,Abin,Organização,"Sigla da Agência Brasileira de Inteligência, usada no texto","(Abin), Saulo Moura da Cunha"
+2,Saulo Moura da Cunha,Pessoa,Ex-diretor-adjunto da Abin convocado pela CPI,Saulo Moura da Cunha
+2,Jean Lawand Júnior,Pessoa,Coronel convocado pela CPI,convocação do Jean Lawand Júnior
+2,Jair Bolsonaro,Pessoa,Ex-presidente mencionado como referência ao ex-ajudante de ordens,ex-ajudante de ordens de Jair Bolsonaro
+2,Mauro Cid,Pessoa,Ex-ajudante de ordens de Jair Bolsonaro,"ex-ajudante de ordens de Jair Bolsonaro, Mauro Cid"
+2,Randolfe Rodrigues,Pessoa,Líder do governo no Congresso,"o líder do governo no Congresso, Randolfe Rodrigues"
+2,Arthur Maia,Pessoa,Presidente da comissão parlamentar,"afirmou o presidente da comissão, Arthur Maia"
+2,União,Organização,Partido indicado entre parênteses após o nome de Arthur Maia,Arthur Maia (União-BA)
+2,Flávio Dino,Pessoa,Ministro da Justiça citado na investigação,"e do ministro da Justiça, Flávio Dino"
+2,Supremo Tribunal Federal,Organização,Tribunal cujos inquéritos foram solicitados pela comissão,inquéritos que correm no Supremo Tribunal Federal
+3,Ministério da Saúde,Organização,Órgão federal que divulgou dados da campanha de vacinação,Segundo o Ministério da Saúde
+3,Daniel Soranz,Pessoa,Secretário municipal de Saúde do Rio de Janeiro,"disse o secretário municipal de Saúde do Rio, Daniel Soranz"
+4,Nísia Trindade,Pessoa,Ministra da Saúde que defendeu intensificação da vacinação,"A ministra da Saúde, Nísia Trindade"
+4,Ministério da Saúde,Organização,Órgão responsável pelo movimento nacional de vacinação,O Ministério da Saúde ao lado de Estados e municípios
+6,Alexandre de Moraes,Pessoa,Ministro do STF que se posicionou contra o marco temporal,"além de Moraes, também Edson Fachin"
+6,Edson Fachin,Pessoa,Ministro do STF que se posicionou contra o marco temporal,também Edson Fachin
+6,Nunes Marques,Pessoa,Ministro citado como favorável ao marco temporal,e um a favor: Nunes Marques
+6,André Mendonça,Pessoa,Ministro que pediu vista do processo,André Mendonça pediu vista
+6,União,Organização,Ente federativo citado no artigo 231 da Constituição,competindo à União demarcá-las
+8,Associação Brasileira de Defesa do Consumidor,Organização,Entidade responsável pela pesquisa sobre suplementos,"Pesquisa feita pela Associação Brasileira de Defesa do Consumidor, a Proteste"
+8,Proteste,Organização,Nome pelo qual é identificada a associação de defesa do consumidor,"a Proteste, com marcas de suplementos"
+8,Organização Mundial da Saúde,Organização,Organismo internacional citado como referência de recomendação de sódio,recomendado pela Organização Mundial da Saúde
+9,Lula,Pessoa,Presidente da República que confirmou a indicação para o comando do GSI,O presidente Lula (PT) confirmou
+9,PT,Organização,Partido político do presidente Lula,Lula (PT) confirmou
+9,Marcos Antônio Amaro dos Santos,Pessoa,General confirmado para comandar o GSI,o general Marcos Antônio Amaro dos Santos no comando do GSI
+9,GSI,Organização,"Gabinete de Segurança Institucional, órgão sob novo comando",no comando do GSI
+9,José Múcio,Pessoa,Ministro da Defesa presente ao almoço no Palácio do Planalto,"José Múcio, ministro da Defesa, Lula e Amaro"
+9,Exército,Organização,Força militar cujo comandante sugeriu o nome de Amaro,"pelo comandante do Exército, general Tomás Paiva"
+9,Tomás Paiva,Pessoa,General e comandante do Exército que sugeriu Amaro,general Tomás Paiva
+9,Ricardo Cappelli,Pessoa,Responsável interino pelo comando do GSI,sob comando interino de Ricardo Cappelli
+9,Gonçalves Dias,Pessoa,General que deixou o comando do GSI,com a saída do general Gonçalves Dias
+10,Juscelino Filho,Pessoa,Ministro das Comunicações mencionado como genro de Fernando Fialho,"ministro das Comunicações, Juscelino Filho"
+10,Fernando Fialho,Pessoa,Sogro do ministro que despachava no ministério sem cargo público,Fernando Fialho atende na sede da pasta
+10,Antaq,Organização,"Agência Nacional de Transportes Aquaviários, onde Fernando Fialho foi diretor",ele foi diretor da Antaq
+10,Agência Nacional de Transportes Aquaviários,Organização,Nome por extenso da Antaq,Antaq (Agência Nacional de Transportes Aquaviários)
+10,Roseana Sarney,Pessoa,Governadora do Maranhão durante o período em que Fernando Fialho foi secretário,durante o segundo mandato de Roseana Sarney
+10,MDB,Organização,Partido indicado após o nome de Roseana Sarney,Roseana Sarney (MDB)
+11,Pfizer,Organização,Empresa farmacêutica fabricante da vacina bivalente mencionada,imunização com a bivalente da Pfizer
+11,Prefeitura,Organização,Administração municipal responsável pela informação sobre a vacinação na cidade,a Prefeitura informou que a cidade teve o primeiro caso
+11,Organização Mundial da Saúde,Organização,Organismo internacional que acompanha a variante XBB.1.16,acompanhada pela OMS (Organização Mundial da Saúde)
+11,OMS,Organização,Sigla da Organização Mundial da Saúde,pela OMS (Organização Mundial da Saúde)
+12,Kaspersky,Organização,Empresa de segurança digital que identificou o malware,Conforme revelou a Kaspersky
+12,Dmitry Kalinin,Pessoa,Pesquisador da Kaspersky citado na explicação técnica,explica o pesquisador da Kaspersky Dmitry Kalinin
+13,Snap,Organização,Empresa que contratou o executivo de engenharia,As recentes contratações do Snap
+13,Google,Organização,Empresa em que Young trabalhou antes da contratação,foi vice-presidente de engenharia do Google Cloud
+13,Google Cloud,Organização,Unidade/serviço empresarial de nuvem do Google,vice-presidente de engenharia do Google Cloud
+13,Alphabet,Organização,Empresa controladora do Google citada no texto,Google Cloud da Alphabet
+13,YouTube,Organização,Plataforma citada entre os produtos cuja infraestrutura foi desenvolvida,anúncios e YouTube
+13,Young,Pessoa,Executivo contratado pela Snap e ex-vice-presidente de engenharia do Google Cloud,Young foi vice-presidente de engenharia do Google Cloud da Alphabet
+14,Frode Stenseng,Pessoa,Pesquisador da Universidade Norueguesa de Ciência e Tecnologia e principal autor do estudo,"diz Frode Stenseng, da Universidade Norueguesa de Ciência e Tecnologia"
+14,Universidade Norueguesa de Ciência e Tecnologia,Organização,Instituição à qual Frode Stenseng é vinculado,"Frode Stenseng, da Universidade Norueguesa de Ciência e Tecnologia"
+15,Julio Croda,Pessoa,Médico infectologista que alertou sobre febre maculosa,o infectologista Julio Croda
+15,Instituto Adolfo Lutz,Organização,Instituição que confirmou mortes por febre maculosa,pelo Instituto Adolfo Lutz
+16,Universidade Yale,Organização,Universidade dos cientistas responsáveis pela descoberta,"cientistas da Universidade Yale, de Connecticut"
+17,Robert De Niro,Pessoa,Ator citado como pai aos 79 anos,O ator Robert De Niro revelou
+17,Diahnne Abbott,Pessoa,Primeira mulher de Robert De Niro e mãe de dois filhos dele,a atriz Diahnne Abbott
+17,Grace Hightower,Pessoa,Socialite e ex-companheira de Robert De Niro,com a socialite Grace Hightower
+17,Toukie Smith,Pessoa,Modelo que teve filhos gêmeos com Robert De Niro,com a modelo Toukie Smith
+18,Universidade de Washington,Organização,Instituição participante do estudo astronômico,"a Universidade de Washington, o Instituto SETI"
+18,Instituto SETI,Organização,Instituição participante da pesquisa sobre sinais extraterrestres,o Instituto SETI
+18,Universidade de Yale,Organização,Instituição participante do estudo astronômico,Universidade de Yale
+18,Smith College,Organização,Instituição participante do estudo astronômico,e o Smith College
+19,Supremo Tribunal Federal,Organização,Tribunal que julgará denúncias dos atos de 8 de janeiro,O Supremo Tribunal Federal vai analisar
+19,Procuradoria-Geral da República,Organização,Órgão que apresentou as denúncias,denúncias apresentadas pela Procuradoria-Geral da República
+19,Congresso Nacional,Organização,Poder/órgão legislativo cujas instalações foram depredadas,"os prédios do STF, o Congresso Nacional"
+19,STF,Organização,Sigla do Supremo Tribunal Federal usada no texto,prédios do STF
+19,Alexandre de Moraes,Pessoa,Ministro relator dos processos,"o ministro Alexandre de Moraes, relator dos processos"
+19,Dias Toffoli,Pessoa,Ministro que acompanha o voto do relator,os ministros Dias Toffoli
+19,Cármen Lúcia,Pessoa,Ministra que acompanha o voto do relator,Cármen Lúcia
+19,Edson Fachin,Pessoa,Ministro que acompanha o voto do relator,e Edson Fachin
+20,Ricardo Salles,Pessoa,Deputado federal e ex-ministro que criticou possível apoio partidário a Ricardo Nunes,O deputado federal Ricardo Salles
+20,PL,Organização,Partido de Ricardo Salles,(PL) mostrou sua insatisfação
+20,Ricardo Nunes,Pessoa,Prefeito de São Paulo citado como possível candidato apoiado pelo PL,"ao atual prefeito, Ricardo Nunes"
+20,MDB,Organização,Partido de Ricardo Nunes e Marta Suplicy,Ricardo Nunes (MDB)
+20,Jair Bolsonaro,Pessoa,Ex-presidente citado no contexto da disputa partidária,aproximação de Bolsonaro com Nunes
+20,Antonio Carlos Rodrigues,Pessoa,Deputado federal citado como nome que representaria ligação do PL com o PT,o deputado federal Antonio Carlos Rodrigues
+20,PT,Organização,Partido citado na disputa política,ligação do PL com o PT
+20,Dilma Rousseff,Pessoa,Ex-presidente citada como referência ao antigo cargo de Antonio Carlos Rodrigues,ex-ministro de Dilma Rousseff
+20,Marta Suplicy,Pessoa,Secretária de Relações Internacionais de São Paulo e ex-prefeita citada,cita o nome de Marta Suplicy
+21,Decathlon,Organização,Marca/empresa francesa responsável pelo conceito de bicicleta elétrica,a marca francesa
+22,Google,Organização,Empresa que contestou a nova lei canadense sobre notícias,O Google argumentou que a nova lei do Canadá
+22,Pablo Rodriguez,Pessoa,Ministro do Patrimônio que apresentou a lei,"Pablo Rodriguez, ministro do Patrimônio"
+22,News Media Alliance,Organização,Grupo global da indústria de mídia citado no debate legislativo,presidente do grupo global da indústria News Media Alliance
+22,Danielle Coffey,Pessoa,Presidente da News Media Alliance,"Danielle Coffey, afirma que Parlamento canadense"
+22,Parlamento canadense,Organização,Instituição legislativa cuja aprovação da lei foi elogiada,Parlamento canadense “deveria ser aplaudido
+24,LinkedIn,Organização,Empresa que anunciou demissões e saída do serviço InCareer na China,O LinkedIn é apenas mais uma das empresas de tecnologia
+24,Meta,Organização,Empresa citada por ter anunciado uma terceira rodada de demissões,a Meta divulgou uma terceira rodada de demissões
+24,amazon,Organização,Empresa citada entre as que anunciaram cortes,amazon
+24,Clubhouse,Organização,Empresa citada entre as que anunciaram cortes,o Clubhouse também anunciaram cortes
+25,NASA,Organização,Agência espacial associada ao projeto de robô de exploração,Robô cobra da NASA vai buscar vida
+29,Denver Coleman,Pessoa,Bebê submetida à cirurgia intrauterina,A menina Denver Coleman
+29,Kenyatta Coleman,Pessoa,Mãe de Denver Coleman,"disse a mãe, Kenyatta Coleman"
+29,Darren Orbach,Pessoa,Médico e principal autor do artigo sobre o procedimento,"disse Darren Orbach, codiretor"
+29,Centro de Intervenções e Cirurgia Cerebrovascular do Hospital Infantil de Boston,Organização,Centro médico dirigido por Darren Orbach,codiretor do Centro de Intervenções e Cirurgia Cerebrovascular do Hospital Infantil de Boston
+29,Hospital Infantil de Boston,Organização,Hospital ao qual o centro médico está vinculado,do Hospital Infantil de Boston
+29,Escola de Medicina de Harvard,Organização,Instituição em que Darren Orbach é professor associado,professor associado de radiologia da Escola de Medicina de Harvard
+29,Harvard,Organização,Instituição identificada no nome da escola de medicina,Escola de Medicina de Harvard
+30,Estado Islâmico,Organização,Grupo que destruiu o sítio arqueológico de Nimrud,cidade tomada pelo Estado Islâmico em 2014
+30,Ishtar,Pessoa,Deusa histórica representada em fragmento de monumento,a deusa Ishtar dentro de um símbolo de estrela
+30,Adad-Nirari III,Pessoa,Rei assírio associado ao palácio descoberto em Nimrud,um rei assirio conhecido como Adad-Nirari III
+31,Rogério Carvalho,Pessoa,Senador que acusou Silvinei Vasques de apoiar tentativa de golpe,O senador Rogério Carvalho (PT-SE) afirmou
+31,PT,Organização,Partido indicado após o nome de Rogério Carvalho,Rogério Carvalho (PT-SE)
+31,Silvinei Vasques,Pessoa,Ex-diretor da Polícia Rodoviária Federal citado no depoimento,ex-diretor da PRF (Polícia Rodoviária Federal) Silvinei Vasques
+31,Polícia Rodoviária Federal,Organização,Corporação dirigida por Silvinei Vasques,ex-diretor da PRF (Polícia Rodoviária Federal)
+31,PRF,Organização,Sigla da Polícia Rodoviária Federal,diretor da PRF
+31,coronel Cid,Pessoa,Militar citado como alvo de quebra de sigilo no contexto da investigação,revelações da quebra de sigilo do coronel Cid
+32,União Brasil,Organização,Partido cuja votação na Câmara é analisada,A União Brasil é o partido
+32,Diap,Organização,"Departamento Inter sindical de Assessoria Parlamentar, responsável pela pesquisa citada",mostra pesquisa do Diap (Departamento Intersindical de Assessoria Parlamentar)
+32,Departamento Intersindical de Assessoria Parlamentar,Organização,Nome por extenso do Diap,Diap (Departamento Intersindical de Assessoria Parlamentar)
+32,Lula,Pessoa,Presidente cujos projetos são votados na Câmara,projetos de Lula na Câmara
+32,Câmara dos Deputados,Organização,Casa legislativa em que são analisadas as votações,na Câmara dos Deputados
+32,Comunicações,Organização,"Ministério entregue à União Brasil, citado pelo nome abreviado da pasta",Comunicações (Juscelino Filho)
+32,Juscelino Filho,Pessoa,Ministro das Comunicações,Comunicações (Juscelino Filho)
+32,Turismo,Organização,Ministério entregue à União Brasil,Turismo (Daniela Carneiro)
+32,Daniela Carneiro,Pessoa,Ministra do Turismo,Turismo (Daniela Carneiro)
+32,Integração e Desenvolvimento Regional,Organização,Ministério entregue à União Brasil,Integração e Desenvolvimento Regional (Waldez Góes)
+32,Waldez Góes,Pessoa,Ministro da Integração e Desenvolvimento Regional,(Waldez Góes)
+32,PT,Organização,Partido citado entre os que receberam ministérios,"PT, PCdoB, PDT, PSB, PSOL, Rede, PSD e MDB"
+32,PCdoB,Organização,Partido citado entre os que receberam ministérios,"PCdoB, PDT, PSB"
+32,PDT,Organização,Partido citado entre os que receberam ministérios,"PCdoB, PDT, PSB"
+32,PSB,Organização,Partido citado entre os que receberam ministérios,"PDT, PSB, PSOL"
+32,PSOL,Organização,Partido citado entre os que receberam ministérios,"PSOL, Rede, PSD e MDB"
+32,Rede,Organização,Partido citado entre os que receberam ministérios,"PSOL, Rede, PSD e MDB"
+32,PSD,Organização,Partido citado entre os que receberam ministérios,"Rede, PSD e MDB"
+32,MDB,Organização,Partido citado entre os que receberam ministérios,PSD e MDB
+33,Nísia Trindade,Pessoa,Ministra da Saúde participante da reunião interministerial,Nísia Trindade
+33,Marina Silva,Pessoa,Ministra do Meio Ambiente e Mudança do Clima,Marina Silva
+33,Carlos Fávaro,Pessoa,Ministro da Agricultura e Pecuária,Carlos Fávaro
+33,Ministério da Saúde,Organização,Órgão que divulgou o comunicado sobre a operação,comunicado divulgado pelo Ministério da Saúde
+33,Meio Ambiente e Mudança do Clima,Organização,Pasta ministerial envolvida na resposta à gripe aviária,do Meio Ambiente e Mudança do Clima
+33,Ministério da Agricultura e Pecuária,Organização,Pasta ministerial que declarou emergência zoossanitária,ministro da Agricultura e Pecuária
+33,Diário Oficial da União,Organização,Veículo oficial em que a portaria foi publicada,publicada numa edição extra do Diário Oficial da União
+33,Organização Mundial de Saúde Animal,Organização,Organismo internacional citado sobre o status sanitário brasileiro,perante a Organização Mundial de Saúde Animal
+34,Arthur Lira,Pessoa,Presidente da Câmara e personagem central da investigação e disputa política,cerco da Justiça a Arthur Lira
+34,Polícia Federal,Organização,Órgão que realizou operação contra aliados de Lira,ser alvo da Polícia Federal
+34,PF,Organização,Sigla da Polícia Federal,Operação da PF
+34,Supremo Tribunal Federal,Organização,Tribunal perante o qual Lira poderia ser julgado,julgamento no Supremo Tribunal Federal
+34,Operação Hefesto,Organização,Operação aberta para investigar supostas fraudes em compras públicas,A Operação Hefesto foi aberta
+34,Luciano Cavalcante,Pessoa,Ex-assessor de Arthur Lira e alvo da operação,Um dos principais alvos da ação foi Luciano Cavalcante
+34,Renan Calheiros,Pessoa,"Senador e opositor de Arthur Lira, citado em ação por crime contra a honra","ao senador Renan Calheiros, um de seus principais opositores"
+38,Cármen Lúcia,Pessoa,Ministra do TSE que votou pela inelegibilidade de Jair Bolsonaro,A ministra Cármen Lúcia
+38,TSE,Organização,"Tribunal Superior Eleitoral, onde ocorreu o julgamento",do TSE (Tribunal Superior Eleitoral)
+38,Tribunal Superior Eleitoral,Organização,Nome por extenso do TSE,TSE (Tribunal Superior Eleitoral)
+38,Jair Bolsonaro,Pessoa,Ex-presidente julgado por abuso de poder político,condenar o ex-presidente Jair Bolsonaro
+38,Braga Netto,Pessoa,Ex-ministro citado na ressalva do voto de Cármen Lúcia,com a ressalva para salvar Braga Netto
+38,TV Brasil,Organização,Emissora pública usada para transmitir o evento citado no julgamento,Bolsonaro utilizou a TV Brasil para transmitir o evento
+40,Ministério da Saúde,Organização,Órgão que ampliou a vacinação contra influenza,movimento do Ministério da Saúde
+40,Nísia Trindade,Pessoa,Ministra da Saúde que fez apelo pela vacinação,"destacou a ministra da Saúde, Nísia Trindade"
+40,Instituti Butantan,Organização,Instituição fabricante das doses distribuídas,produzidas pelo Instituti Butantan
+41,Anfavea,Organização,Associação que divulgou dados de emplacamentos de eletrificados,a Anfavea liberou o número de emplacamentos
+42,Ministério da Saúde,Organização,Órgão que divulgou a cobertura vacinal infantil,segundo o Ministério da Saúde
+42,Luiz Artur Caldeira,Pessoa,Coordenador de vigilância sanitária de São Paulo,"coordenador de vigilância sanitária de São Paulo, Luiz Artur Caldeira"
+42,Fiocruz,Organização,Instituição responsável pelo Boletim InfoGripe,"Boletim InfoGripe, da Fiocruz"
+42,Marcelo Gomes,Pessoa,Coordenador do Boletim InfoGripe,"Marcelo Gomes, coordenador do Boletim InfoGripe"
+44,American Heart Association,Organização,Associação que emitiu declaração científica sobre declínio cognitivo após AVC,O alerta foi feito pela American Heart Association
+44,American Stroke Association,Organização,Associação que emitiu declaração científica em conjunto com a AHA,em conjunto com a American Stroke Association
+44,Nada El Husseini,Pessoa,Médica e presidente do comitê de redação da declaração,disse a médica Nada El Husseini
+44,Duke University Medical Center,Organização,Centro médico universitário em que Nada El Husseini é professora,no Duke University Medical Center
+46,Genial/Quaest,Organização,Instituições responsáveis pela pesquisa eleitoral,pesquisa da Genial/Quaest
+46,Jair Bolsonaro,Pessoa,Ex-presidente avaliado na pesquisa e alvo de julgamento eleitoral,julgamento de Jair Bolsonaro
+46,TSE,Organização,Tribunal Superior Eleitoral responsável pelo julgamento mencionado,no Tribunal Superior Eleitoral (TSE)
+46,Tribunal Superior Eleitoral,Organização,Nome por extenso do TSE,Tribunal Superior Eleitoral (TSE)
+46,Lula,Pessoa,Presidente e candidato cujos eleitores são analisados na pesquisa,eleitores que votaram no presidente Lula
+46,Tarcísio de Freitas,Pessoa,Nome apontado como preferido para substituir Bolsonaro no campo bolsonarista,Tarcísio de Freitas (33%)
+46,Michele Bolsonaro,Pessoa,Nome apontado como possível substituta de Bolsonaro,Michele Bolsonaro (24%)
+46,Romeu Zema,Pessoa,Nome apontado como possível substituto de Bolsonaro,Romeu Zema (11%)
+47,Lula,Pessoa,Presidente que criticou a taxa de juros,O presidente Lula (PT) voltou a criticar
+47,PT,Organização,Partido indicado após o nome do presidente,Lula (PT)
+47,Stellantis,Organização,Empresa cuja fábrica foi visitada pelo presidente,visita à fábrica da Stellantis
+47,Serasa,Organização,Empresa/serviço de proteção ao crédito citado no contexto de inadimplência,Estão pendurados no Serasa
+47,Jair Bolsonaro,Pessoa,Ex-presidente mencionado indiretamente pelo presidente,ex-presidente Jair Bolsonaro
+48,Organização Mundial da Saúde,Organização,Organismo internacional citado como fonte sobre causas de morte,segundo a Organização Mundial da Saúde (OMS)
+48,OMS,Organização,Sigla da Organização Mundial da Saúde,(OMS)
+48,ONU,Organização,"Organização das Nações Unidas, citada na projeção populacional",previsão de aumento de população mundial da ONU
+49,André Mendonça,Pessoa,Ministro cujo placar de aprovação é usado como comparação,acima dos 47 obtidos por André Mendonça
+49,Lula,Pessoa,Presidente cujo governo é usado como termômetro político,do governo Lula
+49,PSD,Organização,Partido citado na composição da base governista no Senado,"PSD (10), União Brasil"
+49,União Brasil,Organização,Partido citado na composição da base governista no Senado,"União Brasil (11), MDB"
+49,MDB,Organização,Partido citado na composição da base governista no Senado,"MDB (10), PT"
+49,PT,Organização,Partido citado na composição da base governista no Senado,"PT (9), PDT"
+49,PDT,Organização,Partido citado na composição da base governista no Senado,"PDT (2), PSB"
+49,PSB,Organização,Partido citado na composição da base governista no Senado,PSB (2) e Rede
+49,Rede,Organização,Partido citado na composição da base governista no Senado,PSB (2) e Rede (1)
+49,Sergio Moro,Pessoa,Senador que não apoiaria a indicação de Zanin,Sergio Moro (União-PR)
+49,Carlos Portinho,Pessoa,Parlamentar da oposição que anunciou apoio ao indicado,Carlos Portinho (PL-RJ)
+49,PL,Organização,Partido de Carlos Portinho e Ciro Nogueira,Carlos Portinho (PL-RJ)
+49,Mecias de Jesus,Pessoa,Parlamentar da oposição que anunciou apoio ao indicado,Mecias de Jesus (Republicanos-RR)
+49,Republicanos,Organização,Partido indicado após o nome de Mecias de Jesus,(Republicanos-RR)
+49,Plínio Valério,Pessoa,Parlamentar da oposição que anunciou apoio ao indicado,Plínio Valério (PSDB-AM)
+49,PSDB,Organização,Partido indicado após o nome de Plínio Valério,(PSDB-AM)
+49,Ciro Nogueira,Pessoa,Parlamentar da oposição que anunciou apoio ao indicado,Ciro Nogueira (PL-PI)
+49,Zanin,Pessoa,Jurista indicado ao STF cuja aprovação pelo Senado é discutida,Zanin sob votação em meio a otimismo nascente
+51,TikTok,Organização,Plataforma de rede social analisada na pesquisa,principalmente o TikTok
+51,Instagram,Organização,Plataforma de rede social citada na pesquisa,"TikTok, Instagram e Snapchat"
+51,Snapchat,Organização,Plataforma de rede social citada na pesquisa,Instagram e Snapchat
+52,OpenAI,Organização,Empresa que propôs a criação de órgão regulador internacional de IA,fundador da OpenAI
+52,Sam Altman,Pessoa,Fundador da OpenAI,"o fundador da OpenAI, Sam Altman"
+52,Greg Brockman,Pessoa,Presidente da OpenAI,"o presidente, Greg Brockman"
+52,Ilya Sutskever,Pessoa,Cientista-chefe da OpenAI,"o cientista-chefe, Ilya Sutskever"
+52,Agência Internacional de Energia Atômica,Organização,Organismo internacional citado como modelo de regulador,a Agência Internacional de Energia Atômica (AIEA)
+52,AIEA,Organização,Sigla da Agência Internacional de Energia Atômica,(AIEA) como um exemplo
+52,ONU,Organização,"Organização das Nações Unidas, à qual a AIEA é vinculada",órgão oficial da ONU
+53,NASA,Organização,Agência espacial mencionada em boatos sobre as esferas,as bolas foram levadas pela NASA
+55,Organização Mundial da Saúde,Organização,Organismo internacional cujo diretor-geral fez o alerta,diretor-geral da Organização Mundial da Saúde (OMS)
+55,OMS,Organização,Sigla da Organização Mundial da Saúde,da Organização Mundial da Saúde (OMS)
+55,Tedros Adhanom Ghebreyesus,Pessoa,Diretor-geral da OMS que alertou sobre novas variantes,"o diretor-geral da Organização Mundial da Saúde (OMS), Tedros Adhanom Ghebreyesus"
+56,Disney,Organização,Empresa que processou o governo da Flórida e é parte do conflito,Desde que a Disney nos processou
+56,Bob Iger,Pessoa,CEO da Disney que criticou as ações de DeSantis,"o CEO da Disney, Bob Iger"
+56,DeSantis,Pessoa,Governador da Flórida envolvido no conflito com a Disney,ações de DeSantis
+56,Disney World,Organização,Parque/complexo empresarial citado como grande empregador,A Disney World é o maior empregador
+58,Polícia Federal,Organização,Órgão que marcou o depoimento de Anderson Torres,A Polícia Federal (PF) definiu uma nova data
+58,PF,Organização,Sigla da Polícia Federal,(PF) definiu uma nova data
+58,Anderson Torres,Pessoa,Ex-ministro da Justiça investigado,do ex-ministro da Justiça Anderson Torres
+58,Flávio Reis,Pessoa,Delegado responsável pela investigação,investigação é conduzida pelo delegado Flávio Reis
+58,Luiz Inácio Lula da Silva,Pessoa,Presidente citado como referência aos redutos eleitorais,do presidente Luiz Inácio Lula da Silva
+58,PT,Organização,Partido indicado após o nome do presidente Lula,Luiz Inácio Lula da Silva (PT)
+58,Alexandre de Moraes,Pessoa,Ministro do STF que determinou a remarcação do depoimento,O ministro Alexandre de Moraes
+58,Supremo Tribunal Federal,Organização,Tribunal de que Alexandre de Moraes é ministro,do Supremo Tribunal Federal (STF)
+58,STF,Organização,Sigla do Supremo Tribunal Federal,"(STF), mandou a PF remarcar"
+58,Governo do Distrito Federal,Organização,Governo que avaliou a transferência de Anderson Torres,o Governo do Distrito Federal descartou transferir
+59,Organização Mundial de Saúde,Organização,Organismo internacional que anunciou o fim da emergência global,A Organização Mundial de Saúde (OMS) anunciou
+59,OMS,Organização,Sigla da Organização Mundial de Saúde,(OMS) anunciou na sexta-feira
+59,Tedros Adhanom Ghebreyesus,Pessoa,Diretor-geral da OMS que comentou a continuidade da ameaça,"O diretor-geral da OMS, Tedros Adhanom Ghebreyesus"
+59,Michael Ryan,Pessoa,Diretor-executivo da OMS que comentou a continuidade da pandemia,Michael Ryan
+60,Linxi “Jim” Fan,Pessoa,Pesquisador que colocou ChatGPT em um bot de Minecraft,"Linxi “Jim” Fan, quando pegou a versão mais recente"
+61,Ministério dos Direitos Humanos e da Cidadania,Organização,Ministério que forneceu os dados sobre denúncias de abandono,dados do Ministério dos Direitos Humanos e da Cidadania
+61,Alexandre da Silva,Pessoa,Secretário nacional dos Direitos da Pessoa Idosa citado na notícia,"Segundo Alexandre da Silva, secretário nacional de Direitos da Pessoa Idosa"
+62,Arthur Lira,Pessoa,Presidente da Câmara dos Deputados e personagem da declaração,"o presidente da Câmara dos Deputados, Arthur Lira"
+62,Câmara dos Deputados,Organização,Casa legislativa presidida por Arthur Lira,presidente da Câmara dos Deputados
+62,Polícia Federal,Organização,Órgão responsável pela operação que investiga fraude,operação da Polícia Federal
+62,PF,Organização,Sigla da Polícia Federal,operação da PF
+62,Luciano Ferreira Cavalcante,Pessoa,Ex-assessor de Arthur Lira e alvo da operação,Luciano Ferreira Cavalcante
+62,Benedito de Lira,Pessoa,Ex-senador e pai de Arthur Lira,o ex-senador Benedito de Lira
+62,PP,Organização,"Partido Progressistas, indicado após nomes de Lira e Cavalcante",(PP-AL)
+62,Justiça Federal,Organização,Instituição cujas decisões são mencionadas por Arthur Lira,decisões da Justiça Federal
+63,Funai,Organização,Fundação responsável pelas compras de carne destinadas a indígenas,funcionários da Funai compraram carne
+63,Herivaneo Vieira de Oliveira,Pessoa,Prefeito de Humaitá citado como pai do proprietário da empresa fornecedora,"prefeito de Humaitá (AM), Herivaneo Vieira de Oliveira"
+64,Antonio Guterres,Pessoa,Secretário-geral da ONU que classificou a enchente como catástrofe,"Antonio Guterres, secretário-geral da ONU"
+64,ONU,Organização,"Organização das Nações Unidas, cujo secretário-geral se pronunciou",secretário-geral da ONU
+64,NASA,Organização,Agência espacial responsável pelo satélite cujas imagens foram compartilhadas,"satélite MODIS/Terra, da NASA"
+64,Iban Ameztoy,Pessoa,Usuário que compartilhou imagens do satélite,Iban Ameztoy compartilhou imagens
+65,Uber,Organização,Empresa de transporte por aplicativo que anunciou ajustes de pagamentos,as empresas Uber e 99 anunciaram ajustes
+65,99,Organização,Empresa de transporte por aplicativo que anunciou ajustes de pagamentos,Uber e 99 anunciaram ajustes
+65,Amasp,Organização,Associação mencionada por meio de seu presidente,"O presidente da Amasp, Eduardo Lima de Souza"
+65,Eduardo Lima de Souza,Pessoa,Presidente da Amasp que comentou o aumento das tarifas,"presidente da Amasp, Eduardo Lima de Souza"
+66,Agência Nacional de Vigilância Sanitária,Organização,Agência reguladora responsável pela decisão sobre exames em farmácias,Agência Nacional de Vigilância Sanitária (Anvisa)
+66,Anvisa,Organização,Sigla da Agência Nacional de Vigilância Sanitária,(Anvisa) desta semana
+66,Associação Brasileira de Redes de Farmácias e Drogarias,Organização,Entidade que estima a quantidade de exames disponíveis nas farmácias,Associação Brasileira de Redes de Farmácias e Drogarias (Abrafarma)
+66,Abrafarma,Organização,Sigla da Associação Brasileira de Redes de Farmácias e Drogarias,(Abrafarma) estima
+67,Eduardo Appio,Pessoa,Juiz afastado cautelarmente da 13ª Vara de Curitiba,O juiz Eduardo Appio
+67,Operação Lava Jato,Organização,Operação judicial à frente da qual o juiz atuava,à frente da Operação Lava Jato
+67,TRF-4,Organização,Tribunal Regional Federal da 4ª Região que determinou o afastamento,pelo TRF-4 (Tribunal Regional Federal da 4ª Região)
+67,Tribunal Regional Federal da 4ª Região,Organização,Nome por extenso do TRF-4,TRF-4 (Tribunal Regional Federal da 4ª Região)
+67,Ministério Público Federal,Organização,Órgão cuja oitiva foi dispensada naquele momento,ouvir o Ministério Público Federal
+68,FDA,Organização,Agência reguladora norte-americana que autorizou a vacina,agência reguladora norte-americana FDA
+68,Anvisa,Organização,Agência reguladora brasileira citada como equivalente da FDA,equivale à Anvisa no Brasil
+68,GSK,Organização,Empresa farmacêutica fabricante da vacina Arexvy,gigante farmacêutica britânica GSK
+68,Peter Marks,Pessoa,Dirigente da FDA que comentou a aprovação,"afirmou, em nota, Peter Marks"
+68,Agência Europeia de Medicamentos,Organização,Agência que emitiu opinião favorável à vacina,Agência Europeia de Medicamentos (EMA)
+68,EMA,Organização,Sigla da Agência Europeia de Medicamentos,(EMA)
+68,Pfizer,Organização,Laboratório que trabalha no desenvolvimento de imunizantes contra VSR,estão Pfizer e Moderna
+68,Moderna,Organização,Laboratório que trabalha no desenvolvimento de imunizantes contra VSR,Pfizer e Moderna
+69,Fiocruz,Organização,Instituição responsável pelo Boletim InfoGripe,Boletim InfoGripe da Fiocruz
+69,Marcelo Gomes,Pessoa,Pesquisador e coordenador do InfoGripe,Segundo o pesquisador Marcelo Gomes
+70,Ministério da Saúde,Organização,Órgão que avalia substituir a vacina oral contra pólio,O Ministério da Saúde avalia
+70,Programa Nacional de Imunizações,Organização,Programa federal que define o esquema de vacinação,no Programa Nacional de Imunizações (PNI)
+70,PNI,Organização,Sigla do Programa Nacional de Imunizações,(PNI) já é feito
+70,Organização Mundial da Saúde,Organização,Organismo internacional cujas recomendações orientariam a mudança,recomendações da Organização Mundial da Saúde (OMS)
+70,OMS,Organização,Sigla da Organização Mundial da Saúde,(OMS) e da Sociedade Brasileira de Imunizações
+70,Sociedade Brasileira de Imunizações,Organização,Sociedade científica citada como referência para a mudança,Sociedade Brasileira de Imunizações (SBIm)
+70,SBIm,Organização,Sigla da Sociedade Brasileira de Imunizações,(SBIm)
+70,Câmara Técnica de Assessoramento em Imunização,Organização,Instância técnica do ministério que avaliará a mudança,Câmara Técnica de Assessoramento em Imunização do ministério (CTAI)
+70,CTAI,Organização,Sigla da Câmara Técnica de Assessoramento em Imunização,"(CTAI), que pode debater"
+71,Moshe Szyf,Pessoa,Cientista que estudou a relação entre comportamento materno e genes em ratos,Os cientistas Moshe Szyf e Michael Meaney perceberam
+71,Michael Meaney,Pessoa,Cientista que estudou a relação entre comportamento materno e genes em ratos,Moshe Szyf e Michael Meaney
+72,Tribunal Superior Eleitoral,Organização,Tribunal que cassou o mandato de Deltan Dallagnol,A decisão do Tribunal Superior Eleitoral (TSE)
+72,TSE,Organização,Sigla do Tribunal Superior Eleitoral,(TSE) que determinou a perda de mandato
+72,Deltan Dallagnol,Pessoa,Deputado federal que teve o mandato cassado,deputado federal Delta Dallagnol
+72,Podemos,Organização,Partido indicado após o nome de Deltan Dallagnol,(Podemos-PR)
+72,Supremo Tribunal Federal,Organização,Tribunal ao qual Dallagnol pode recorrer,Supremo Tribunal Federal (STF)
+72,STF,Organização,Sigla do Supremo Tribunal Federal,(STF)
+72,Nunes Marques,Pessoa,Ministro do STF que reviu cassações anteriores,o ministro Nunes Marques
+72,Valdevan Noventa,Pessoa,Deputado federal cuja cassação foi revista por Nunes Marques,do deputado federal Valdevan Noventa
+72,Fernando Francischini,Pessoa,Deputado estadual cuja cassação foi revista por Nunes Marques,do deputado estadual Fernando Francischini
+72,Segunda Turma,Organização,Órgão colegiado do STF que cancelou decisões anteriores,pela Segunda Turma da Corte
+72,Ari Vequi,Pessoa,Prefeito de Brusque que perdeu o mandato e recorreu ao STF,"o prefeito de Brusque, Ari Vequi"
+72,Luciano Hang,Pessoa,Empresário cujo apoio à campanha de Ari Vequi é citado,apoio do empresário Luciano Hang
+72,Câmara dos Vereadores,Organização,Órgão legislativo municipal cujo presidente assumiu interinamente,o presidente da Câmara dos Vereadores
+73,Luiz Inácio Lula da Silva,Pessoa,Presidente que assinou a medida provisória,O presidente Luiz Inácio Lula da Silva assinou
+73,Geraldo Alckmin,Pessoa,Vice-presidente e ministro que antecipou a ampliação do programa,O vice-presidente Geraldo Alckmin
+73,"Desenvolvimento, Indústria, Comércio e Serviços",Organização,Pasta ministerial comandada por Geraldo Alckmin,"ministro do Desenvolvimento, Indústria, Comércio e Serviços"
+73,Ministério da Fazenda,Organização,Pasta que informou como o aumento do benefício será compensado,conforme O Ministério da Fazenda
+73,Congresso Nacional,Organização,Poder legislativo que precisa aprovar a medida provisória,aprovada pelo Congresso Nacional
+73,Diário Oficial da União,Organização,Publicação oficial em que a medida provisória foi publicada,publicada em edição extra do Diário Oficial da União
+74,Ricky Gervais,Pessoa,Ator e comediante que relatou a infecção por norovírus,O comediante Ricky Gervais compartilhou
+74,Twitter,Organização,Plataforma em que Ricky Gervais compartilhou seu relato,compartilhou no Twitter sua experiência

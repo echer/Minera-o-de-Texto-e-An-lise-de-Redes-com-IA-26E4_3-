@@ -1,0 +1,224 @@
+﻿Id,Label,Tipo,Noticias_com_mencao,Ids_noticias,Variantes_extraidas,Mencoes_R1,Mencoes_R2,Decisao_dicionario,Noticias_Saude,Noticias_Ciencia_Tecnologia,Noticias_Politica,Mencoes_Saude,Mencoes_Ciencia_Tecnologia,Mencoes_Politica,Campos_presentes,Campos_tematicos
+O001,99,Organização,1,ID-65,99,1,1,Manter,,ID-65,,0,1,0,1,Ciência e Tecnologia
+O002,Abin,Organização,1,ID-2,Abin,1,1,Manter como sigla; validar expansão,,,ID-2,0,0,1,1,Política
+O003,Agência Brasília de Inteligência,Organização,1,ID-2,Agência Brasília de Inteligência,0,1,Manter,,,ID-2,0,0,1,1,Política
+O004,Agência Europeia de Medicamentos,Organização,1,ID-68,Agência Europeia de Medicamentos | EMA,1,2,Consolidar | Manter,ID-68,,,1,0,0,1,Saúde
+O005,Agência Internacional de Energia Atômica,Organização,1,ID-52,AIEA | Agência Internacional de Energia Atômica,1,2,Consolidar | Manter,,ID-52,,0,1,0,1,Ciência e Tecnologia
+O006,Agência Nacional de Transportes Aquaviários,Organização,1,ID-10,Agência Nacional de Transportes Aquaviários | Antaq,1,2,Consolidar | Manter,,,ID-10,0,0,1,1,Política
+O007,Agência Nacional de Vigilância Sanitária,Organização,1,ID-66,Agência Nacional de Vigilância Sanitária,1,1,Manter,ID-66,,,1,0,0,1,Saúde
+O008,Alphabet,Organização,1,ID-13,Alphabet,1,1,Manter,,ID-13,,0,1,0,1,Ciência e Tecnologia
+O009,Amasp,Organização,1,ID-65,Amasp,0,1,Manter,,ID-65,,0,1,0,1,Ciência e Tecnologia
+O010,Amazon,Organização,1,ID-24,Amazon | amazon,1,1,Consolidar | Manter,,ID-24,,0,1,0,1,Ciência e Tecnologia
+O011,American Heart Association,Organização,1,ID-44,American Heart Association,1,1,Manter,ID-44,,,1,0,0,1,Saúde
+O012,American Stroke Association,Organização,1,ID-44,American Stroke Association,1,1,Manter,ID-44,,,1,0,0,1,Saúde
+O013,Anvisa,Organização,2,ID-66; ID-68,Anvisa,2,2,Manter,ID-66; ID-68,,,2,0,0,1,Saúde
+O014,Assembleia Mundial da Saúde,Organização,1,ID-55,Assembleia Mundial da Saúde,1,0,Manter,ID-55,,,1,0,0,1,Saúde
+O015,Associação Brasileira de Defesa do Consumidor,Organização,1,ID-8,Associação Brasileira de Defesa do Consumidor,0,1,Manter,ID-8,,,1,0,0,1,Saúde
+O016,Associação Brasileira de Redes de Farmácias e Drogarias,Organização,1,ID-66,Abrafarma | Associação Brasileira de Redes de Farmácias e Drogarias,1,2,Consolidar | Manter,ID-66,,,1,0,0,1,Saúde
+O017,Associação Nacional dos Fabricantes de Veículos Automotores,Organização,1,ID-41,Anfavea | Associação Nacional dos Fabricantes de Veículos Automotores,1,1,Consolidar | Manter,,ID-41,,0,1,0,1,Ciência e Tecnologia
+O018,Associação de Motoristas de Aplicativos de São Paulo,Organização,1,ID-65,Associação de Motoristas de Aplicativos de São Paulo,1,0,Manter,,ID-65,,0,1,0,1,Ciência e Tecnologia
+O019,CPI Mista dos Atos Golpistas,Organização,1,ID-2,CPI Mista dos Atos Golpistas,0,1,Manter,,,ID-2,0,0,1,1,Política
+O020,CPI dos Atos Golpistas,Organização,1,ID-2,CPI dos Atos Golpistas,1,0,Manter,,,ID-2,0,0,1,1,Política
+O021,CPMI do 8 de Janeiro,Organização,1,ID-2,CPMI do 8 de Janeiro,1,0,Manter,,,ID-2,0,0,1,1,Política
+O022,CTAI,Organização,1,ID-70,CTAI,0,1,Manter,ID-70,,,1,0,0,1,Saúde
+O023,Centro de Intervenções e Cirurgia Cerebrovascular do Hospital Infantil de Boston,Organização,1,ID-29,Centro de Intervenções e Cirurgia Cerebrovascular do Hospital Infantil de Boston,0,1,Manter,,ID-29,,0,1,0,1,Ciência e Tecnologia
+O024,Clubhouse,Organização,1,ID-24,Clubhouse,1,1,Manter,,ID-24,,0,1,0,1,Ciência e Tecnologia
+O025,Congresso Nacional,Organização,3,ID-2; ID-19; ID-73,Congresso Nacional,2,2,Manter,,,ID-2; ID-19; ID-73,0,0,3,1,Política
+O026,Câmara Técnica de Assessoramento em Imunização,Organização,1,ID-70,Câmara Técnica de Assessoramento em Imunização,1,1,Manter,ID-70,,,1,0,0,1,Saúde
+O027,Câmara dos Deputados,Organização,3,ID-32; ID-34; ID-62,Câmara dos Deputados,2,2,Manter,,,ID-32; ID-34; ID-62,0,0,3,1,Política
+O028,Câmara dos Vereadores,Organização,1,ID-72,Câmara dos Vereadores,0,1,Manter,,,ID-72,0,0,1,1,Política
+O029,Decathlon,Organização,1,ID-21,Decathlon,1,1,Manter,,ID-21,,0,1,0,1,Ciência e Tecnologia
+O030,Departamento Intersindical de Assessoria Parlamentar,Organização,1,ID-32,Departamento Intersindical de Assessoria Parlamentar | Diap,0,2,Consolidar | Manter,,,ID-32,0,0,1,1,Política
+O031,Disney,Organização,1,ID-56,Disney,1,1,Manter,,ID-56,,0,1,0,1,Ciência e Tecnologia
+O032,Duke University Medical Center,Organização,1,ID-44,Duke University Medical Center,1,1,Manter,ID-44,,,1,0,0,1,Saúde
+O033,Escola de Medicina de Harvard,Organização,1,ID-29,Escola de Medicina de Harvard,1,1,Manter,,ID-29,,0,1,0,1,Ciência e Tecnologia
+O034,Estado Islâmico,Organização,1,ID-30,Estado Islâmico,1,1,Manter,,ID-30,,0,1,0,1,Ciência e Tecnologia
+O035,Exército,Organização,1,ID-9,Exército,0,1,Manter com contexto,,,ID-9,0,0,1,1,Política
+O036,Exército Brasileiro,Organização,1,ID-9,Exército Brasileiro,1,0,Manter,,,ID-9,0,0,1,1,Política
+O037,Food and Drug Administration,Organização,1,ID-68,FDA | Food and Drug Administration,1,1,Consolidar | Manter,ID-68,,,1,0,0,1,Saúde
+O038,Fundação Nacional dos Povos Indígenas,Organização,1,ID-63,Funai | Fundação Nacional dos Povos Indígenas,1,1,Consolidar | Manter,,,ID-63,0,0,1,1,Política
+O039,Fundação Oswaldo Cruz,Organização,2,ID-42; ID-69,Fiocruz | Fundação Oswaldo Cruz,1,2,Consolidar | Manter,ID-42; ID-69,,,2,0,0,1,Saúde
+O040,GSK,Organização,1,ID-68,GSK,1,1,Manter,ID-68,,,1,0,0,1,Saúde
+O041,Gabinete de Segurança Institucional,Organização,2,ID-2; ID-9,GSI | Gabinete de Segurança Institucional,1,3,Consolidar | Manter,,,ID-2; ID-9,0,0,2,1,Política
+O042,Genial/Quaest,Organização,1,ID-46,Genial/Quaest,0,1,Manter,,,ID-46,0,0,1,1,Política
+O043,Google,Organização,3,ID-12; ID-13; ID-22,Google,3,2,Manter,,ID-12; ID-13; ID-22,,0,3,0,1,Ciência e Tecnologia
+O044,Governo do Canadá,Organização,1,ID-22,Governo do Canadá,1,0,Manter,,ID-22,,0,1,0,1,Ciência e Tecnologia
+O045,Governo do Distrito Federal,Organização,1,ID-58,Governo do Distrito Federal,0,1,Manter,,,ID-58,0,0,1,1,Política
+O046,Harvard,Organização,1,ID-29,Harvard,0,1,Manter,,ID-29,,0,1,0,1,Ciência e Tecnologia
+O047,Hospital Infantil de Boston,Organização,1,ID-29,Hospital Infantil de Boston,1,1,Manter,,ID-29,,0,1,0,1,Ciência e Tecnologia
+O048,Instituto Adolfo Lutz,Organização,1,ID-15,Instituto Adolfo Lutz,0,1,Manter,ID-15,,,1,0,0,1,Saúde
+O049,Instituto Butantan,Organização,1,ID-40,Instituti Butantan,0,1,Corrigir grafia,ID-40,,,1,0,0,1,Saúde
+O050,Instituto SETI,Organização,1,ID-18,Instituto SETI,0,1,Manter,,ID-18,,0,1,0,1,Ciência e Tecnologia
+O051,Justiça Federal,Organização,2,ID-62; ID-67,Justiça Federal,2,1,Manter,,,ID-62; ID-67,0,0,2,1,Política
+O052,Kaspersky,Organização,1,ID-12,Kaspersky,0,1,Manter,,ID-12,,0,1,0,1,Ciência e Tecnologia
+O053,LinkedIn,Organização,1,ID-24,LinkedIn,1,1,Manter,,ID-24,,0,1,0,1,Ciência e Tecnologia
+O054,Meta,Organização,2,ID-22; ID-24,Meta,2,1,Manter,,ID-22; ID-24,,0,2,0,1,Ciência e Tecnologia
+O055,Ministério Público Federal,Organização,1,ID-67,Ministério Público Federal,1,1,Manter,,,ID-67,0,0,1,1,Política
+O056,Ministério da Agricultura e Pecuária,Organização,1,ID-33,Ministério da Agricultura e Pecuária,1,1,Manter,ID-33,,,1,0,0,1,Saúde
+O057,Ministério da Defesa,Organização,1,ID-9,Ministério da Defesa,1,0,Manter,,,ID-9,0,0,1,1,Política
+O058,Ministério da Fazenda,Organização,1,ID-73,Ministério da Fazenda,1,1,Manter,,,ID-73,0,0,1,1,Política
+O059,Ministério da Integração e do Desenvolvimento Regional,Organização,1,ID-32,Integração e Desenvolvimento Regional,0,1,Corrigir para nome institucional,,,ID-32,0,0,1,1,Política
+O060,Ministério da Justiça,Organização,1,ID-58,Ministério da Justiça,1,0,Manter,,,ID-58,0,0,1,1,Política
+O061,Ministério da Saúde,Organização,6,ID-3; ID-4; ID-33; ID-40; ID-42; ID-70,Ministério da Saúde,6,6,Manter,ID-3; ID-4; ID-33; ID-40; ID-42; ID-70,,,6,0,0,1,Saúde
+O062,Ministério das Comunicações,Organização,1,ID-32,Comunicações,0,1,Corrigir para nome institucional,,,ID-32,0,0,1,1,Política
+O063,"Ministério do Desenvolvimento, Indústria, Comércio e Serviços",Organização,1,ID-73,"Desenvolvimento, Indústria, Comércio e Serviços | Ministério do Desenvolvimento, Indústria, Comércio e Serviços",1,1,Corrigir para nome institucional | Manter,,,ID-73,0,0,1,1,Política
+O064,Ministério do Meio Ambiente e Mudança do Clima,Organização,1,ID-33,Meio Ambiente e Mudança do Clima,0,1,Corrigir para nome institucional,ID-33,,,1,0,0,1,Saúde
+O065,Ministério do Turismo,Organização,1,ID-32,Turismo,0,1,Corrigir para nome institucional,,,ID-32,0,0,1,1,Política
+O066,Ministério dos Direitos Humanos e da Cidadania,Organização,1,ID-61,Ministério dos Direitos Humanos e da Cidadania,1,1,Manter,,,ID-61,0,0,1,1,Política
+O067,Moderna,Organização,1,ID-68,Moderna,1,1,Manter,ID-68,,,1,0,0,1,Saúde
+O068,Movimento Democrático Brasileiro,Organização,4,ID-10; ID-20; ID-32; ID-49,MDB | Movimento Democrático Brasileiro,1,4,Consolidar | Manter,,,ID-10; ID-20; ID-32; ID-49,0,0,4,1,Política
+O069,NASA,Organização,3,ID-25; ID-53; ID-64,NASA,3,3,Manter,,ID-25; ID-53; ID-64,,0,3,0,1,Ciência e Tecnologia
+O070,News Media Alliance,Organização,1,ID-22,News Media Alliance,1,1,Manter,,ID-22,,0,1,0,1,Ciência e Tecnologia
+O071,O Estado de S. Paulo,Organização,1,ID-63,O Estado de S. Paulo,1,0,Manter,,,ID-63,0,0,1,1,Política
+O072,OpenAI,Organização,2,ID-52; ID-60,OpenAI,2,1,Manter,,ID-52; ID-60,,0,2,0,1,Ciência e Tecnologia
+O073,Operação Hefesto,Organização,1,ID-34,Operação Hefesto,0,1,Manter,,,ID-34,0,0,1,1,Política
+O074,Operação Lava Jato,Organização,1,ID-67,Operação Lava Jato,0,1,Manter,,,ID-67,0,0,1,1,Política
+O075,Organização Mundial da Saúde,Organização,6,ID-8; ID-11; ID-48; ID-55; ID-59; ID-70,OMS | Organização Mundial da Saúde | Organização Mundial de Saúde,5,11,Consolidar | Manter,ID-8; ID-55; ID-59; ID-70,ID-11; ID-48,,4,2,0,2,Saúde; Ciência e Tecnologia
+O076,Organização Mundial de Saúde Animal,Organização,1,ID-33,Organização Mundial de Saúde Animal,1,1,Manter,ID-33,,,1,0,0,1,Saúde
+O077,Organização das Nações Unidas,Organização,3,ID-48; ID-52; ID-64,ONU | Organização das Nações Unidas,3,3,Consolidar | Manter,,ID-48; ID-52; ID-64,,0,3,0,1,Ciência e Tecnologia
+O078,PNI,Organização,1,ID-70,PNI,0,1,Manter,ID-70,,,1,0,0,1,Saúde
+O079,Palácio do Planalto,Organização,1,ID-2,Palácio do Planalto,1,0,Manter,,,ID-2,0,0,1,1,Política
+O080,Parlamento canadense,Organização,1,ID-22,Parlamento canadense,1,1,Manter,,ID-22,,0,1,0,1,Ciência e Tecnologia
+O081,Partido Comunista do Brasil,Organização,1,ID-32,PCdoB,0,1,Consolidar,,,ID-32,0,0,1,1,Política
+O082,Partido Democrático Trabalhista,Organização,2,ID-32; ID-49,PDT | Partido Democrático Trabalhista,1,2,Consolidar | Manter,,,ID-32; ID-49,0,0,2,1,Política
+O083,Partido Liberal,Organização,3,ID-20; ID-49; ID-72,PL | Partido Liberal,2,2,Consolidar | Manter,,,ID-20; ID-49; ID-72,0,0,3,1,Política
+O084,Partido Podemos,Organização,1,ID-72,Partido Podemos,1,0,Manter,,,ID-72,0,0,1,1,Política
+O085,Partido Progressistas,Organização,1,ID-62,Partido Progressistas,1,0,Manter,,,ID-62,0,0,1,1,Política
+O086,Partido Social Democrático,Organização,2,ID-32; ID-49,PSD | Partido Social Democrático,1,2,Consolidar | Manter,,,ID-32; ID-49,0,0,2,1,Política
+O087,Partido Social Liberal,Organização,1,ID-72,Partido Social Liberal,1,0,Manter,,,ID-72,0,0,1,1,Política
+O088,Partido Socialismo e Liberdade,Organização,1,ID-32,PSOL,0,1,Consolidar,,,ID-32,0,0,1,1,Política
+O089,Partido Socialista Brasileiro,Organização,2,ID-32; ID-49,PSB | Partido Socialista Brasileiro,1,2,Consolidar | Manter,,,ID-32; ID-49,0,0,2,1,Política
+O090,Partido da Social Democracia Brasileira,Organização,1,ID-49,PSDB,0,1,Consolidar,,,ID-49,0,0,1,1,Política
+O091,Partido dos Trabalhadores,Organização,7,ID-9; ID-20; ID-31; ID-32; ID-47; ID-49; ID-58,PT | Partido dos Trabalhadores,1,7,Consolidar | Manter,,,ID-9; ID-20; ID-31; ID-32; ID-47; ID-49; ID-58,0,0,7,1,Política
+O092,Pfizer,Organização,2,ID-11; ID-68,Pfizer,2,2,Manter,ID-68,ID-11,,1,1,0,2,Saúde; Ciência e Tecnologia
+O093,Podemos,Organização,1,ID-72,Podemos,0,1,Manter,,,ID-72,0,0,1,1,Política
+O094,Polícia Federal,Organização,3,ID-34; ID-58; ID-62,PF | Polícia Federal,2,6,Consolidar | Manter,,,ID-34; ID-58; ID-62,0,0,3,1,Política
+O095,Polícia Rodoviária Federal,Organização,2,ID-31; ID-58,PRF | Polícia Rodoviária Federal,2,2,Consolidar | Manter,,,ID-31; ID-58,0,0,2,1,Política
+O096,Prefeitura,Organização,1,ID-11,Prefeitura,0,1,Manter com denominação genérica,,ID-11,,0,1,0,1,Ciência e Tecnologia
+O097,Prefeitura de São Paulo,Organização,1,ID-11,Prefeitura de São Paulo,1,0,Manter,,ID-11,,0,1,0,1,Ciência e Tecnologia
+O098,Prefeitura do Rio de Janeiro,Organização,1,ID-3,Prefeitura do Rio de Janeiro,1,0,Manter,ID-3,,,1,0,0,1,Saúde
+O099,Procuradoria-Geral da República,Organização,1,ID-19,Procuradoria-Geral da República,0,1,Manter,,,ID-19,0,0,1,1,Política
+O100,Programa Nacional de Imunizações,Organização,1,ID-70,Programa Nacional de Imunizações,1,1,Manter,ID-70,,,1,0,0,1,Saúde
+O101,Progressistas,Organização,1,ID-62,PP,0,1,Consolidar,,,ID-62,0,0,1,1,Política
+O102,Proteste,Organização,1,ID-8,Proteste,1,1,Manter,ID-8,,,1,0,0,1,Saúde
+O103,Quaest,Organização,1,ID-46,Quaest,1,0,Manter,,,ID-46,0,0,1,1,Política
+O104,Rede,Organização,2,ID-32; ID-49,Rede,0,2,Manter,,,ID-32; ID-49,0,0,2,1,Política
+O105,Rede Sustentabilidade,Organização,1,ID-49,Rede Sustentabilidade,1,0,Manter,,,ID-49,0,0,1,1,Política
+O106,Republicanos,Organização,1,ID-49,Republicanos,0,1,Manter,,,ID-49,0,0,1,1,Política
+O107,Segunda Turma do STF,Organização,1,ID-72,Segunda Turma do STF,1,0,Manter,,,ID-72,0,0,1,1,Política
+O108,Segunda Turma do Supremo Tribunal Federal,Organização,1,ID-72,Segunda Turma,0,1,Corrigir para Segunda Turma do STF,,,ID-72,0,0,1,1,Política
+O109,Senado Federal,Organização,1,ID-49,Senado Federal,1,0,Manter,,,ID-49,0,0,1,1,Política
+O110,Serasa,Organização,1,ID-47,Serasa,1,1,Manter,,,ID-47,0,0,1,1,Política
+O111,Smith College,Organização,1,ID-18,Smith College,0,1,Manter,,ID-18,,0,1,0,1,Ciência e Tecnologia
+O112,Snap,Organização,1,ID-13,Snap,1,1,Manter,,ID-13,,0,1,0,1,Ciência e Tecnologia
+O113,Sociedade Brasileira de Imunizações,Organização,1,ID-70,SBIm | Sociedade Brasileira de Imunizações,1,2,Consolidar | Manter,ID-70,,,1,0,0,1,Saúde
+O114,Stellantis,Organização,1,ID-47,Stellantis,1,1,Manter,,,ID-47,0,0,1,1,Política
+O115,Supremo Tribunal Federal,Organização,5,ID-2; ID-19; ID-34; ID-58; ID-72,STF | Supremo Tribunal Federal,2,8,Consolidar | Manter,,,ID-2; ID-19; ID-34; ID-58; ID-72,0,0,5,1,Política
+O116,TV Brasil,Organização,1,ID-38,TV Brasil,0,1,Manter,,,ID-38,0,0,1,1,Política
+O117,Tribunal Regional Federal da 4ª Região,Organização,1,ID-67,TRF-4 | Tribunal Regional Federal da 4ª Região,1,2,Consolidar | Manter,,,ID-67,0,0,1,1,Política
+O118,Tribunal Superior Eleitoral,Organização,3,ID-38; ID-46; ID-72,TSE | Tribunal Superior Eleitoral,3,6,Consolidar | Manter,,,ID-38; ID-46; ID-72,0,0,3,1,Política
+O119,Uber,Organização,1,ID-65,Uber,1,1,Manter,,ID-65,,0,1,0,1,Ciência e Tecnologia
+O120,Universidade Norueguesa de Ciência e Tecnologia,Organização,1,ID-14,Universidade Norueguesa de Ciência e Tecnologia,0,1,Manter,ID-14,,,1,0,0,1,Saúde
+O121,Universidade Yale,Organização,1,ID-16,Universidade Yale,0,1,Manter,ID-16,,,1,0,0,1,Saúde
+O122,Universidade de Washington,Organização,1,ID-18,Universidade de Washington,0,1,Manter,,ID-18,,0,1,0,1,Ciência e Tecnologia
+O123,Universidade de Yale,Organização,1,ID-18,Universidade de Yale,0,1,Manter,,ID-18,,0,1,0,1,Ciência e Tecnologia
+O124,União (ente federativo),Organização,1,ID-6,União,0,1,Manter como entidade distinta,,,ID-6,0,0,1,1,Política
+O125,União Brasil,Organização,3,ID-2; ID-32; ID-49,União | União Brasil,2,3,Consolidar por contexto | Manter,,,ID-2; ID-32; ID-49,0,0,3,1,Política
+P126,Alexandre da Silva,Pessoa,1,ID-61,Alexandre da Silva,1,1,Manter,,,ID-61,0,0,1,1,Política
+P127,Alexandre de Moraes,Pessoa,3,ID-6; ID-19; ID-58,Alexandre de Moraes,1,3,Manter,,,ID-6; ID-19; ID-58,0,0,3,1,Política
+P128,Anderson Torres,Pessoa,1,ID-58,Anderson Torres,1,1,Manter,,,ID-58,0,0,1,1,Política
+P129,André Mendonça,Pessoa,2,ID-6; ID-49,André Mendonça,2,2,Manter,,,ID-6; ID-49,0,0,2,1,Política
+P130,Antonio Carlos Rodrigues,Pessoa,1,ID-20,Antonio Carlos Rodrigues,0,1,Manter,,,ID-20,0,0,1,1,Política
+P131,Antonio Guterres,Pessoa,1,ID-64,Antonio Guterres,1,1,Manter,,ID-64,,0,1,0,1,Ciência e Tecnologia
+P132,Ari Vequi,Pessoa,1,ID-72,Ari Vequi,1,1,Manter,,,ID-72,0,0,1,1,Política
+P133,Arthur Lira,Pessoa,2,ID-34; ID-62,Arthur Lira,2,2,Manter,,,ID-34; ID-62,0,0,2,1,Política
+P134,Arthur Maia,Pessoa,1,ID-2,Arthur Maia,1,1,Manter,,,ID-2,0,0,1,1,Política
+P135,Benedito de Lira,Pessoa,1,ID-62,Benedito de Lira,1,1,Manter,,,ID-62,0,0,1,1,Política
+P136,Bob Iger,Pessoa,1,ID-56,Bob Iger,1,1,Manter,,ID-56,,0,1,0,1,Ciência e Tecnologia
+P137,Braga Netto,Pessoa,1,ID-38,Braga Netto,0,1,Manter,,,ID-38,0,0,1,1,Política
+P138,Carlos Fávaro,Pessoa,1,ID-33,Carlos Fávaro,1,1,Manter,ID-33,,,1,0,0,1,Saúde
+P139,Carlos Portinho,Pessoa,1,ID-49,Carlos Portinho,0,1,Manter,,,ID-49,0,0,1,1,Política
+P140,Ciro Nogueira,Pessoa,1,ID-49,Ciro Nogueira,0,1,Manter,,,ID-49,0,0,1,1,Política
+P141,Cristiano Zanin,Pessoa,1,ID-49,Cristiano Zanin,1,0,Manter,,,ID-49,0,0,1,1,Política
+P142,Cármen Lúcia,Pessoa,2,ID-19; ID-38,Cármen Lúcia,1,2,Manter,,,ID-19; ID-38,0,0,2,1,Política
+P143,Daniel Soranz,Pessoa,1,ID-3,Daniel Soranz,1,1,Manter,ID-3,,,1,0,0,1,Saúde
+P144,Daniela Carneiro,Pessoa,1,ID-32,Daniela Carneiro,0,1,Manter,,,ID-32,0,0,1,1,Política
+P145,Danielle Coffey,Pessoa,1,ID-22,Danielle Coffey,1,1,Manter,,ID-22,,0,1,0,1,Ciência e Tecnologia
+P146,Darren Orbach,Pessoa,1,ID-29,Darren Orbach,1,1,Manter,,ID-29,,0,1,0,1,Ciência e Tecnologia
+P147,Deltan Dallagnol,Pessoa,1,ID-72,Deltan Dallagnol,1,1,Manter,,,ID-72,0,0,1,1,Política
+P148,Denver Coleman,Pessoa,1,ID-29,Denver Coleman,1,1,Manter,,ID-29,,0,1,0,1,Ciência e Tecnologia
+P149,Diahnne Abbott,Pessoa,1,ID-17,Diahnne Abbott,0,1,Manter,ID-17,,,1,0,0,1,Saúde
+P150,Dias Toffoli,Pessoa,1,ID-19,Dias Toffoli,0,1,Manter,,,ID-19,0,0,1,1,Política
+P151,Dilma Rousseff,Pessoa,1,ID-20,Dilma Rousseff,0,1,Manter,,,ID-20,0,0,1,1,Política
+P152,Dmitry Kalinin,Pessoa,1,ID-12,Dmitry Kalinin,0,1,Manter,,ID-12,,0,1,0,1,Ciência e Tecnologia
+P153,Edson Fachin,Pessoa,2,ID-6; ID-19,Edson Fachin,1,2,Manter,,,ID-6; ID-19,0,0,2,1,Política
+P154,Eduardo Appio,Pessoa,1,ID-67,Eduardo Appio,1,1,Manter,,,ID-67,0,0,1,1,Política
+P155,Eduardo Lima de Souza,Pessoa,1,ID-65,Eduardo Lima de Souza,1,1,Manter,,ID-65,,0,1,0,1,Ciência e Tecnologia
+P156,Fernando Fialho,Pessoa,1,ID-10,Fernando Fialho,1,1,Manter,,,ID-10,0,0,1,1,Política
+P157,Fernando Francischini,Pessoa,1,ID-72,Fernando Francischini,1,1,Manter,,,ID-72,0,0,1,1,Política
+P158,Flávio Dino,Pessoa,1,ID-2,Flávio Dino,0,1,Manter,,,ID-2,0,0,1,1,Política
+P159,Flávio Reis,Pessoa,1,ID-58,Flávio Reis,1,1,Manter,,,ID-58,0,0,1,1,Política
+P160,Frode Stenseng,Pessoa,1,ID-14,Frode Stenseng,0,1,Manter,ID-14,,,1,0,0,1,Saúde
+P161,G. Dias,Pessoa,1,ID-2,G. Dias,1,0,Manter,,,ID-2,0,0,1,1,Política
+P162,Geraldo Alckmin,Pessoa,1,ID-73,Geraldo Alckmin,1,1,Manter,,,ID-73,0,0,1,1,Política
+P163,Gonçalves Dias,Pessoa,1,ID-9,Gonçalves Dias,1,1,Manter,,,ID-9,0,0,1,1,Política
+P164,Grace Hightower,Pessoa,1,ID-17,Grace Hightower,0,1,Manter,ID-17,,,1,0,0,1,Saúde
+P165,Greg Brockman,Pessoa,1,ID-52,Greg Brockman,1,1,Manter,,ID-52,,0,1,0,1,Ciência e Tecnologia
+P166,Herivaneo Vieira de Oliveira,Pessoa,1,ID-63,Herivaneo Vieira de Oliveira,1,1,Manter,,,ID-63,0,0,1,1,Política
+P167,Iban Ameztoy,Pessoa,1,ID-64,Iban Ameztoy,1,1,Manter,,ID-64,,0,1,0,1,Ciência e Tecnologia
+P168,Ilya Sutskever,Pessoa,1,ID-52,Ilya Sutskever,1,1,Manter,,ID-52,,0,1,0,1,Ciência e Tecnologia
+P169,Jair Bolsonaro,Pessoa,5,ID-2; ID-20; ID-38; ID-46; ID-47,Jair Bolsonaro,3,5,Manter,,,ID-2; ID-20; ID-38; ID-46; ID-47,0,0,5,1,Política
+P170,Jean Lawand Júnior,Pessoa,1,ID-2,Jean Lawand Júnior,0,1,Manter,,,ID-2,0,0,1,1,Política
+P171,José Múcio,Pessoa,1,ID-9,José Múcio,1,1,Manter,,,ID-9,0,0,1,1,Política
+P172,Julio Croda,Pessoa,1,ID-15,Julio Croda,0,1,Manter,ID-15,,,1,0,0,1,Saúde
+P173,Juscelino Filho,Pessoa,2,ID-10; ID-32,Juscelino Filho,1,2,Manter,,,ID-10; ID-32,0,0,2,1,Política
+P174,Kenyatta Coleman,Pessoa,1,ID-29,Kenyatta Coleman,1,1,Manter,,ID-29,,0,1,0,1,Ciência e Tecnologia
+P175,Lawand,Pessoa,1,ID-2,Lawand,1,0,Manter,,,ID-2,0,0,1,1,Política
+P176,Linxi “Jim” Fan,Pessoa,1,ID-60,Linxi “Jim” Fan,1,1,Manter,,ID-60,,0,1,0,1,Ciência e Tecnologia
+P177,Luciano Cavalcante,Pessoa,1,ID-34,Luciano Cavalcante,0,1,Manter,,,ID-34,0,0,1,1,Política
+P178,Luciano Ferreira Cavalcante,Pessoa,1,ID-62,Luciano Ferreira Cavalcante,1,1,Manter,,,ID-62,0,0,1,1,Política
+P179,Luciano Hang,Pessoa,1,ID-72,Luciano Hang,1,1,Manter,,,ID-72,0,0,1,1,Política
+P180,Luiz Artur Caldeira,Pessoa,1,ID-42,Luiz Artur Caldeira,0,1,Manter,ID-42,,,1,0,0,1,Saúde
+P181,Luiz Inácio Lula da Silva,Pessoa,8,ID-9; ID-32; ID-34; ID-46; ID-47; ID-49; ID-58; ID-73,Luiz Inácio Lula da Silva | Lula,6,7,Consolidar | Manter,,,ID-9; ID-32; ID-34; ID-46; ID-47; ID-49; ID-58; ID-73,0,0,8,1,Política
+P182,Marcelo Gomes,Pessoa,2,ID-42; ID-69,Marcelo Gomes,1,2,Manter,ID-42; ID-69,,,2,0,0,1,Saúde
+P183,Marco Edson Gonçalves Dias,Pessoa,1,ID-2,Marco Edson Gonçalves Dias,0,1,Manter,,,ID-2,0,0,1,1,Política
+P184,Marcos Antônio Amaro dos Santos,Pessoa,1,ID-9,Marcos Antônio Amaro dos Santos,1,1,Manter,,,ID-9,0,0,1,1,Política
+P185,Marina Silva,Pessoa,1,ID-33,Marina Silva,1,1,Manter,ID-33,,,1,0,0,1,Saúde
+P186,Marta Suplicy,Pessoa,1,ID-20,Marta Suplicy,0,1,Manter,,,ID-20,0,0,1,1,Política
+P187,Mauro Cid,Pessoa,1,ID-2,Mauro Cid,0,1,Manter,,,ID-2,0,0,1,1,Política
+P188,Mecias de Jesus,Pessoa,1,ID-49,Mecias de Jesus,0,1,Manter,,,ID-49,0,0,1,1,Política
+P189,Michael Meaney,Pessoa,1,ID-71,Michael Meaney,1,1,Manter,ID-71,,,1,0,0,1,Saúde
+P190,Michael Ryan,Pessoa,1,ID-59,Michael Ryan,1,1,Manter,ID-59,,,1,0,0,1,Saúde
+P191,Michele Bolsonaro,Pessoa,1,ID-46,Michele Bolsonaro,0,1,Manter,,,ID-46,0,0,1,1,Política
+P192,Moshe Szyf,Pessoa,1,ID-71,Moshe Szyf,1,1,Manter,ID-71,,,1,0,0,1,Saúde
+P193,Nada El Husseini,Pessoa,1,ID-44,Nada El Husseini,1,1,Manter,ID-44,,,1,0,0,1,Saúde
+P194,Nunes Marques,Pessoa,2,ID-6; ID-72,Nunes Marques,2,2,Manter,,,ID-6; ID-72,0,0,2,1,Política
+P195,Nísia Trindade,Pessoa,3,ID-4; ID-33; ID-40,Nísia Trindade,2,3,Manter,ID-4; ID-33; ID-40,,,3,0,0,1,Saúde
+P196,Pablo Rodriguez,Pessoa,1,ID-22,Pablo Rodriguez,1,1,Manter,,ID-22,,0,1,0,1,Ciência e Tecnologia
+P197,Peter Marks,Pessoa,1,ID-68,Peter Marks,1,1,Manter,ID-68,,,1,0,0,1,Saúde
+P198,Plínio Valério,Pessoa,1,ID-49,Plínio Valério,0,1,Manter,,,ID-49,0,0,1,1,Política
+P199,Randolfe Rodrigues,Pessoa,1,ID-2,Randolfe Rodrigues,0,1,Manter,,,ID-2,0,0,1,1,Política
+P200,Renan Calheiros,Pessoa,1,ID-34,Renan Calheiros,0,1,Manter,,,ID-34,0,0,1,1,Política
+P201,Ricardo Cappelli,Pessoa,1,ID-9,Ricardo Cappelli,1,1,Manter,,,ID-9,0,0,1,1,Política
+P202,Ricardo Nunes,Pessoa,1,ID-20,Ricardo Nunes,1,1,Manter,,,ID-20,0,0,1,1,Política
+P203,Ricardo Salles,Pessoa,1,ID-20,Ricardo Salles,1,1,Manter,,,ID-20,0,0,1,1,Política
+P204,Ricky Gervais,Pessoa,1,ID-74,Ricky Gervais,1,1,Manter,ID-74,,,1,0,0,1,Saúde
+P205,Robert De Niro,Pessoa,1,ID-17,Robert De Niro,1,1,Manter,ID-17,,,1,0,0,1,Saúde
+P206,Rogério Carvalho,Pessoa,1,ID-31,Rogério Carvalho,0,1,Manter,,,ID-31,0,0,1,1,Política
+P207,Romeu Zema,Pessoa,1,ID-46,Romeu Zema,0,1,Manter,,,ID-46,0,0,1,1,Política
+P208,Ron DeSantis,Pessoa,1,ID-56,DeSantis | Ron DeSantis,1,1,Consolidar | Manter,,ID-56,,0,1,0,1,Ciência e Tecnologia
+P209,Roseana Sarney,Pessoa,1,ID-10,Roseana Sarney,1,1,Manter,,,ID-10,0,0,1,1,Política
+P210,Ryan Roslansky,Pessoa,1,ID-24,Ryan Roslansky,1,0,Manter,,ID-24,,0,1,0,1,Ciência e Tecnologia
+P211,Sam Altman,Pessoa,1,ID-52,Sam Altman,1,1,Manter,,ID-52,,0,1,0,1,Ciência e Tecnologia
+P212,Saulo Moura da Cunha,Pessoa,1,ID-2,Saulo Moura da Cunha,0,1,Manter,,,ID-2,0,0,1,1,Política
+P213,Sergio Moro,Pessoa,1,ID-49,Sergio Moro,0,1,Manter,,,ID-49,0,0,1,1,Política
+P214,Silvinei Vasques,Pessoa,1,ID-31,Silvinei Vasques,1,1,Manter,,,ID-31,0,0,1,1,Política
+P215,Tarcísio de Freitas,Pessoa,1,ID-46,Tarcísio de Freitas,0,1,Manter,,,ID-46,0,0,1,1,Política
+P216,Tedros Adhanom Ghebreyesus,Pessoa,2,ID-55; ID-59,Tedros Adhanom Ghebreyesus,2,2,Manter,ID-55; ID-59,,,2,0,0,1,Saúde
+P217,Tomás Paiva,Pessoa,1,ID-9,Tomás Paiva,1,1,Manter,,,ID-9,0,0,1,1,Política
+P218,Toukie Smith,Pessoa,1,ID-17,Toukie Smith,0,1,Manter,ID-17,,,1,0,0,1,Saúde
+P219,Valdevan Noventa,Pessoa,1,ID-72,Valdevan Noventa,1,1,Manter,,,ID-72,0,0,1,1,Política
+P220,Waldez Góes,Pessoa,1,ID-32,Waldez Góes,0,1,Manter,,,ID-32,0,0,1,1,Política
+P221,Young,Pessoa,1,ID-13,Young,0,1,Manter com nome incompleto,,ID-13,,0,1,0,1,Ciência e Tecnologia
+P222,Zanin,Pessoa,1,ID-49,Zanin,0,1,Manter,,,ID-49,0,0,1,1,Política
+P223,coronel Cid,Pessoa,1,ID-31,coronel Cid,0,1,Manter com ressalva,,,ID-31,0,0,1,1,Política

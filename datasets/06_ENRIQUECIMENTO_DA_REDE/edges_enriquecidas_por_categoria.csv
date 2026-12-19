@@ -1,0 +1,1134 @@
+﻿Source,Target,Weight,Peso_Saude,Peso_Ciencia_Tecnologia,Peso_Politica,Categorias_conectadas,Noticias_Saude,Noticias_Ciencia_Tecnologia,Noticias_Politica,Type,Entidade_origem,Tipo_origem,Entidade_destino,Tipo_destino
+O091,P181,5,0,0,5,1,,,9;32;47;49;58,Undirected,Partido dos Trabalhadores,Organização,Luiz Inácio Lula da Silva,Pessoa
+O061,P195,3,3,0,0,1,4;33;40,,,Undirected,Ministério da Saúde,Organização,Nísia Trindade,Pessoa
+O068,O091,3,0,0,3,1,,,20;32;49,Undirected,Movimento Democrático Brasileiro,Organização,Partido dos Trabalhadores,Organização
+O025,O115,2,0,0,2,1,,,2;19,Undirected,Congresso Nacional,Organização,Supremo Tribunal Federal,Organização
+O027,O094,2,0,0,2,1,,,34;62,Undirected,Câmara dos Deputados,Organização,Polícia Federal,Organização
+O027,P133,2,0,0,2,1,,,34;62,Undirected,Câmara dos Deputados,Organização,Arthur Lira,Pessoa
+O027,P181,2,0,0,2,1,,,32;34,Undirected,Câmara dos Deputados,Organização,Luiz Inácio Lula da Silva,Pessoa
+O039,P182,2,2,0,0,1,42;69,,,Undirected,Fundação Oswaldo Cruz,Organização,Marcelo Gomes,Pessoa
+O068,O082,2,0,0,2,1,,,32;49,Undirected,Movimento Democrático Brasileiro,Organização,Partido Democrático Trabalhista,Organização
+O068,O083,2,0,0,2,1,,,20;49,Undirected,Movimento Democrático Brasileiro,Organização,Partido Liberal,Organização
+O068,O086,2,0,0,2,1,,,32;49,Undirected,Movimento Democrático Brasileiro,Organização,Partido Social Democrático,Organização
+O068,O089,2,0,0,2,1,,,32;49,Undirected,Movimento Democrático Brasileiro,Organização,Partido Socialista Brasileiro,Organização
+O068,O104,2,0,0,2,1,,,32;49,Undirected,Movimento Democrático Brasileiro,Organização,Rede,Organização
+O068,O125,2,0,0,2,1,,,32;49,Undirected,Movimento Democrático Brasileiro,Organização,União Brasil,Organização
+O068,P173,2,0,0,2,1,,,10;32,Undirected,Movimento Democrático Brasileiro,Organização,Juscelino Filho,Pessoa
+O068,P181,2,0,0,2,1,,,32;49,Undirected,Movimento Democrático Brasileiro,Organização,Luiz Inácio Lula da Silva,Pessoa
+O075,P216,2,2,0,0,1,55;59,,,Undirected,Organização Mundial da Saúde,Organização,Tedros Adhanom Ghebreyesus,Pessoa
+O082,O086,2,0,0,2,1,,,32;49,Undirected,Partido Democrático Trabalhista,Organização,Partido Social Democrático,Organização
+O082,O089,2,0,0,2,1,,,32;49,Undirected,Partido Democrático Trabalhista,Organização,Partido Socialista Brasileiro,Organização
+O082,O091,2,0,0,2,1,,,32;49,Undirected,Partido Democrático Trabalhista,Organização,Partido dos Trabalhadores,Organização
+O082,O104,2,0,0,2,1,,,32;49,Undirected,Partido Democrático Trabalhista,Organização,Rede,Organização
+O082,O125,2,0,0,2,1,,,32;49,Undirected,Partido Democrático Trabalhista,Organização,União Brasil,Organização
+O082,P181,2,0,0,2,1,,,32;49,Undirected,Partido Democrático Trabalhista,Organização,Luiz Inácio Lula da Silva,Pessoa
+O083,O091,2,0,0,2,1,,,20;49,Undirected,Partido Liberal,Organização,Partido dos Trabalhadores,Organização
+O086,O089,2,0,0,2,1,,,32;49,Undirected,Partido Social Democrático,Organização,Partido Socialista Brasileiro,Organização
+O086,O091,2,0,0,2,1,,,32;49,Undirected,Partido Social Democrático,Organização,Partido dos Trabalhadores,Organização
+O086,O104,2,0,0,2,1,,,32;49,Undirected,Partido Social Democrático,Organização,Rede,Organização
+O086,O125,2,0,0,2,1,,,32;49,Undirected,Partido Social Democrático,Organização,União Brasil,Organização
+O086,P181,2,0,0,2,1,,,32;49,Undirected,Partido Social Democrático,Organização,Luiz Inácio Lula da Silva,Pessoa
+O089,O091,2,0,0,2,1,,,32;49,Undirected,Partido Socialista Brasileiro,Organização,Partido dos Trabalhadores,Organização
+O089,O104,2,0,0,2,1,,,32;49,Undirected,Partido Socialista Brasileiro,Organização,Rede,Organização
+O089,O125,2,0,0,2,1,,,32;49,Undirected,Partido Socialista Brasileiro,Organização,União Brasil,Organização
+O089,P181,2,0,0,2,1,,,32;49,Undirected,Partido Socialista Brasileiro,Organização,Luiz Inácio Lula da Silva,Pessoa
+O091,O095,2,0,0,2,1,,,31;58,Undirected,Partido dos Trabalhadores,Organização,Polícia Rodoviária Federal,Organização
+O091,O104,2,0,0,2,1,,,32;49,Undirected,Partido dos Trabalhadores,Organização,Rede,Organização
+O091,O125,2,0,0,2,1,,,32;49,Undirected,Partido dos Trabalhadores,Organização,União Brasil,Organização
+O091,P169,2,0,0,2,1,,,20;47,Undirected,Partido dos Trabalhadores,Organização,Jair Bolsonaro,Pessoa
+O094,O115,2,0,0,2,1,,,34;58,Undirected,Polícia Federal,Organização,Supremo Tribunal Federal,Organização
+O094,P133,2,0,0,2,1,,,34;62,Undirected,Polícia Federal,Organização,Arthur Lira,Pessoa
+O094,P181,2,0,0,2,1,,,34;58,Undirected,Polícia Federal,Organização,Luiz Inácio Lula da Silva,Pessoa
+O104,O125,2,0,0,2,1,,,32;49,Undirected,Rede,Organização,União Brasil,Organização
+O104,P181,2,0,0,2,1,,,32;49,Undirected,Rede,Organização,Luiz Inácio Lula da Silva,Pessoa
+O115,P127,2,0,0,2,1,,,19;58,Undirected,Supremo Tribunal Federal,Organização,Alexandre de Moraes,Pessoa
+O115,P181,2,0,0,2,1,,,34;58,Undirected,Supremo Tribunal Federal,Organização,Luiz Inácio Lula da Silva,Pessoa
+O118,P169,2,0,0,2,1,,,38;46,Undirected,Tribunal Superior Eleitoral,Organização,Jair Bolsonaro,Pessoa
+O125,P181,2,0,0,2,1,,,32;49,Undirected,União Brasil,Organização,Luiz Inácio Lula da Silva,Pessoa
+P127,P153,2,0,0,2,1,,,6;19,Undirected,Alexandre de Moraes,Pessoa,Edson Fachin,Pessoa
+P169,P181,2,0,0,2,1,,,46;47,Undirected,Jair Bolsonaro,Pessoa,Luiz Inácio Lula da Silva,Pessoa
+O001,O009,1,0,1,0,1,,65,,Undirected,99,Organização,Amasp,Organização
+O001,O018,1,0,1,0,1,,65,,Undirected,99,Organização,Associação de Motoristas de Aplicativos de São Paulo,Organização
+O001,O119,1,0,1,0,1,,65,,Undirected,99,Organização,Uber,Organização
+O001,P155,1,0,1,0,1,,65,,Undirected,99,Organização,Eduardo Lima de Souza,Pessoa
+O002,O003,1,0,0,1,1,,,2,Undirected,Abin,Organização,Agência Brasília de Inteligência,Organização
+O002,O019,1,0,0,1,1,,,2,Undirected,Abin,Organização,CPI Mista dos Atos Golpistas,Organização
+O002,O020,1,0,0,1,1,,,2,Undirected,Abin,Organização,CPI dos Atos Golpistas,Organização
+O002,O021,1,0,0,1,1,,,2,Undirected,Abin,Organização,CPMI do 8 de Janeiro,Organização
+O002,O025,1,0,0,1,1,,,2,Undirected,Abin,Organização,Congresso Nacional,Organização
+O002,O041,1,0,0,1,1,,,2,Undirected,Abin,Organização,Gabinete de Segurança Institucional,Organização
+O002,O079,1,0,0,1,1,,,2,Undirected,Abin,Organização,Palácio do Planalto,Organização
+O002,O115,1,0,0,1,1,,,2,Undirected,Abin,Organização,Supremo Tribunal Federal,Organização
+O002,O125,1,0,0,1,1,,,2,Undirected,Abin,Organização,União Brasil,Organização
+O002,P134,1,0,0,1,1,,,2,Undirected,Abin,Organização,Arthur Maia,Pessoa
+O002,P158,1,0,0,1,1,,,2,Undirected,Abin,Organização,Flávio Dino,Pessoa
+O002,P161,1,0,0,1,1,,,2,Undirected,Abin,Organização,G. Dias,Pessoa
+O002,P169,1,0,0,1,1,,,2,Undirected,Abin,Organização,Jair Bolsonaro,Pessoa
+O002,P170,1,0,0,1,1,,,2,Undirected,Abin,Organização,Jean Lawand Júnior,Pessoa
+O002,P175,1,0,0,1,1,,,2,Undirected,Abin,Organização,Lawand,Pessoa
+O002,P183,1,0,0,1,1,,,2,Undirected,Abin,Organização,Marco Edson Gonçalves Dias,Pessoa
+O002,P187,1,0,0,1,1,,,2,Undirected,Abin,Organização,Mauro Cid,Pessoa
+O002,P199,1,0,0,1,1,,,2,Undirected,Abin,Organização,Randolfe Rodrigues,Pessoa
+O002,P212,1,0,0,1,1,,,2,Undirected,Abin,Organização,Saulo Moura da Cunha,Pessoa
+O003,O019,1,0,0,1,1,,,2,Undirected,Agência Brasília de Inteligência,Organização,CPI Mista dos Atos Golpistas,Organização
+O003,O020,1,0,0,1,1,,,2,Undirected,Agência Brasília de Inteligência,Organização,CPI dos Atos Golpistas,Organização
+O003,O021,1,0,0,1,1,,,2,Undirected,Agência Brasília de Inteligência,Organização,CPMI do 8 de Janeiro,Organização
+O003,O025,1,0,0,1,1,,,2,Undirected,Agência Brasília de Inteligência,Organização,Congresso Nacional,Organização
+O003,O041,1,0,0,1,1,,,2,Undirected,Agência Brasília de Inteligência,Organização,Gabinete de Segurança Institucional,Organização
+O003,O079,1,0,0,1,1,,,2,Undirected,Agência Brasília de Inteligência,Organização,Palácio do Planalto,Organização
+O003,O115,1,0,0,1,1,,,2,Undirected,Agência Brasília de Inteligência,Organização,Supremo Tribunal Federal,Organização
+O003,O125,1,0,0,1,1,,,2,Undirected,Agência Brasília de Inteligência,Organização,União Brasil,Organização
+O003,P134,1,0,0,1,1,,,2,Undirected,Agência Brasília de Inteligência,Organização,Arthur Maia,Pessoa
+O003,P158,1,0,0,1,1,,,2,Undirected,Agência Brasília de Inteligência,Organização,Flávio Dino,Pessoa
+O003,P161,1,0,0,1,1,,,2,Undirected,Agência Brasília de Inteligência,Organização,G. Dias,Pessoa
+O003,P169,1,0,0,1,1,,,2,Undirected,Agência Brasília de Inteligência,Organização,Jair Bolsonaro,Pessoa
+O003,P170,1,0,0,1,1,,,2,Undirected,Agência Brasília de Inteligência,Organização,Jean Lawand Júnior,Pessoa
+O003,P175,1,0,0,1,1,,,2,Undirected,Agência Brasília de Inteligência,Organização,Lawand,Pessoa
+O003,P183,1,0,0,1,1,,,2,Undirected,Agência Brasília de Inteligência,Organização,Marco Edson Gonçalves Dias,Pessoa
+O003,P187,1,0,0,1,1,,,2,Undirected,Agência Brasília de Inteligência,Organização,Mauro Cid,Pessoa
+O003,P199,1,0,0,1,1,,,2,Undirected,Agência Brasília de Inteligência,Organização,Randolfe Rodrigues,Pessoa
+O003,P212,1,0,0,1,1,,,2,Undirected,Agência Brasília de Inteligência,Organização,Saulo Moura da Cunha,Pessoa
+O004,O013,1,1,0,0,1,68,,,Undirected,Agência Europeia de Medicamentos,Organização,Anvisa,Organização
+O004,O037,1,1,0,0,1,68,,,Undirected,Agência Europeia de Medicamentos,Organização,Food and Drug Administration,Organização
+O004,O040,1,1,0,0,1,68,,,Undirected,Agência Europeia de Medicamentos,Organização,GSK,Organização
+O004,O067,1,1,0,0,1,68,,,Undirected,Agência Europeia de Medicamentos,Organização,Moderna,Organização
+O004,O092,1,1,0,0,1,68,,,Undirected,Agência Europeia de Medicamentos,Organização,Pfizer,Organização
+O004,P197,1,1,0,0,1,68,,,Undirected,Agência Europeia de Medicamentos,Organização,Peter Marks,Pessoa
+O005,O072,1,0,1,0,1,,52,,Undirected,Agência Internacional de Energia Atômica,Organização,OpenAI,Organização
+O005,O077,1,0,1,0,1,,52,,Undirected,Agência Internacional de Energia Atômica,Organização,Organização das Nações Unidas,Organização
+O005,P165,1,0,1,0,1,,52,,Undirected,Agência Internacional de Energia Atômica,Organização,Greg Brockman,Pessoa
+O005,P168,1,0,1,0,1,,52,,Undirected,Agência Internacional de Energia Atômica,Organização,Ilya Sutskever,Pessoa
+O005,P211,1,0,1,0,1,,52,,Undirected,Agência Internacional de Energia Atômica,Organização,Sam Altman,Pessoa
+O006,O068,1,0,0,1,1,,,10,Undirected,Agência Nacional de Transportes Aquaviários,Organização,Movimento Democrático Brasileiro,Organização
+O006,P156,1,0,0,1,1,,,10,Undirected,Agência Nacional de Transportes Aquaviários,Organização,Fernando Fialho,Pessoa
+O006,P173,1,0,0,1,1,,,10,Undirected,Agência Nacional de Transportes Aquaviários,Organização,Juscelino Filho,Pessoa
+O006,P209,1,0,0,1,1,,,10,Undirected,Agência Nacional de Transportes Aquaviários,Organização,Roseana Sarney,Pessoa
+O007,O013,1,1,0,0,1,66,,,Undirected,Agência Nacional de Vigilância Sanitária,Organização,Anvisa,Organização
+O007,O016,1,1,0,0,1,66,,,Undirected,Agência Nacional de Vigilância Sanitária,Organização,Associação Brasileira de Redes de Farmácias e Drogarias,Organização
+O008,O043,1,0,1,0,1,,13,,Undirected,Alphabet,Organização,Google,Organização
+O008,O112,1,0,1,0,1,,13,,Undirected,Alphabet,Organização,Snap,Organização
+O008,P221,1,0,1,0,1,,13,,Undirected,Alphabet,Organização,Young,Pessoa
+O009,O018,1,0,1,0,1,,65,,Undirected,Amasp,Organização,Associação de Motoristas de Aplicativos de São Paulo,Organização
+O009,O119,1,0,1,0,1,,65,,Undirected,Amasp,Organização,Uber,Organização
+O009,P155,1,0,1,0,1,,65,,Undirected,Amasp,Organização,Eduardo Lima de Souza,Pessoa
+O010,O024,1,0,1,0,1,,24,,Undirected,Amazon,Organização,Clubhouse,Organização
+O010,O053,1,0,1,0,1,,24,,Undirected,Amazon,Organização,LinkedIn,Organização
+O010,O054,1,0,1,0,1,,24,,Undirected,Amazon,Organização,Meta,Organização
+O010,P210,1,0,1,0,1,,24,,Undirected,Amazon,Organização,Ryan Roslansky,Pessoa
+O011,O012,1,1,0,0,1,44,,,Undirected,American Heart Association,Organização,American Stroke Association,Organização
+O011,O032,1,1,0,0,1,44,,,Undirected,American Heart Association,Organização,Duke University Medical Center,Organização
+O011,P193,1,1,0,0,1,44,,,Undirected,American Heart Association,Organização,Nada El Husseini,Pessoa
+O012,O032,1,1,0,0,1,44,,,Undirected,American Stroke Association,Organização,Duke University Medical Center,Organização
+O012,P193,1,1,0,0,1,44,,,Undirected,American Stroke Association,Organização,Nada El Husseini,Pessoa
+O013,O016,1,1,0,0,1,66,,,Undirected,Anvisa,Organização,Associação Brasileira de Redes de Farmácias e Drogarias,Organização
+O013,O037,1,1,0,0,1,68,,,Undirected,Anvisa,Organização,Food and Drug Administration,Organização
+O013,O040,1,1,0,0,1,68,,,Undirected,Anvisa,Organização,GSK,Organização
+O013,O067,1,1,0,0,1,68,,,Undirected,Anvisa,Organização,Moderna,Organização
+O013,O092,1,1,0,0,1,68,,,Undirected,Anvisa,Organização,Pfizer,Organização
+O013,P197,1,1,0,0,1,68,,,Undirected,Anvisa,Organização,Peter Marks,Pessoa
+O014,O075,1,1,0,0,1,55,,,Undirected,Assembleia Mundial da Saúde,Organização,Organização Mundial da Saúde,Organização
+O014,P216,1,1,0,0,1,55,,,Undirected,Assembleia Mundial da Saúde,Organização,Tedros Adhanom Ghebreyesus,Pessoa
+O015,O075,1,1,0,0,1,8,,,Undirected,Associação Brasileira de Defesa do Consumidor,Organização,Organização Mundial da Saúde,Organização
+O015,O102,1,1,0,0,1,8,,,Undirected,Associação Brasileira de Defesa do Consumidor,Organização,Proteste,Organização
+O018,O119,1,0,1,0,1,,65,,Undirected,Associação de Motoristas de Aplicativos de São Paulo,Organização,Uber,Organização
+O018,P155,1,0,1,0,1,,65,,Undirected,Associação de Motoristas de Aplicativos de São Paulo,Organização,Eduardo Lima de Souza,Pessoa
+O019,O020,1,0,0,1,1,,,2,Undirected,CPI Mista dos Atos Golpistas,Organização,CPI dos Atos Golpistas,Organização
+O019,O021,1,0,0,1,1,,,2,Undirected,CPI Mista dos Atos Golpistas,Organização,CPMI do 8 de Janeiro,Organização
+O019,O025,1,0,0,1,1,,,2,Undirected,CPI Mista dos Atos Golpistas,Organização,Congresso Nacional,Organização
+O019,O041,1,0,0,1,1,,,2,Undirected,CPI Mista dos Atos Golpistas,Organização,Gabinete de Segurança Institucional,Organização
+O019,O079,1,0,0,1,1,,,2,Undirected,CPI Mista dos Atos Golpistas,Organização,Palácio do Planalto,Organização
+O019,O115,1,0,0,1,1,,,2,Undirected,CPI Mista dos Atos Golpistas,Organização,Supremo Tribunal Federal,Organização
+O019,O125,1,0,0,1,1,,,2,Undirected,CPI Mista dos Atos Golpistas,Organização,União Brasil,Organização
+O019,P134,1,0,0,1,1,,,2,Undirected,CPI Mista dos Atos Golpistas,Organização,Arthur Maia,Pessoa
+O019,P158,1,0,0,1,1,,,2,Undirected,CPI Mista dos Atos Golpistas,Organização,Flávio Dino,Pessoa
+O019,P161,1,0,0,1,1,,,2,Undirected,CPI Mista dos Atos Golpistas,Organização,G. Dias,Pessoa
+O019,P169,1,0,0,1,1,,,2,Undirected,CPI Mista dos Atos Golpistas,Organização,Jair Bolsonaro,Pessoa
+O019,P170,1,0,0,1,1,,,2,Undirected,CPI Mista dos Atos Golpistas,Organização,Jean Lawand Júnior,Pessoa
+O019,P175,1,0,0,1,1,,,2,Undirected,CPI Mista dos Atos Golpistas,Organização,Lawand,Pessoa
+O019,P183,1,0,0,1,1,,,2,Undirected,CPI Mista dos Atos Golpistas,Organização,Marco Edson Gonçalves Dias,Pessoa
+O019,P187,1,0,0,1,1,,,2,Undirected,CPI Mista dos Atos Golpistas,Organização,Mauro Cid,Pessoa
+O019,P199,1,0,0,1,1,,,2,Undirected,CPI Mista dos Atos Golpistas,Organização,Randolfe Rodrigues,Pessoa
+O019,P212,1,0,0,1,1,,,2,Undirected,CPI Mista dos Atos Golpistas,Organização,Saulo Moura da Cunha,Pessoa
+O020,O021,1,0,0,1,1,,,2,Undirected,CPI dos Atos Golpistas,Organização,CPMI do 8 de Janeiro,Organização
+O020,O025,1,0,0,1,1,,,2,Undirected,CPI dos Atos Golpistas,Organização,Congresso Nacional,Organização
+O020,O041,1,0,0,1,1,,,2,Undirected,CPI dos Atos Golpistas,Organização,Gabinete de Segurança Institucional,Organização
+O020,O079,1,0,0,1,1,,,2,Undirected,CPI dos Atos Golpistas,Organização,Palácio do Planalto,Organização
+O020,O115,1,0,0,1,1,,,2,Undirected,CPI dos Atos Golpistas,Organização,Supremo Tribunal Federal,Organização
+O020,O125,1,0,0,1,1,,,2,Undirected,CPI dos Atos Golpistas,Organização,União Brasil,Organização
+O020,P134,1,0,0,1,1,,,2,Undirected,CPI dos Atos Golpistas,Organização,Arthur Maia,Pessoa
+O020,P158,1,0,0,1,1,,,2,Undirected,CPI dos Atos Golpistas,Organização,Flávio Dino,Pessoa
+O020,P161,1,0,0,1,1,,,2,Undirected,CPI dos Atos Golpistas,Organização,G. Dias,Pessoa
+O020,P169,1,0,0,1,1,,,2,Undirected,CPI dos Atos Golpistas,Organização,Jair Bolsonaro,Pessoa
+O020,P170,1,0,0,1,1,,,2,Undirected,CPI dos Atos Golpistas,Organização,Jean Lawand Júnior,Pessoa
+O020,P175,1,0,0,1,1,,,2,Undirected,CPI dos Atos Golpistas,Organização,Lawand,Pessoa
+O020,P183,1,0,0,1,1,,,2,Undirected,CPI dos Atos Golpistas,Organização,Marco Edson Gonçalves Dias,Pessoa
+O020,P187,1,0,0,1,1,,,2,Undirected,CPI dos Atos Golpistas,Organização,Mauro Cid,Pessoa
+O020,P199,1,0,0,1,1,,,2,Undirected,CPI dos Atos Golpistas,Organização,Randolfe Rodrigues,Pessoa
+O020,P212,1,0,0,1,1,,,2,Undirected,CPI dos Atos Golpistas,Organização,Saulo Moura da Cunha,Pessoa
+O021,O025,1,0,0,1,1,,,2,Undirected,CPMI do 8 de Janeiro,Organização,Congresso Nacional,Organização
+O021,O041,1,0,0,1,1,,,2,Undirected,CPMI do 8 de Janeiro,Organização,Gabinete de Segurança Institucional,Organização
+O021,O079,1,0,0,1,1,,,2,Undirected,CPMI do 8 de Janeiro,Organização,Palácio do Planalto,Organização
+O021,O115,1,0,0,1,1,,,2,Undirected,CPMI do 8 de Janeiro,Organização,Supremo Tribunal Federal,Organização
+O021,O125,1,0,0,1,1,,,2,Undirected,CPMI do 8 de Janeiro,Organização,União Brasil,Organização
+O021,P134,1,0,0,1,1,,,2,Undirected,CPMI do 8 de Janeiro,Organização,Arthur Maia,Pessoa
+O021,P158,1,0,0,1,1,,,2,Undirected,CPMI do 8 de Janeiro,Organização,Flávio Dino,Pessoa
+O021,P161,1,0,0,1,1,,,2,Undirected,CPMI do 8 de Janeiro,Organização,G. Dias,Pessoa
+O021,P169,1,0,0,1,1,,,2,Undirected,CPMI do 8 de Janeiro,Organização,Jair Bolsonaro,Pessoa
+O021,P170,1,0,0,1,1,,,2,Undirected,CPMI do 8 de Janeiro,Organização,Jean Lawand Júnior,Pessoa
+O021,P175,1,0,0,1,1,,,2,Undirected,CPMI do 8 de Janeiro,Organização,Lawand,Pessoa
+O021,P183,1,0,0,1,1,,,2,Undirected,CPMI do 8 de Janeiro,Organização,Marco Edson Gonçalves Dias,Pessoa
+O021,P187,1,0,0,1,1,,,2,Undirected,CPMI do 8 de Janeiro,Organização,Mauro Cid,Pessoa
+O021,P199,1,0,0,1,1,,,2,Undirected,CPMI do 8 de Janeiro,Organização,Randolfe Rodrigues,Pessoa
+O021,P212,1,0,0,1,1,,,2,Undirected,CPMI do 8 de Janeiro,Organização,Saulo Moura da Cunha,Pessoa
+O022,O026,1,1,0,0,1,70,,,Undirected,CTAI,Organização,Câmara Técnica de Assessoramento em Imunização,Organização
+O022,O061,1,1,0,0,1,70,,,Undirected,CTAI,Organização,Ministério da Saúde,Organização
+O022,O075,1,1,0,0,1,70,,,Undirected,CTAI,Organização,Organização Mundial da Saúde,Organização
+O022,O078,1,1,0,0,1,70,,,Undirected,CTAI,Organização,PNI,Organização
+O022,O100,1,1,0,0,1,70,,,Undirected,CTAI,Organização,Programa Nacional de Imunizações,Organização
+O022,O113,1,1,0,0,1,70,,,Undirected,CTAI,Organização,Sociedade Brasileira de Imunizações,Organização
+O023,O033,1,0,1,0,1,,29,,Undirected,Centro de Intervenções e Cirurgia Cerebrovascular do Hospital Infantil de Boston,Organização,Escola de Medicina de Harvard,Organização
+O023,O046,1,0,1,0,1,,29,,Undirected,Centro de Intervenções e Cirurgia Cerebrovascular do Hospital Infantil de Boston,Organização,Harvard,Organização
+O023,O047,1,0,1,0,1,,29,,Undirected,Centro de Intervenções e Cirurgia Cerebrovascular do Hospital Infantil de Boston,Organização,Hospital Infantil de Boston,Organização
+O023,P146,1,0,1,0,1,,29,,Undirected,Centro de Intervenções e Cirurgia Cerebrovascular do Hospital Infantil de Boston,Organização,Darren Orbach,Pessoa
+O023,P148,1,0,1,0,1,,29,,Undirected,Centro de Intervenções e Cirurgia Cerebrovascular do Hospital Infantil de Boston,Organização,Denver Coleman,Pessoa
+O023,P174,1,0,1,0,1,,29,,Undirected,Centro de Intervenções e Cirurgia Cerebrovascular do Hospital Infantil de Boston,Organização,Kenyatta Coleman,Pessoa
+O024,O053,1,0,1,0,1,,24,,Undirected,Clubhouse,Organização,LinkedIn,Organização
+O024,O054,1,0,1,0,1,,24,,Undirected,Clubhouse,Organização,Meta,Organização
+O024,P210,1,0,1,0,1,,24,,Undirected,Clubhouse,Organização,Ryan Roslansky,Pessoa
+O025,O041,1,0,0,1,1,,,2,Undirected,Congresso Nacional,Organização,Gabinete de Segurança Institucional,Organização
+O025,O058,1,0,0,1,1,,,73,Undirected,Congresso Nacional,Organização,Ministério da Fazenda,Organização
+O025,O063,1,0,0,1,1,,,73,Undirected,Congresso Nacional,Organização,"Ministério do Desenvolvimento, Indústria, Comércio e Serviços",Organização
+O025,O079,1,0,0,1,1,,,2,Undirected,Congresso Nacional,Organização,Palácio do Planalto,Organização
+O025,O099,1,0,0,1,1,,,19,Undirected,Congresso Nacional,Organização,Procuradoria-Geral da República,Organização
+O025,O125,1,0,0,1,1,,,2,Undirected,Congresso Nacional,Organização,União Brasil,Organização
+O025,P127,1,0,0,1,1,,,19,Undirected,Congresso Nacional,Organização,Alexandre de Moraes,Pessoa
+O025,P134,1,0,0,1,1,,,2,Undirected,Congresso Nacional,Organização,Arthur Maia,Pessoa
+O025,P142,1,0,0,1,1,,,19,Undirected,Congresso Nacional,Organização,Cármen Lúcia,Pessoa
+O025,P150,1,0,0,1,1,,,19,Undirected,Congresso Nacional,Organização,Dias Toffoli,Pessoa
+O025,P153,1,0,0,1,1,,,19,Undirected,Congresso Nacional,Organização,Edson Fachin,Pessoa
+O025,P158,1,0,0,1,1,,,2,Undirected,Congresso Nacional,Organização,Flávio Dino,Pessoa
+O025,P161,1,0,0,1,1,,,2,Undirected,Congresso Nacional,Organização,G. Dias,Pessoa
+O025,P162,1,0,0,1,1,,,73,Undirected,Congresso Nacional,Organização,Geraldo Alckmin,Pessoa
+O025,P169,1,0,0,1,1,,,2,Undirected,Congresso Nacional,Organização,Jair Bolsonaro,Pessoa
+O025,P170,1,0,0,1,1,,,2,Undirected,Congresso Nacional,Organização,Jean Lawand Júnior,Pessoa
+O025,P175,1,0,0,1,1,,,2,Undirected,Congresso Nacional,Organização,Lawand,Pessoa
+O025,P181,1,0,0,1,1,,,73,Undirected,Congresso Nacional,Organização,Luiz Inácio Lula da Silva,Pessoa
+O025,P183,1,0,0,1,1,,,2,Undirected,Congresso Nacional,Organização,Marco Edson Gonçalves Dias,Pessoa
+O025,P187,1,0,0,1,1,,,2,Undirected,Congresso Nacional,Organização,Mauro Cid,Pessoa
+O025,P199,1,0,0,1,1,,,2,Undirected,Congresso Nacional,Organização,Randolfe Rodrigues,Pessoa
+O025,P212,1,0,0,1,1,,,2,Undirected,Congresso Nacional,Organização,Saulo Moura da Cunha,Pessoa
+O026,O061,1,1,0,0,1,70,,,Undirected,Câmara Técnica de Assessoramento em Imunização,Organização,Ministério da Saúde,Organização
+O026,O075,1,1,0,0,1,70,,,Undirected,Câmara Técnica de Assessoramento em Imunização,Organização,Organização Mundial da Saúde,Organização
+O026,O078,1,1,0,0,1,70,,,Undirected,Câmara Técnica de Assessoramento em Imunização,Organização,PNI,Organização
+O026,O100,1,1,0,0,1,70,,,Undirected,Câmara Técnica de Assessoramento em Imunização,Organização,Programa Nacional de Imunizações,Organização
+O026,O113,1,1,0,0,1,70,,,Undirected,Câmara Técnica de Assessoramento em Imunização,Organização,Sociedade Brasileira de Imunizações,Organização
+O027,O030,1,0,0,1,1,,,32,Undirected,Câmara dos Deputados,Organização,Departamento Intersindical de Assessoria Parlamentar,Organização
+O027,O051,1,0,0,1,1,,,62,Undirected,Câmara dos Deputados,Organização,Justiça Federal,Organização
+O027,O059,1,0,0,1,1,,,32,Undirected,Câmara dos Deputados,Organização,Ministério da Integração e do Desenvolvimento Regional,Organização
+O027,O062,1,0,0,1,1,,,32,Undirected,Câmara dos Deputados,Organização,Ministério das Comunicações,Organização
+O027,O065,1,0,0,1,1,,,32,Undirected,Câmara dos Deputados,Organização,Ministério do Turismo,Organização
+O027,O068,1,0,0,1,1,,,32,Undirected,Câmara dos Deputados,Organização,Movimento Democrático Brasileiro,Organização
+O027,O073,1,0,0,1,1,,,34,Undirected,Câmara dos Deputados,Organização,Operação Hefesto,Organização
+O027,O081,1,0,0,1,1,,,32,Undirected,Câmara dos Deputados,Organização,Partido Comunista do Brasil,Organização
+O027,O082,1,0,0,1,1,,,32,Undirected,Câmara dos Deputados,Organização,Partido Democrático Trabalhista,Organização
+O027,O085,1,0,0,1,1,,,62,Undirected,Câmara dos Deputados,Organização,Partido Progressistas,Organização
+O027,O086,1,0,0,1,1,,,32,Undirected,Câmara dos Deputados,Organização,Partido Social Democrático,Organização
+O027,O088,1,0,0,1,1,,,32,Undirected,Câmara dos Deputados,Organização,Partido Socialismo e Liberdade,Organização
+O027,O089,1,0,0,1,1,,,32,Undirected,Câmara dos Deputados,Organização,Partido Socialista Brasileiro,Organização
+O027,O091,1,0,0,1,1,,,32,Undirected,Câmara dos Deputados,Organização,Partido dos Trabalhadores,Organização
+O027,O101,1,0,0,1,1,,,62,Undirected,Câmara dos Deputados,Organização,Progressistas,Organização
+O027,O104,1,0,0,1,1,,,32,Undirected,Câmara dos Deputados,Organização,Rede,Organização
+O027,O115,1,0,0,1,1,,,34,Undirected,Câmara dos Deputados,Organização,Supremo Tribunal Federal,Organização
+O027,O125,1,0,0,1,1,,,32,Undirected,Câmara dos Deputados,Organização,União Brasil,Organização
+O027,P135,1,0,0,1,1,,,62,Undirected,Câmara dos Deputados,Organização,Benedito de Lira,Pessoa
+O027,P144,1,0,0,1,1,,,32,Undirected,Câmara dos Deputados,Organização,Daniela Carneiro,Pessoa
+O027,P173,1,0,0,1,1,,,32,Undirected,Câmara dos Deputados,Organização,Juscelino Filho,Pessoa
+O027,P177,1,0,0,1,1,,,34,Undirected,Câmara dos Deputados,Organização,Luciano Cavalcante,Pessoa
+O027,P178,1,0,0,1,1,,,62,Undirected,Câmara dos Deputados,Organização,Luciano Ferreira Cavalcante,Pessoa
+O027,P200,1,0,0,1,1,,,34,Undirected,Câmara dos Deputados,Organização,Renan Calheiros,Pessoa
+O027,P220,1,0,0,1,1,,,32,Undirected,Câmara dos Deputados,Organização,Waldez Góes,Pessoa
+O028,O083,1,0,0,1,1,,,72,Undirected,Câmara dos Vereadores,Organização,Partido Liberal,Organização
+O028,O084,1,0,0,1,1,,,72,Undirected,Câmara dos Vereadores,Organização,Partido Podemos,Organização
+O028,O087,1,0,0,1,1,,,72,Undirected,Câmara dos Vereadores,Organização,Partido Social Liberal,Organização
+O028,O093,1,0,0,1,1,,,72,Undirected,Câmara dos Vereadores,Organização,Podemos,Organização
+O028,O107,1,0,0,1,1,,,72,Undirected,Câmara dos Vereadores,Organização,Segunda Turma do STF,Organização
+O028,O108,1,0,0,1,1,,,72,Undirected,Câmara dos Vereadores,Organização,Segunda Turma do Supremo Tribunal Federal,Organização
+O028,O115,1,0,0,1,1,,,72,Undirected,Câmara dos Vereadores,Organização,Supremo Tribunal Federal,Organização
+O028,O118,1,0,0,1,1,,,72,Undirected,Câmara dos Vereadores,Organização,Tribunal Superior Eleitoral,Organização
+O028,P132,1,0,0,1,1,,,72,Undirected,Câmara dos Vereadores,Organização,Ari Vequi,Pessoa
+O028,P147,1,0,0,1,1,,,72,Undirected,Câmara dos Vereadores,Organização,Deltan Dallagnol,Pessoa
+O028,P157,1,0,0,1,1,,,72,Undirected,Câmara dos Vereadores,Organização,Fernando Francischini,Pessoa
+O028,P179,1,0,0,1,1,,,72,Undirected,Câmara dos Vereadores,Organização,Luciano Hang,Pessoa
+O028,P194,1,0,0,1,1,,,72,Undirected,Câmara dos Vereadores,Organização,Nunes Marques,Pessoa
+O028,P219,1,0,0,1,1,,,72,Undirected,Câmara dos Vereadores,Organização,Valdevan Noventa,Pessoa
+O030,O059,1,0,0,1,1,,,32,Undirected,Departamento Intersindical de Assessoria Parlamentar,Organização,Ministério da Integração e do Desenvolvimento Regional,Organização
+O030,O062,1,0,0,1,1,,,32,Undirected,Departamento Intersindical de Assessoria Parlamentar,Organização,Ministério das Comunicações,Organização
+O030,O065,1,0,0,1,1,,,32,Undirected,Departamento Intersindical de Assessoria Parlamentar,Organização,Ministério do Turismo,Organização
+O030,O068,1,0,0,1,1,,,32,Undirected,Departamento Intersindical de Assessoria Parlamentar,Organização,Movimento Democrático Brasileiro,Organização
+O030,O081,1,0,0,1,1,,,32,Undirected,Departamento Intersindical de Assessoria Parlamentar,Organização,Partido Comunista do Brasil,Organização
+O030,O082,1,0,0,1,1,,,32,Undirected,Departamento Intersindical de Assessoria Parlamentar,Organização,Partido Democrático Trabalhista,Organização
+O030,O086,1,0,0,1,1,,,32,Undirected,Departamento Intersindical de Assessoria Parlamentar,Organização,Partido Social Democrático,Organização
+O030,O088,1,0,0,1,1,,,32,Undirected,Departamento Intersindical de Assessoria Parlamentar,Organização,Partido Socialismo e Liberdade,Organização
+O030,O089,1,0,0,1,1,,,32,Undirected,Departamento Intersindical de Assessoria Parlamentar,Organização,Partido Socialista Brasileiro,Organização
+O030,O091,1,0,0,1,1,,,32,Undirected,Departamento Intersindical de Assessoria Parlamentar,Organização,Partido dos Trabalhadores,Organização
+O030,O104,1,0,0,1,1,,,32,Undirected,Departamento Intersindical de Assessoria Parlamentar,Organização,Rede,Organização
+O030,O125,1,0,0,1,1,,,32,Undirected,Departamento Intersindical de Assessoria Parlamentar,Organização,União Brasil,Organização
+O030,P144,1,0,0,1,1,,,32,Undirected,Departamento Intersindical de Assessoria Parlamentar,Organização,Daniela Carneiro,Pessoa
+O030,P173,1,0,0,1,1,,,32,Undirected,Departamento Intersindical de Assessoria Parlamentar,Organização,Juscelino Filho,Pessoa
+O030,P181,1,0,0,1,1,,,32,Undirected,Departamento Intersindical de Assessoria Parlamentar,Organização,Luiz Inácio Lula da Silva,Pessoa
+O030,P220,1,0,0,1,1,,,32,Undirected,Departamento Intersindical de Assessoria Parlamentar,Organização,Waldez Góes,Pessoa
+O031,P136,1,0,1,0,1,,56,,Undirected,Disney,Organização,Bob Iger,Pessoa
+O031,P208,1,0,1,0,1,,56,,Undirected,Disney,Organização,Ron DeSantis,Pessoa
+O032,P193,1,1,0,0,1,44,,,Undirected,Duke University Medical Center,Organização,Nada El Husseini,Pessoa
+O033,O046,1,0,1,0,1,,29,,Undirected,Escola de Medicina de Harvard,Organização,Harvard,Organização
+O033,O047,1,0,1,0,1,,29,,Undirected,Escola de Medicina de Harvard,Organização,Hospital Infantil de Boston,Organização
+O033,P146,1,0,1,0,1,,29,,Undirected,Escola de Medicina de Harvard,Organização,Darren Orbach,Pessoa
+O033,P148,1,0,1,0,1,,29,,Undirected,Escola de Medicina de Harvard,Organização,Denver Coleman,Pessoa
+O033,P174,1,0,1,0,1,,29,,Undirected,Escola de Medicina de Harvard,Organização,Kenyatta Coleman,Pessoa
+O035,O036,1,0,0,1,1,,,9,Undirected,Exército,Organização,Exército Brasileiro,Organização
+O035,O041,1,0,0,1,1,,,9,Undirected,Exército,Organização,Gabinete de Segurança Institucional,Organização
+O035,O057,1,0,0,1,1,,,9,Undirected,Exército,Organização,Ministério da Defesa,Organização
+O035,O091,1,0,0,1,1,,,9,Undirected,Exército,Organização,Partido dos Trabalhadores,Organização
+O035,P163,1,0,0,1,1,,,9,Undirected,Exército,Organização,Gonçalves Dias,Pessoa
+O035,P171,1,0,0,1,1,,,9,Undirected,Exército,Organização,José Múcio,Pessoa
+O035,P181,1,0,0,1,1,,,9,Undirected,Exército,Organização,Luiz Inácio Lula da Silva,Pessoa
+O035,P184,1,0,0,1,1,,,9,Undirected,Exército,Organização,Marcos Antônio Amaro dos Santos,Pessoa
+O035,P201,1,0,0,1,1,,,9,Undirected,Exército,Organização,Ricardo Cappelli,Pessoa
+O035,P217,1,0,0,1,1,,,9,Undirected,Exército,Organização,Tomás Paiva,Pessoa
+O036,O041,1,0,0,1,1,,,9,Undirected,Exército Brasileiro,Organização,Gabinete de Segurança Institucional,Organização
+O036,O057,1,0,0,1,1,,,9,Undirected,Exército Brasileiro,Organização,Ministério da Defesa,Organização
+O036,O091,1,0,0,1,1,,,9,Undirected,Exército Brasileiro,Organização,Partido dos Trabalhadores,Organização
+O036,P163,1,0,0,1,1,,,9,Undirected,Exército Brasileiro,Organização,Gonçalves Dias,Pessoa
+O036,P171,1,0,0,1,1,,,9,Undirected,Exército Brasileiro,Organização,José Múcio,Pessoa
+O036,P181,1,0,0,1,1,,,9,Undirected,Exército Brasileiro,Organização,Luiz Inácio Lula da Silva,Pessoa
+O036,P184,1,0,0,1,1,,,9,Undirected,Exército Brasileiro,Organização,Marcos Antônio Amaro dos Santos,Pessoa
+O036,P201,1,0,0,1,1,,,9,Undirected,Exército Brasileiro,Organização,Ricardo Cappelli,Pessoa
+O036,P217,1,0,0,1,1,,,9,Undirected,Exército Brasileiro,Organização,Tomás Paiva,Pessoa
+O037,O040,1,1,0,0,1,68,,,Undirected,Food and Drug Administration,Organização,GSK,Organização
+O037,O067,1,1,0,0,1,68,,,Undirected,Food and Drug Administration,Organização,Moderna,Organização
+O037,O092,1,1,0,0,1,68,,,Undirected,Food and Drug Administration,Organização,Pfizer,Organização
+O037,P197,1,1,0,0,1,68,,,Undirected,Food and Drug Administration,Organização,Peter Marks,Pessoa
+O038,O071,1,0,0,1,1,,,63,Undirected,Fundação Nacional dos Povos Indígenas,Organização,O Estado de S. Paulo,Organização
+O038,P166,1,0,0,1,1,,,63,Undirected,Fundação Nacional dos Povos Indígenas,Organização,Herivaneo Vieira de Oliveira,Pessoa
+O039,O061,1,1,0,0,1,42,,,Undirected,Fundação Oswaldo Cruz,Organização,Ministério da Saúde,Organização
+O039,P180,1,1,0,0,1,42,,,Undirected,Fundação Oswaldo Cruz,Organização,Luiz Artur Caldeira,Pessoa
+O040,O067,1,1,0,0,1,68,,,Undirected,GSK,Organização,Moderna,Organização
+O040,O092,1,1,0,0,1,68,,,Undirected,GSK,Organização,Pfizer,Organização
+O040,P197,1,1,0,0,1,68,,,Undirected,GSK,Organização,Peter Marks,Pessoa
+O041,O057,1,0,0,1,1,,,9,Undirected,Gabinete de Segurança Institucional,Organização,Ministério da Defesa,Organização
+O041,O079,1,0,0,1,1,,,2,Undirected,Gabinete de Segurança Institucional,Organização,Palácio do Planalto,Organização
+O041,O091,1,0,0,1,1,,,9,Undirected,Gabinete de Segurança Institucional,Organização,Partido dos Trabalhadores,Organização
+O041,O115,1,0,0,1,1,,,2,Undirected,Gabinete de Segurança Institucional,Organização,Supremo Tribunal Federal,Organização
+O041,O125,1,0,0,1,1,,,2,Undirected,Gabinete de Segurança Institucional,Organização,União Brasil,Organização
+O041,P134,1,0,0,1,1,,,2,Undirected,Gabinete de Segurança Institucional,Organização,Arthur Maia,Pessoa
+O041,P158,1,0,0,1,1,,,2,Undirected,Gabinete de Segurança Institucional,Organização,Flávio Dino,Pessoa
+O041,P161,1,0,0,1,1,,,2,Undirected,Gabinete de Segurança Institucional,Organização,G. Dias,Pessoa
+O041,P163,1,0,0,1,1,,,9,Undirected,Gabinete de Segurança Institucional,Organização,Gonçalves Dias,Pessoa
+O041,P169,1,0,0,1,1,,,2,Undirected,Gabinete de Segurança Institucional,Organização,Jair Bolsonaro,Pessoa
+O041,P170,1,0,0,1,1,,,2,Undirected,Gabinete de Segurança Institucional,Organização,Jean Lawand Júnior,Pessoa
+O041,P171,1,0,0,1,1,,,9,Undirected,Gabinete de Segurança Institucional,Organização,José Múcio,Pessoa
+O041,P175,1,0,0,1,1,,,2,Undirected,Gabinete de Segurança Institucional,Organização,Lawand,Pessoa
+O041,P181,1,0,0,1,1,,,9,Undirected,Gabinete de Segurança Institucional,Organização,Luiz Inácio Lula da Silva,Pessoa
+O041,P183,1,0,0,1,1,,,2,Undirected,Gabinete de Segurança Institucional,Organização,Marco Edson Gonçalves Dias,Pessoa
+O041,P184,1,0,0,1,1,,,9,Undirected,Gabinete de Segurança Institucional,Organização,Marcos Antônio Amaro dos Santos,Pessoa
+O041,P187,1,0,0,1,1,,,2,Undirected,Gabinete de Segurança Institucional,Organização,Mauro Cid,Pessoa
+O041,P199,1,0,0,1,1,,,2,Undirected,Gabinete de Segurança Institucional,Organização,Randolfe Rodrigues,Pessoa
+O041,P201,1,0,0,1,1,,,9,Undirected,Gabinete de Segurança Institucional,Organização,Ricardo Cappelli,Pessoa
+O041,P212,1,0,0,1,1,,,2,Undirected,Gabinete de Segurança Institucional,Organização,Saulo Moura da Cunha,Pessoa
+O041,P217,1,0,0,1,1,,,9,Undirected,Gabinete de Segurança Institucional,Organização,Tomás Paiva,Pessoa
+O042,O103,1,0,0,1,1,,,46,Undirected,Genial/Quaest,Organização,Quaest,Organização
+O042,O118,1,0,0,1,1,,,46,Undirected,Genial/Quaest,Organização,Tribunal Superior Eleitoral,Organização
+O042,P169,1,0,0,1,1,,,46,Undirected,Genial/Quaest,Organização,Jair Bolsonaro,Pessoa
+O042,P181,1,0,0,1,1,,,46,Undirected,Genial/Quaest,Organização,Luiz Inácio Lula da Silva,Pessoa
+O042,P191,1,0,0,1,1,,,46,Undirected,Genial/Quaest,Organização,Michele Bolsonaro,Pessoa
+O042,P207,1,0,0,1,1,,,46,Undirected,Genial/Quaest,Organização,Romeu Zema,Pessoa
+O042,P215,1,0,0,1,1,,,46,Undirected,Genial/Quaest,Organização,Tarcísio de Freitas,Pessoa
+O043,O044,1,0,1,0,1,,22,,Undirected,Google,Organização,Governo do Canadá,Organização
+O043,O052,1,0,1,0,1,,12,,Undirected,Google,Organização,Kaspersky,Organização
+O043,O054,1,0,1,0,1,,22,,Undirected,Google,Organização,Meta,Organização
+O043,O070,1,0,1,0,1,,22,,Undirected,Google,Organização,News Media Alliance,Organização
+O043,O080,1,0,1,0,1,,22,,Undirected,Google,Organização,Parlamento canadense,Organização
+O043,O112,1,0,1,0,1,,13,,Undirected,Google,Organização,Snap,Organização
+O043,P145,1,0,1,0,1,,22,,Undirected,Google,Organização,Danielle Coffey,Pessoa
+O043,P152,1,0,1,0,1,,12,,Undirected,Google,Organização,Dmitry Kalinin,Pessoa
+O043,P196,1,0,1,0,1,,22,,Undirected,Google,Organização,Pablo Rodriguez,Pessoa
+O043,P221,1,0,1,0,1,,13,,Undirected,Google,Organização,Young,Pessoa
+O044,O054,1,0,1,0,1,,22,,Undirected,Governo do Canadá,Organização,Meta,Organização
+O044,O070,1,0,1,0,1,,22,,Undirected,Governo do Canadá,Organização,News Media Alliance,Organização
+O044,O080,1,0,1,0,1,,22,,Undirected,Governo do Canadá,Organização,Parlamento canadense,Organização
+O044,P145,1,0,1,0,1,,22,,Undirected,Governo do Canadá,Organização,Danielle Coffey,Pessoa
+O044,P196,1,0,1,0,1,,22,,Undirected,Governo do Canadá,Organização,Pablo Rodriguez,Pessoa
+O045,O060,1,0,0,1,1,,,58,Undirected,Governo do Distrito Federal,Organização,Ministério da Justiça,Organização
+O045,O091,1,0,0,1,1,,,58,Undirected,Governo do Distrito Federal,Organização,Partido dos Trabalhadores,Organização
+O045,O094,1,0,0,1,1,,,58,Undirected,Governo do Distrito Federal,Organização,Polícia Federal,Organização
+O045,O095,1,0,0,1,1,,,58,Undirected,Governo do Distrito Federal,Organização,Polícia Rodoviária Federal,Organização
+O045,O115,1,0,0,1,1,,,58,Undirected,Governo do Distrito Federal,Organização,Supremo Tribunal Federal,Organização
+O045,P127,1,0,0,1,1,,,58,Undirected,Governo do Distrito Federal,Organização,Alexandre de Moraes,Pessoa
+O045,P128,1,0,0,1,1,,,58,Undirected,Governo do Distrito Federal,Organização,Anderson Torres,Pessoa
+O045,P159,1,0,0,1,1,,,58,Undirected,Governo do Distrito Federal,Organização,Flávio Reis,Pessoa
+O045,P181,1,0,0,1,1,,,58,Undirected,Governo do Distrito Federal,Organização,Luiz Inácio Lula da Silva,Pessoa
+O046,O047,1,0,1,0,1,,29,,Undirected,Harvard,Organização,Hospital Infantil de Boston,Organização
+O046,P146,1,0,1,0,1,,29,,Undirected,Harvard,Organização,Darren Orbach,Pessoa
+O046,P148,1,0,1,0,1,,29,,Undirected,Harvard,Organização,Denver Coleman,Pessoa
+O046,P174,1,0,1,0,1,,29,,Undirected,Harvard,Organização,Kenyatta Coleman,Pessoa
+O047,P146,1,0,1,0,1,,29,,Undirected,Hospital Infantil de Boston,Organização,Darren Orbach,Pessoa
+O047,P148,1,0,1,0,1,,29,,Undirected,Hospital Infantil de Boston,Organização,Denver Coleman,Pessoa
+O047,P174,1,0,1,0,1,,29,,Undirected,Hospital Infantil de Boston,Organização,Kenyatta Coleman,Pessoa
+O048,P172,1,1,0,0,1,15,,,Undirected,Instituto Adolfo Lutz,Organização,Julio Croda,Pessoa
+O049,O061,1,1,0,0,1,40,,,Undirected,Instituto Butantan,Organização,Ministério da Saúde,Organização
+O049,P195,1,1,0,0,1,40,,,Undirected,Instituto Butantan,Organização,Nísia Trindade,Pessoa
+O050,O111,1,0,1,0,1,,18,,Undirected,Instituto SETI,Organização,Smith College,Organização
+O050,O122,1,0,1,0,1,,18,,Undirected,Instituto SETI,Organização,Universidade de Washington,Organização
+O050,O123,1,0,1,0,1,,18,,Undirected,Instituto SETI,Organização,Universidade de Yale,Organização
+O051,O055,1,0,0,1,1,,,67,Undirected,Justiça Federal,Organização,Ministério Público Federal,Organização
+O051,O074,1,0,0,1,1,,,67,Undirected,Justiça Federal,Organização,Operação Lava Jato,Organização
+O051,O085,1,0,0,1,1,,,62,Undirected,Justiça Federal,Organização,Partido Progressistas,Organização
+O051,O094,1,0,0,1,1,,,62,Undirected,Justiça Federal,Organização,Polícia Federal,Organização
+O051,O101,1,0,0,1,1,,,62,Undirected,Justiça Federal,Organização,Progressistas,Organização
+O051,O117,1,0,0,1,1,,,67,Undirected,Justiça Federal,Organização,Tribunal Regional Federal da 4ª Região,Organização
+O051,P133,1,0,0,1,1,,,62,Undirected,Justiça Federal,Organização,Arthur Lira,Pessoa
+O051,P135,1,0,0,1,1,,,62,Undirected,Justiça Federal,Organização,Benedito de Lira,Pessoa
+O051,P154,1,0,0,1,1,,,67,Undirected,Justiça Federal,Organização,Eduardo Appio,Pessoa
+O051,P178,1,0,0,1,1,,,62,Undirected,Justiça Federal,Organização,Luciano Ferreira Cavalcante,Pessoa
+O052,P152,1,0,1,0,1,,12,,Undirected,Kaspersky,Organização,Dmitry Kalinin,Pessoa
+O053,O054,1,0,1,0,1,,24,,Undirected,LinkedIn,Organização,Meta,Organização
+O053,P210,1,0,1,0,1,,24,,Undirected,LinkedIn,Organização,Ryan Roslansky,Pessoa
+O054,O070,1,0,1,0,1,,22,,Undirected,Meta,Organização,News Media Alliance,Organização
+O054,O080,1,0,1,0,1,,22,,Undirected,Meta,Organização,Parlamento canadense,Organização
+O054,P145,1,0,1,0,1,,22,,Undirected,Meta,Organização,Danielle Coffey,Pessoa
+O054,P196,1,0,1,0,1,,22,,Undirected,Meta,Organização,Pablo Rodriguez,Pessoa
+O054,P210,1,0,1,0,1,,24,,Undirected,Meta,Organização,Ryan Roslansky,Pessoa
+O055,O074,1,0,0,1,1,,,67,Undirected,Ministério Público Federal,Organização,Operação Lava Jato,Organização
+O055,O117,1,0,0,1,1,,,67,Undirected,Ministério Público Federal,Organização,Tribunal Regional Federal da 4ª Região,Organização
+O055,P154,1,0,0,1,1,,,67,Undirected,Ministério Público Federal,Organização,Eduardo Appio,Pessoa
+O056,O061,1,1,0,0,1,33,,,Undirected,Ministério da Agricultura e Pecuária,Organização,Ministério da Saúde,Organização
+O056,O064,1,1,0,0,1,33,,,Undirected,Ministério da Agricultura e Pecuária,Organização,Ministério do Meio Ambiente e Mudança do Clima,Organização
+O056,O076,1,1,0,0,1,33,,,Undirected,Ministério da Agricultura e Pecuária,Organização,Organização Mundial de Saúde Animal,Organização
+O056,P138,1,1,0,0,1,33,,,Undirected,Ministério da Agricultura e Pecuária,Organização,Carlos Fávaro,Pessoa
+O056,P185,1,1,0,0,1,33,,,Undirected,Ministério da Agricultura e Pecuária,Organização,Marina Silva,Pessoa
+O056,P195,1,1,0,0,1,33,,,Undirected,Ministério da Agricultura e Pecuária,Organização,Nísia Trindade,Pessoa
+O057,O091,1,0,0,1,1,,,9,Undirected,Ministério da Defesa,Organização,Partido dos Trabalhadores,Organização
+O057,P163,1,0,0,1,1,,,9,Undirected,Ministério da Defesa,Organização,Gonçalves Dias,Pessoa
+O057,P171,1,0,0,1,1,,,9,Undirected,Ministério da Defesa,Organização,José Múcio,Pessoa
+O057,P181,1,0,0,1,1,,,9,Undirected,Ministério da Defesa,Organização,Luiz Inácio Lula da Silva,Pessoa
+O057,P184,1,0,0,1,1,,,9,Undirected,Ministério da Defesa,Organização,Marcos Antônio Amaro dos Santos,Pessoa
+O057,P201,1,0,0,1,1,,,9,Undirected,Ministério da Defesa,Organização,Ricardo Cappelli,Pessoa
+O057,P217,1,0,0,1,1,,,9,Undirected,Ministério da Defesa,Organização,Tomás Paiva,Pessoa
+O058,O063,1,0,0,1,1,,,73,Undirected,Ministério da Fazenda,Organização,"Ministério do Desenvolvimento, Indústria, Comércio e Serviços",Organização
+O058,P162,1,0,0,1,1,,,73,Undirected,Ministério da Fazenda,Organização,Geraldo Alckmin,Pessoa
+O058,P181,1,0,0,1,1,,,73,Undirected,Ministério da Fazenda,Organização,Luiz Inácio Lula da Silva,Pessoa
+O059,O062,1,0,0,1,1,,,32,Undirected,Ministério da Integração e do Desenvolvimento Regional,Organização,Ministério das Comunicações,Organização
+O059,O065,1,0,0,1,1,,,32,Undirected,Ministério da Integração e do Desenvolvimento Regional,Organização,Ministério do Turismo,Organização
+O059,O068,1,0,0,1,1,,,32,Undirected,Ministério da Integração e do Desenvolvimento Regional,Organização,Movimento Democrático Brasileiro,Organização
+O059,O081,1,0,0,1,1,,,32,Undirected,Ministério da Integração e do Desenvolvimento Regional,Organização,Partido Comunista do Brasil,Organização
+O059,O082,1,0,0,1,1,,,32,Undirected,Ministério da Integração e do Desenvolvimento Regional,Organização,Partido Democrático Trabalhista,Organização
+O059,O086,1,0,0,1,1,,,32,Undirected,Ministério da Integração e do Desenvolvimento Regional,Organização,Partido Social Democrático,Organização
+O059,O088,1,0,0,1,1,,,32,Undirected,Ministério da Integração e do Desenvolvimento Regional,Organização,Partido Socialismo e Liberdade,Organização
+O059,O089,1,0,0,1,1,,,32,Undirected,Ministério da Integração e do Desenvolvimento Regional,Organização,Partido Socialista Brasileiro,Organização
+O059,O091,1,0,0,1,1,,,32,Undirected,Ministério da Integração e do Desenvolvimento Regional,Organização,Partido dos Trabalhadores,Organização
+O059,O104,1,0,0,1,1,,,32,Undirected,Ministério da Integração e do Desenvolvimento Regional,Organização,Rede,Organização
+O059,O125,1,0,0,1,1,,,32,Undirected,Ministério da Integração e do Desenvolvimento Regional,Organização,União Brasil,Organização
+O059,P144,1,0,0,1,1,,,32,Undirected,Ministério da Integração e do Desenvolvimento Regional,Organização,Daniela Carneiro,Pessoa
+O059,P173,1,0,0,1,1,,,32,Undirected,Ministério da Integração e do Desenvolvimento Regional,Organização,Juscelino Filho,Pessoa
+O059,P181,1,0,0,1,1,,,32,Undirected,Ministério da Integração e do Desenvolvimento Regional,Organização,Luiz Inácio Lula da Silva,Pessoa
+O059,P220,1,0,0,1,1,,,32,Undirected,Ministério da Integração e do Desenvolvimento Regional,Organização,Waldez Góes,Pessoa
+O060,O091,1,0,0,1,1,,,58,Undirected,Ministério da Justiça,Organização,Partido dos Trabalhadores,Organização
+O060,O094,1,0,0,1,1,,,58,Undirected,Ministério da Justiça,Organização,Polícia Federal,Organização
+O060,O095,1,0,0,1,1,,,58,Undirected,Ministério da Justiça,Organização,Polícia Rodoviária Federal,Organização
+O060,O115,1,0,0,1,1,,,58,Undirected,Ministério da Justiça,Organização,Supremo Tribunal Federal,Organização
+O060,P127,1,0,0,1,1,,,58,Undirected,Ministério da Justiça,Organização,Alexandre de Moraes,Pessoa
+O060,P128,1,0,0,1,1,,,58,Undirected,Ministério da Justiça,Organização,Anderson Torres,Pessoa
+O060,P159,1,0,0,1,1,,,58,Undirected,Ministério da Justiça,Organização,Flávio Reis,Pessoa
+O060,P181,1,0,0,1,1,,,58,Undirected,Ministério da Justiça,Organização,Luiz Inácio Lula da Silva,Pessoa
+O061,O064,1,1,0,0,1,33,,,Undirected,Ministério da Saúde,Organização,Ministério do Meio Ambiente e Mudança do Clima,Organização
+O061,O075,1,1,0,0,1,70,,,Undirected,Ministério da Saúde,Organização,Organização Mundial da Saúde,Organização
+O061,O076,1,1,0,0,1,33,,,Undirected,Ministério da Saúde,Organização,Organização Mundial de Saúde Animal,Organização
+O061,O078,1,1,0,0,1,70,,,Undirected,Ministério da Saúde,Organização,PNI,Organização
+O061,O098,1,1,0,0,1,3,,,Undirected,Ministério da Saúde,Organização,Prefeitura do Rio de Janeiro,Organização
+O061,O100,1,1,0,0,1,70,,,Undirected,Ministério da Saúde,Organização,Programa Nacional de Imunizações,Organização
+O061,O113,1,1,0,0,1,70,,,Undirected,Ministério da Saúde,Organização,Sociedade Brasileira de Imunizações,Organização
+O061,P138,1,1,0,0,1,33,,,Undirected,Ministério da Saúde,Organização,Carlos Fávaro,Pessoa
+O061,P143,1,1,0,0,1,3,,,Undirected,Ministério da Saúde,Organização,Daniel Soranz,Pessoa
+O061,P180,1,1,0,0,1,42,,,Undirected,Ministério da Saúde,Organização,Luiz Artur Caldeira,Pessoa
+O061,P182,1,1,0,0,1,42,,,Undirected,Ministério da Saúde,Organização,Marcelo Gomes,Pessoa
+O061,P185,1,1,0,0,1,33,,,Undirected,Ministério da Saúde,Organização,Marina Silva,Pessoa
+O062,O065,1,0,0,1,1,,,32,Undirected,Ministério das Comunicações,Organização,Ministério do Turismo,Organização
+O062,O068,1,0,0,1,1,,,32,Undirected,Ministério das Comunicações,Organização,Movimento Democrático Brasileiro,Organização
+O062,O081,1,0,0,1,1,,,32,Undirected,Ministério das Comunicações,Organização,Partido Comunista do Brasil,Organização
+O062,O082,1,0,0,1,1,,,32,Undirected,Ministério das Comunicações,Organização,Partido Democrático Trabalhista,Organização
+O062,O086,1,0,0,1,1,,,32,Undirected,Ministério das Comunicações,Organização,Partido Social Democrático,Organização
+O062,O088,1,0,0,1,1,,,32,Undirected,Ministério das Comunicações,Organização,Partido Socialismo e Liberdade,Organização
+O062,O089,1,0,0,1,1,,,32,Undirected,Ministério das Comunicações,Organização,Partido Socialista Brasileiro,Organização
+O062,O091,1,0,0,1,1,,,32,Undirected,Ministério das Comunicações,Organização,Partido dos Trabalhadores,Organização
+O062,O104,1,0,0,1,1,,,32,Undirected,Ministério das Comunicações,Organização,Rede,Organização
+O062,O125,1,0,0,1,1,,,32,Undirected,Ministério das Comunicações,Organização,União Brasil,Organização
+O062,P144,1,0,0,1,1,,,32,Undirected,Ministério das Comunicações,Organização,Daniela Carneiro,Pessoa
+O062,P173,1,0,0,1,1,,,32,Undirected,Ministério das Comunicações,Organização,Juscelino Filho,Pessoa
+O062,P181,1,0,0,1,1,,,32,Undirected,Ministério das Comunicações,Organização,Luiz Inácio Lula da Silva,Pessoa
+O062,P220,1,0,0,1,1,,,32,Undirected,Ministério das Comunicações,Organização,Waldez Góes,Pessoa
+O063,P162,1,0,0,1,1,,,73,Undirected,"Ministério do Desenvolvimento, Indústria, Comércio e Serviços",Organização,Geraldo Alckmin,Pessoa
+O063,P181,1,0,0,1,1,,,73,Undirected,"Ministério do Desenvolvimento, Indústria, Comércio e Serviços",Organização,Luiz Inácio Lula da Silva,Pessoa
+O064,O076,1,1,0,0,1,33,,,Undirected,Ministério do Meio Ambiente e Mudança do Clima,Organização,Organização Mundial de Saúde Animal,Organização
+O064,P138,1,1,0,0,1,33,,,Undirected,Ministério do Meio Ambiente e Mudança do Clima,Organização,Carlos Fávaro,Pessoa
+O064,P185,1,1,0,0,1,33,,,Undirected,Ministério do Meio Ambiente e Mudança do Clima,Organização,Marina Silva,Pessoa
+O064,P195,1,1,0,0,1,33,,,Undirected,Ministério do Meio Ambiente e Mudança do Clima,Organização,Nísia Trindade,Pessoa
+O065,O068,1,0,0,1,1,,,32,Undirected,Ministério do Turismo,Organização,Movimento Democrático Brasileiro,Organização
+O065,O081,1,0,0,1,1,,,32,Undirected,Ministério do Turismo,Organização,Partido Comunista do Brasil,Organização
+O065,O082,1,0,0,1,1,,,32,Undirected,Ministério do Turismo,Organização,Partido Democrático Trabalhista,Organização
+O065,O086,1,0,0,1,1,,,32,Undirected,Ministério do Turismo,Organização,Partido Social Democrático,Organização
+O065,O088,1,0,0,1,1,,,32,Undirected,Ministério do Turismo,Organização,Partido Socialismo e Liberdade,Organização
+O065,O089,1,0,0,1,1,,,32,Undirected,Ministério do Turismo,Organização,Partido Socialista Brasileiro,Organização
+O065,O091,1,0,0,1,1,,,32,Undirected,Ministério do Turismo,Organização,Partido dos Trabalhadores,Organização
+O065,O104,1,0,0,1,1,,,32,Undirected,Ministério do Turismo,Organização,Rede,Organização
+O065,O125,1,0,0,1,1,,,32,Undirected,Ministério do Turismo,Organização,União Brasil,Organização
+O065,P144,1,0,0,1,1,,,32,Undirected,Ministério do Turismo,Organização,Daniela Carneiro,Pessoa
+O065,P173,1,0,0,1,1,,,32,Undirected,Ministério do Turismo,Organização,Juscelino Filho,Pessoa
+O065,P181,1,0,0,1,1,,,32,Undirected,Ministério do Turismo,Organização,Luiz Inácio Lula da Silva,Pessoa
+O065,P220,1,0,0,1,1,,,32,Undirected,Ministério do Turismo,Organização,Waldez Góes,Pessoa
+O066,P126,1,0,0,1,1,,,61,Undirected,Ministério dos Direitos Humanos e da Cidadania,Organização,Alexandre da Silva,Pessoa
+O067,O092,1,1,0,0,1,68,,,Undirected,Moderna,Organização,Pfizer,Organização
+O067,P197,1,1,0,0,1,68,,,Undirected,Moderna,Organização,Peter Marks,Pessoa
+O068,O081,1,0,0,1,1,,,32,Undirected,Movimento Democrático Brasileiro,Organização,Partido Comunista do Brasil,Organização
+O068,O088,1,0,0,1,1,,,32,Undirected,Movimento Democrático Brasileiro,Organização,Partido Socialismo e Liberdade,Organização
+O068,O090,1,0,0,1,1,,,49,Undirected,Movimento Democrático Brasileiro,Organização,Partido da Social Democracia Brasileira,Organização
+O068,O105,1,0,0,1,1,,,49,Undirected,Movimento Democrático Brasileiro,Organização,Rede Sustentabilidade,Organização
+O068,O106,1,0,0,1,1,,,49,Undirected,Movimento Democrático Brasileiro,Organização,Republicanos,Organização
+O068,O109,1,0,0,1,1,,,49,Undirected,Movimento Democrático Brasileiro,Organização,Senado Federal,Organização
+O068,P129,1,0,0,1,1,,,49,Undirected,Movimento Democrático Brasileiro,Organização,André Mendonça,Pessoa
+O068,P130,1,0,0,1,1,,,20,Undirected,Movimento Democrático Brasileiro,Organização,Antonio Carlos Rodrigues,Pessoa
+O068,P139,1,0,0,1,1,,,49,Undirected,Movimento Democrático Brasileiro,Organização,Carlos Portinho,Pessoa
+O068,P140,1,0,0,1,1,,,49,Undirected,Movimento Democrático Brasileiro,Organização,Ciro Nogueira,Pessoa
+O068,P141,1,0,0,1,1,,,49,Undirected,Movimento Democrático Brasileiro,Organização,Cristiano Zanin,Pessoa
+O068,P144,1,0,0,1,1,,,32,Undirected,Movimento Democrático Brasileiro,Organização,Daniela Carneiro,Pessoa
+O068,P151,1,0,0,1,1,,,20,Undirected,Movimento Democrático Brasileiro,Organização,Dilma Rousseff,Pessoa
+O068,P156,1,0,0,1,1,,,10,Undirected,Movimento Democrático Brasileiro,Organização,Fernando Fialho,Pessoa
+O068,P169,1,0,0,1,1,,,20,Undirected,Movimento Democrático Brasileiro,Organização,Jair Bolsonaro,Pessoa
+O068,P186,1,0,0,1,1,,,20,Undirected,Movimento Democrático Brasileiro,Organização,Marta Suplicy,Pessoa
+O068,P188,1,0,0,1,1,,,49,Undirected,Movimento Democrático Brasileiro,Organização,Mecias de Jesus,Pessoa
+O068,P198,1,0,0,1,1,,,49,Undirected,Movimento Democrático Brasileiro,Organização,Plínio Valério,Pessoa
+O068,P202,1,0,0,1,1,,,20,Undirected,Movimento Democrático Brasileiro,Organização,Ricardo Nunes,Pessoa
+O068,P203,1,0,0,1,1,,,20,Undirected,Movimento Democrático Brasileiro,Organização,Ricardo Salles,Pessoa
+O068,P209,1,0,0,1,1,,,10,Undirected,Movimento Democrático Brasileiro,Organização,Roseana Sarney,Pessoa
+O068,P213,1,0,0,1,1,,,49,Undirected,Movimento Democrático Brasileiro,Organização,Sergio Moro,Pessoa
+O068,P220,1,0,0,1,1,,,32,Undirected,Movimento Democrático Brasileiro,Organização,Waldez Góes,Pessoa
+O068,P222,1,0,0,1,1,,,49,Undirected,Movimento Democrático Brasileiro,Organização,Zanin,Pessoa
+O069,O077,1,0,1,0,1,,64,,Undirected,NASA,Organização,Organização das Nações Unidas,Organização
+O069,P131,1,0,1,0,1,,64,,Undirected,NASA,Organização,Antonio Guterres,Pessoa
+O069,P167,1,0,1,0,1,,64,,Undirected,NASA,Organização,Iban Ameztoy,Pessoa
+O070,O080,1,0,1,0,1,,22,,Undirected,News Media Alliance,Organização,Parlamento canadense,Organização
+O070,P145,1,0,1,0,1,,22,,Undirected,News Media Alliance,Organização,Danielle Coffey,Pessoa
+O070,P196,1,0,1,0,1,,22,,Undirected,News Media Alliance,Organização,Pablo Rodriguez,Pessoa
+O071,P166,1,0,0,1,1,,,63,Undirected,O Estado de S. Paulo,Organização,Herivaneo Vieira de Oliveira,Pessoa
+O072,O077,1,0,1,0,1,,52,,Undirected,OpenAI,Organização,Organização das Nações Unidas,Organização
+O072,P165,1,0,1,0,1,,52,,Undirected,OpenAI,Organização,Greg Brockman,Pessoa
+O072,P168,1,0,1,0,1,,52,,Undirected,OpenAI,Organização,Ilya Sutskever,Pessoa
+O072,P176,1,0,1,0,1,,60,,Undirected,OpenAI,Organização,Linxi “Jim” Fan,Pessoa
+O072,P211,1,0,1,0,1,,52,,Undirected,OpenAI,Organização,Sam Altman,Pessoa
+O073,O094,1,0,0,1,1,,,34,Undirected,Operação Hefesto,Organização,Polícia Federal,Organização
+O073,O115,1,0,0,1,1,,,34,Undirected,Operação Hefesto,Organização,Supremo Tribunal Federal,Organização
+O073,P133,1,0,0,1,1,,,34,Undirected,Operação Hefesto,Organização,Arthur Lira,Pessoa
+O073,P177,1,0,0,1,1,,,34,Undirected,Operação Hefesto,Organização,Luciano Cavalcante,Pessoa
+O073,P181,1,0,0,1,1,,,34,Undirected,Operação Hefesto,Organização,Luiz Inácio Lula da Silva,Pessoa
+O073,P200,1,0,0,1,1,,,34,Undirected,Operação Hefesto,Organização,Renan Calheiros,Pessoa
+O074,O117,1,0,0,1,1,,,67,Undirected,Operação Lava Jato,Organização,Tribunal Regional Federal da 4ª Região,Organização
+O074,P154,1,0,0,1,1,,,67,Undirected,Operação Lava Jato,Organização,Eduardo Appio,Pessoa
+O075,O077,1,0,1,0,1,,48,,Undirected,Organização Mundial da Saúde,Organização,Organização das Nações Unidas,Organização
+O075,O078,1,1,0,0,1,70,,,Undirected,Organização Mundial da Saúde,Organização,PNI,Organização
+O075,O092,1,0,1,0,1,,11,,Undirected,Organização Mundial da Saúde,Organização,Pfizer,Organização
+O075,O096,1,0,1,0,1,,11,,Undirected,Organização Mundial da Saúde,Organização,Prefeitura,Organização
+O075,O097,1,0,1,0,1,,11,,Undirected,Organização Mundial da Saúde,Organização,Prefeitura de São Paulo,Organização
+O075,O100,1,1,0,0,1,70,,,Undirected,Organização Mundial da Saúde,Organização,Programa Nacional de Imunizações,Organização
+O075,O102,1,1,0,0,1,8,,,Undirected,Organização Mundial da Saúde,Organização,Proteste,Organização
+O075,O113,1,1,0,0,1,70,,,Undirected,Organização Mundial da Saúde,Organização,Sociedade Brasileira de Imunizações,Organização
+O075,P190,1,1,0,0,1,59,,,Undirected,Organização Mundial da Saúde,Organização,Michael Ryan,Pessoa
+O076,P138,1,1,0,0,1,33,,,Undirected,Organização Mundial de Saúde Animal,Organização,Carlos Fávaro,Pessoa
+O076,P185,1,1,0,0,1,33,,,Undirected,Organização Mundial de Saúde Animal,Organização,Marina Silva,Pessoa
+O076,P195,1,1,0,0,1,33,,,Undirected,Organização Mundial de Saúde Animal,Organização,Nísia Trindade,Pessoa
+O077,P131,1,0,1,0,1,,64,,Undirected,Organização das Nações Unidas,Organização,Antonio Guterres,Pessoa
+O077,P165,1,0,1,0,1,,52,,Undirected,Organização das Nações Unidas,Organização,Greg Brockman,Pessoa
+O077,P167,1,0,1,0,1,,64,,Undirected,Organização das Nações Unidas,Organização,Iban Ameztoy,Pessoa
+O077,P168,1,0,1,0,1,,52,,Undirected,Organização das Nações Unidas,Organização,Ilya Sutskever,Pessoa
+O077,P211,1,0,1,0,1,,52,,Undirected,Organização das Nações Unidas,Organização,Sam Altman,Pessoa
+O078,O100,1,1,0,0,1,70,,,Undirected,PNI,Organização,Programa Nacional de Imunizações,Organização
+O078,O113,1,1,0,0,1,70,,,Undirected,PNI,Organização,Sociedade Brasileira de Imunizações,Organização
+O079,O115,1,0,0,1,1,,,2,Undirected,Palácio do Planalto,Organização,Supremo Tribunal Federal,Organização
+O079,O125,1,0,0,1,1,,,2,Undirected,Palácio do Planalto,Organização,União Brasil,Organização
+O079,P134,1,0,0,1,1,,,2,Undirected,Palácio do Planalto,Organização,Arthur Maia,Pessoa
+O079,P158,1,0,0,1,1,,,2,Undirected,Palácio do Planalto,Organização,Flávio Dino,Pessoa
+O079,P161,1,0,0,1,1,,,2,Undirected,Palácio do Planalto,Organização,G. Dias,Pessoa
+O079,P169,1,0,0,1,1,,,2,Undirected,Palácio do Planalto,Organização,Jair Bolsonaro,Pessoa
+O079,P170,1,0,0,1,1,,,2,Undirected,Palácio do Planalto,Organização,Jean Lawand Júnior,Pessoa
+O079,P175,1,0,0,1,1,,,2,Undirected,Palácio do Planalto,Organização,Lawand,Pessoa
+O079,P183,1,0,0,1,1,,,2,Undirected,Palácio do Planalto,Organização,Marco Edson Gonçalves Dias,Pessoa
+O079,P187,1,0,0,1,1,,,2,Undirected,Palácio do Planalto,Organização,Mauro Cid,Pessoa
+O079,P199,1,0,0,1,1,,,2,Undirected,Palácio do Planalto,Organização,Randolfe Rodrigues,Pessoa
+O079,P212,1,0,0,1,1,,,2,Undirected,Palácio do Planalto,Organização,Saulo Moura da Cunha,Pessoa
+O080,P145,1,0,1,0,1,,22,,Undirected,Parlamento canadense,Organização,Danielle Coffey,Pessoa
+O080,P196,1,0,1,0,1,,22,,Undirected,Parlamento canadense,Organização,Pablo Rodriguez,Pessoa
+O081,O082,1,0,0,1,1,,,32,Undirected,Partido Comunista do Brasil,Organização,Partido Democrático Trabalhista,Organização
+O081,O086,1,0,0,1,1,,,32,Undirected,Partido Comunista do Brasil,Organização,Partido Social Democrático,Organização
+O081,O088,1,0,0,1,1,,,32,Undirected,Partido Comunista do Brasil,Organização,Partido Socialismo e Liberdade,Organização
+O081,O089,1,0,0,1,1,,,32,Undirected,Partido Comunista do Brasil,Organização,Partido Socialista Brasileiro,Organização
+O081,O091,1,0,0,1,1,,,32,Undirected,Partido Comunista do Brasil,Organização,Partido dos Trabalhadores,Organização
+O081,O104,1,0,0,1,1,,,32,Undirected,Partido Comunista do Brasil,Organização,Rede,Organização
+O081,O125,1,0,0,1,1,,,32,Undirected,Partido Comunista do Brasil,Organização,União Brasil,Organização
+O081,P144,1,0,0,1,1,,,32,Undirected,Partido Comunista do Brasil,Organização,Daniela Carneiro,Pessoa
+O081,P173,1,0,0,1,1,,,32,Undirected,Partido Comunista do Brasil,Organização,Juscelino Filho,Pessoa
+O081,P181,1,0,0,1,1,,,32,Undirected,Partido Comunista do Brasil,Organização,Luiz Inácio Lula da Silva,Pessoa
+O081,P220,1,0,0,1,1,,,32,Undirected,Partido Comunista do Brasil,Organização,Waldez Góes,Pessoa
+O082,O083,1,0,0,1,1,,,49,Undirected,Partido Democrático Trabalhista,Organização,Partido Liberal,Organização
+O082,O088,1,0,0,1,1,,,32,Undirected,Partido Democrático Trabalhista,Organização,Partido Socialismo e Liberdade,Organização
+O082,O090,1,0,0,1,1,,,49,Undirected,Partido Democrático Trabalhista,Organização,Partido da Social Democracia Brasileira,Organização
+O082,O105,1,0,0,1,1,,,49,Undirected,Partido Democrático Trabalhista,Organização,Rede Sustentabilidade,Organização
+O082,O106,1,0,0,1,1,,,49,Undirected,Partido Democrático Trabalhista,Organização,Republicanos,Organização
+O082,O109,1,0,0,1,1,,,49,Undirected,Partido Democrático Trabalhista,Organização,Senado Federal,Organização
+O082,P129,1,0,0,1,1,,,49,Undirected,Partido Democrático Trabalhista,Organização,André Mendonça,Pessoa
+O082,P139,1,0,0,1,1,,,49,Undirected,Partido Democrático Trabalhista,Organização,Carlos Portinho,Pessoa
+O082,P140,1,0,0,1,1,,,49,Undirected,Partido Democrático Trabalhista,Organização,Ciro Nogueira,Pessoa
+O082,P141,1,0,0,1,1,,,49,Undirected,Partido Democrático Trabalhista,Organização,Cristiano Zanin,Pessoa
+O082,P144,1,0,0,1,1,,,32,Undirected,Partido Democrático Trabalhista,Organização,Daniela Carneiro,Pessoa
+O082,P173,1,0,0,1,1,,,32,Undirected,Partido Democrático Trabalhista,Organização,Juscelino Filho,Pessoa
+O082,P188,1,0,0,1,1,,,49,Undirected,Partido Democrático Trabalhista,Organização,Mecias de Jesus,Pessoa
+O082,P198,1,0,0,1,1,,,49,Undirected,Partido Democrático Trabalhista,Organização,Plínio Valério,Pessoa
+O082,P213,1,0,0,1,1,,,49,Undirected,Partido Democrático Trabalhista,Organização,Sergio Moro,Pessoa
+O082,P220,1,0,0,1,1,,,32,Undirected,Partido Democrático Trabalhista,Organização,Waldez Góes,Pessoa
+O082,P222,1,0,0,1,1,,,49,Undirected,Partido Democrático Trabalhista,Organização,Zanin,Pessoa
+O083,O084,1,0,0,1,1,,,72,Undirected,Partido Liberal,Organização,Partido Podemos,Organização
+O083,O086,1,0,0,1,1,,,49,Undirected,Partido Liberal,Organização,Partido Social Democrático,Organização
+O083,O087,1,0,0,1,1,,,72,Undirected,Partido Liberal,Organização,Partido Social Liberal,Organização
+O083,O089,1,0,0,1,1,,,49,Undirected,Partido Liberal,Organização,Partido Socialista Brasileiro,Organização
+O083,O090,1,0,0,1,1,,,49,Undirected,Partido Liberal,Organização,Partido da Social Democracia Brasileira,Organização
+O083,O093,1,0,0,1,1,,,72,Undirected,Partido Liberal,Organização,Podemos,Organização
+O083,O104,1,0,0,1,1,,,49,Undirected,Partido Liberal,Organização,Rede,Organização
+O083,O105,1,0,0,1,1,,,49,Undirected,Partido Liberal,Organização,Rede Sustentabilidade,Organização
+O083,O106,1,0,0,1,1,,,49,Undirected,Partido Liberal,Organização,Republicanos,Organização
+O083,O107,1,0,0,1,1,,,72,Undirected,Partido Liberal,Organização,Segunda Turma do STF,Organização
+O083,O108,1,0,0,1,1,,,72,Undirected,Partido Liberal,Organização,Segunda Turma do Supremo Tribunal Federal,Organização
+O083,O109,1,0,0,1,1,,,49,Undirected,Partido Liberal,Organização,Senado Federal,Organização
+O083,O115,1,0,0,1,1,,,72,Undirected,Partido Liberal,Organização,Supremo Tribunal Federal,Organização
+O083,O118,1,0,0,1,1,,,72,Undirected,Partido Liberal,Organização,Tribunal Superior Eleitoral,Organização
+O083,O125,1,0,0,1,1,,,49,Undirected,Partido Liberal,Organização,União Brasil,Organização
+O083,P129,1,0,0,1,1,,,49,Undirected,Partido Liberal,Organização,André Mendonça,Pessoa
+O083,P130,1,0,0,1,1,,,20,Undirected,Partido Liberal,Organização,Antonio Carlos Rodrigues,Pessoa
+O083,P132,1,0,0,1,1,,,72,Undirected,Partido Liberal,Organização,Ari Vequi,Pessoa
+O083,P139,1,0,0,1,1,,,49,Undirected,Partido Liberal,Organização,Carlos Portinho,Pessoa
+O083,P140,1,0,0,1,1,,,49,Undirected,Partido Liberal,Organização,Ciro Nogueira,Pessoa
+O083,P141,1,0,0,1,1,,,49,Undirected,Partido Liberal,Organização,Cristiano Zanin,Pessoa
+O083,P147,1,0,0,1,1,,,72,Undirected,Partido Liberal,Organização,Deltan Dallagnol,Pessoa
+O083,P151,1,0,0,1,1,,,20,Undirected,Partido Liberal,Organização,Dilma Rousseff,Pessoa
+O083,P157,1,0,0,1,1,,,72,Undirected,Partido Liberal,Organização,Fernando Francischini,Pessoa
+O083,P169,1,0,0,1,1,,,20,Undirected,Partido Liberal,Organização,Jair Bolsonaro,Pessoa
+O083,P179,1,0,0,1,1,,,72,Undirected,Partido Liberal,Organização,Luciano Hang,Pessoa
+O083,P181,1,0,0,1,1,,,49,Undirected,Partido Liberal,Organização,Luiz Inácio Lula da Silva,Pessoa
+O083,P186,1,0,0,1,1,,,20,Undirected,Partido Liberal,Organização,Marta Suplicy,Pessoa
+O083,P188,1,0,0,1,1,,,49,Undirected,Partido Liberal,Organização,Mecias de Jesus,Pessoa
+O083,P194,1,0,0,1,1,,,72,Undirected,Partido Liberal,Organização,Nunes Marques,Pessoa
+O083,P198,1,0,0,1,1,,,49,Undirected,Partido Liberal,Organização,Plínio Valério,Pessoa
+O083,P202,1,0,0,1,1,,,20,Undirected,Partido Liberal,Organização,Ricardo Nunes,Pessoa
+O083,P203,1,0,0,1,1,,,20,Undirected,Partido Liberal,Organização,Ricardo Salles,Pessoa
+O083,P213,1,0,0,1,1,,,49,Undirected,Partido Liberal,Organização,Sergio Moro,Pessoa
+O083,P219,1,0,0,1,1,,,72,Undirected,Partido Liberal,Organização,Valdevan Noventa,Pessoa
+O083,P222,1,0,0,1,1,,,49,Undirected,Partido Liberal,Organização,Zanin,Pessoa
+O084,O087,1,0,0,1,1,,,72,Undirected,Partido Podemos,Organização,Partido Social Liberal,Organização
+O084,O093,1,0,0,1,1,,,72,Undirected,Partido Podemos,Organização,Podemos,Organização
+O084,O107,1,0,0,1,1,,,72,Undirected,Partido Podemos,Organização,Segunda Turma do STF,Organização
+O084,O108,1,0,0,1,1,,,72,Undirected,Partido Podemos,Organização,Segunda Turma do Supremo Tribunal Federal,Organização
+O084,O115,1,0,0,1,1,,,72,Undirected,Partido Podemos,Organização,Supremo Tribunal Federal,Organização
+O084,O118,1,0,0,1,1,,,72,Undirected,Partido Podemos,Organização,Tribunal Superior Eleitoral,Organização
+O084,P132,1,0,0,1,1,,,72,Undirected,Partido Podemos,Organização,Ari Vequi,Pessoa
+O084,P147,1,0,0,1,1,,,72,Undirected,Partido Podemos,Organização,Deltan Dallagnol,Pessoa
+O084,P157,1,0,0,1,1,,,72,Undirected,Partido Podemos,Organização,Fernando Francischini,Pessoa
+O084,P179,1,0,0,1,1,,,72,Undirected,Partido Podemos,Organização,Luciano Hang,Pessoa
+O084,P194,1,0,0,1,1,,,72,Undirected,Partido Podemos,Organização,Nunes Marques,Pessoa
+O084,P219,1,0,0,1,1,,,72,Undirected,Partido Podemos,Organização,Valdevan Noventa,Pessoa
+O085,O094,1,0,0,1,1,,,62,Undirected,Partido Progressistas,Organização,Polícia Federal,Organização
+O085,O101,1,0,0,1,1,,,62,Undirected,Partido Progressistas,Organização,Progressistas,Organização
+O085,P133,1,0,0,1,1,,,62,Undirected,Partido Progressistas,Organização,Arthur Lira,Pessoa
+O085,P135,1,0,0,1,1,,,62,Undirected,Partido Progressistas,Organização,Benedito de Lira,Pessoa
+O085,P178,1,0,0,1,1,,,62,Undirected,Partido Progressistas,Organização,Luciano Ferreira Cavalcante,Pessoa
+O086,O088,1,0,0,1,1,,,32,Undirected,Partido Social Democrático,Organização,Partido Socialismo e Liberdade,Organização
+O086,O090,1,0,0,1,1,,,49,Undirected,Partido Social Democrático,Organização,Partido da Social Democracia Brasileira,Organização
+O086,O105,1,0,0,1,1,,,49,Undirected,Partido Social Democrático,Organização,Rede Sustentabilidade,Organização
+O086,O106,1,0,0,1,1,,,49,Undirected,Partido Social Democrático,Organização,Republicanos,Organização
+O086,O109,1,0,0,1,1,,,49,Undirected,Partido Social Democrático,Organização,Senado Federal,Organização
+O086,P129,1,0,0,1,1,,,49,Undirected,Partido Social Democrático,Organização,André Mendonça,Pessoa
+O086,P139,1,0,0,1,1,,,49,Undirected,Partido Social Democrático,Organização,Carlos Portinho,Pessoa
+O086,P140,1,0,0,1,1,,,49,Undirected,Partido Social Democrático,Organização,Ciro Nogueira,Pessoa
+O086,P141,1,0,0,1,1,,,49,Undirected,Partido Social Democrático,Organização,Cristiano Zanin,Pessoa
+O086,P144,1,0,0,1,1,,,32,Undirected,Partido Social Democrático,Organização,Daniela Carneiro,Pessoa
+O086,P173,1,0,0,1,1,,,32,Undirected,Partido Social Democrático,Organização,Juscelino Filho,Pessoa
+O086,P188,1,0,0,1,1,,,49,Undirected,Partido Social Democrático,Organização,Mecias de Jesus,Pessoa
+O086,P198,1,0,0,1,1,,,49,Undirected,Partido Social Democrático,Organização,Plínio Valério,Pessoa
+O086,P213,1,0,0,1,1,,,49,Undirected,Partido Social Democrático,Organização,Sergio Moro,Pessoa
+O086,P220,1,0,0,1,1,,,32,Undirected,Partido Social Democrático,Organização,Waldez Góes,Pessoa
+O086,P222,1,0,0,1,1,,,49,Undirected,Partido Social Democrático,Organização,Zanin,Pessoa
+O087,O093,1,0,0,1,1,,,72,Undirected,Partido Social Liberal,Organização,Podemos,Organização
+O087,O107,1,0,0,1,1,,,72,Undirected,Partido Social Liberal,Organização,Segunda Turma do STF,Organização
+O087,O108,1,0,0,1,1,,,72,Undirected,Partido Social Liberal,Organização,Segunda Turma do Supremo Tribunal Federal,Organização
+O087,O115,1,0,0,1,1,,,72,Undirected,Partido Social Liberal,Organização,Supremo Tribunal Federal,Organização
+O087,O118,1,0,0,1,1,,,72,Undirected,Partido Social Liberal,Organização,Tribunal Superior Eleitoral,Organização
+O087,P132,1,0,0,1,1,,,72,Undirected,Partido Social Liberal,Organização,Ari Vequi,Pessoa
+O087,P147,1,0,0,1,1,,,72,Undirected,Partido Social Liberal,Organização,Deltan Dallagnol,Pessoa
+O087,P157,1,0,0,1,1,,,72,Undirected,Partido Social Liberal,Organização,Fernando Francischini,Pessoa
+O087,P179,1,0,0,1,1,,,72,Undirected,Partido Social Liberal,Organização,Luciano Hang,Pessoa
+O087,P194,1,0,0,1,1,,,72,Undirected,Partido Social Liberal,Organização,Nunes Marques,Pessoa
+O087,P219,1,0,0,1,1,,,72,Undirected,Partido Social Liberal,Organização,Valdevan Noventa,Pessoa
+O088,O089,1,0,0,1,1,,,32,Undirected,Partido Socialismo e Liberdade,Organização,Partido Socialista Brasileiro,Organização
+O088,O091,1,0,0,1,1,,,32,Undirected,Partido Socialismo e Liberdade,Organização,Partido dos Trabalhadores,Organização
+O088,O104,1,0,0,1,1,,,32,Undirected,Partido Socialismo e Liberdade,Organização,Rede,Organização
+O088,O125,1,0,0,1,1,,,32,Undirected,Partido Socialismo e Liberdade,Organização,União Brasil,Organização
+O088,P144,1,0,0,1,1,,,32,Undirected,Partido Socialismo e Liberdade,Organização,Daniela Carneiro,Pessoa
+O088,P173,1,0,0,1,1,,,32,Undirected,Partido Socialismo e Liberdade,Organização,Juscelino Filho,Pessoa
+O088,P181,1,0,0,1,1,,,32,Undirected,Partido Socialismo e Liberdade,Organização,Luiz Inácio Lula da Silva,Pessoa
+O088,P220,1,0,0,1,1,,,32,Undirected,Partido Socialismo e Liberdade,Organização,Waldez Góes,Pessoa
+O089,O090,1,0,0,1,1,,,49,Undirected,Partido Socialista Brasileiro,Organização,Partido da Social Democracia Brasileira,Organização
+O089,O105,1,0,0,1,1,,,49,Undirected,Partido Socialista Brasileiro,Organização,Rede Sustentabilidade,Organização
+O089,O106,1,0,0,1,1,,,49,Undirected,Partido Socialista Brasileiro,Organização,Republicanos,Organização
+O089,O109,1,0,0,1,1,,,49,Undirected,Partido Socialista Brasileiro,Organização,Senado Federal,Organização
+O089,P129,1,0,0,1,1,,,49,Undirected,Partido Socialista Brasileiro,Organização,André Mendonça,Pessoa
+O089,P139,1,0,0,1,1,,,49,Undirected,Partido Socialista Brasileiro,Organização,Carlos Portinho,Pessoa
+O089,P140,1,0,0,1,1,,,49,Undirected,Partido Socialista Brasileiro,Organização,Ciro Nogueira,Pessoa
+O089,P141,1,0,0,1,1,,,49,Undirected,Partido Socialista Brasileiro,Organização,Cristiano Zanin,Pessoa
+O089,P144,1,0,0,1,1,,,32,Undirected,Partido Socialista Brasileiro,Organização,Daniela Carneiro,Pessoa
+O089,P173,1,0,0,1,1,,,32,Undirected,Partido Socialista Brasileiro,Organização,Juscelino Filho,Pessoa
+O089,P188,1,0,0,1,1,,,49,Undirected,Partido Socialista Brasileiro,Organização,Mecias de Jesus,Pessoa
+O089,P198,1,0,0,1,1,,,49,Undirected,Partido Socialista Brasileiro,Organização,Plínio Valério,Pessoa
+O089,P213,1,0,0,1,1,,,49,Undirected,Partido Socialista Brasileiro,Organização,Sergio Moro,Pessoa
+O089,P220,1,0,0,1,1,,,32,Undirected,Partido Socialista Brasileiro,Organização,Waldez Góes,Pessoa
+O089,P222,1,0,0,1,1,,,49,Undirected,Partido Socialista Brasileiro,Organização,Zanin,Pessoa
+O090,O091,1,0,0,1,1,,,49,Undirected,Partido da Social Democracia Brasileira,Organização,Partido dos Trabalhadores,Organização
+O090,O104,1,0,0,1,1,,,49,Undirected,Partido da Social Democracia Brasileira,Organização,Rede,Organização
+O090,O105,1,0,0,1,1,,,49,Undirected,Partido da Social Democracia Brasileira,Organização,Rede Sustentabilidade,Organização
+O090,O106,1,0,0,1,1,,,49,Undirected,Partido da Social Democracia Brasileira,Organização,Republicanos,Organização
+O090,O109,1,0,0,1,1,,,49,Undirected,Partido da Social Democracia Brasileira,Organização,Senado Federal,Organização
+O090,O125,1,0,0,1,1,,,49,Undirected,Partido da Social Democracia Brasileira,Organização,União Brasil,Organização
+O090,P129,1,0,0,1,1,,,49,Undirected,Partido da Social Democracia Brasileira,Organização,André Mendonça,Pessoa
+O090,P139,1,0,0,1,1,,,49,Undirected,Partido da Social Democracia Brasileira,Organização,Carlos Portinho,Pessoa
+O090,P140,1,0,0,1,1,,,49,Undirected,Partido da Social Democracia Brasileira,Organização,Ciro Nogueira,Pessoa
+O090,P141,1,0,0,1,1,,,49,Undirected,Partido da Social Democracia Brasileira,Organização,Cristiano Zanin,Pessoa
+O090,P181,1,0,0,1,1,,,49,Undirected,Partido da Social Democracia Brasileira,Organização,Luiz Inácio Lula da Silva,Pessoa
+O090,P188,1,0,0,1,1,,,49,Undirected,Partido da Social Democracia Brasileira,Organização,Mecias de Jesus,Pessoa
+O090,P198,1,0,0,1,1,,,49,Undirected,Partido da Social Democracia Brasileira,Organização,Plínio Valério,Pessoa
+O090,P213,1,0,0,1,1,,,49,Undirected,Partido da Social Democracia Brasileira,Organização,Sergio Moro,Pessoa
+O090,P222,1,0,0,1,1,,,49,Undirected,Partido da Social Democracia Brasileira,Organização,Zanin,Pessoa
+O091,O094,1,0,0,1,1,,,58,Undirected,Partido dos Trabalhadores,Organização,Polícia Federal,Organização
+O091,O105,1,0,0,1,1,,,49,Undirected,Partido dos Trabalhadores,Organização,Rede Sustentabilidade,Organização
+O091,O106,1,0,0,1,1,,,49,Undirected,Partido dos Trabalhadores,Organização,Republicanos,Organização
+O091,O109,1,0,0,1,1,,,49,Undirected,Partido dos Trabalhadores,Organização,Senado Federal,Organização
+O091,O110,1,0,0,1,1,,,47,Undirected,Partido dos Trabalhadores,Organização,Serasa,Organização
+O091,O114,1,0,0,1,1,,,47,Undirected,Partido dos Trabalhadores,Organização,Stellantis,Organização
+O091,O115,1,0,0,1,1,,,58,Undirected,Partido dos Trabalhadores,Organização,Supremo Tribunal Federal,Organização
+O091,P127,1,0,0,1,1,,,58,Undirected,Partido dos Trabalhadores,Organização,Alexandre de Moraes,Pessoa
+O091,P128,1,0,0,1,1,,,58,Undirected,Partido dos Trabalhadores,Organização,Anderson Torres,Pessoa
+O091,P129,1,0,0,1,1,,,49,Undirected,Partido dos Trabalhadores,Organização,André Mendonça,Pessoa
+O091,P130,1,0,0,1,1,,,20,Undirected,Partido dos Trabalhadores,Organização,Antonio Carlos Rodrigues,Pessoa
+O091,P139,1,0,0,1,1,,,49,Undirected,Partido dos Trabalhadores,Organização,Carlos Portinho,Pessoa
+O091,P140,1,0,0,1,1,,,49,Undirected,Partido dos Trabalhadores,Organização,Ciro Nogueira,Pessoa
+O091,P141,1,0,0,1,1,,,49,Undirected,Partido dos Trabalhadores,Organização,Cristiano Zanin,Pessoa
+O091,P144,1,0,0,1,1,,,32,Undirected,Partido dos Trabalhadores,Organização,Daniela Carneiro,Pessoa
+O091,P151,1,0,0,1,1,,,20,Undirected,Partido dos Trabalhadores,Organização,Dilma Rousseff,Pessoa
+O091,P159,1,0,0,1,1,,,58,Undirected,Partido dos Trabalhadores,Organização,Flávio Reis,Pessoa
+O091,P163,1,0,0,1,1,,,9,Undirected,Partido dos Trabalhadores,Organização,Gonçalves Dias,Pessoa
+O091,P171,1,0,0,1,1,,,9,Undirected,Partido dos Trabalhadores,Organização,José Múcio,Pessoa
+O091,P173,1,0,0,1,1,,,32,Undirected,Partido dos Trabalhadores,Organização,Juscelino Filho,Pessoa
+O091,P184,1,0,0,1,1,,,9,Undirected,Partido dos Trabalhadores,Organização,Marcos Antônio Amaro dos Santos,Pessoa
+O091,P186,1,0,0,1,1,,,20,Undirected,Partido dos Trabalhadores,Organização,Marta Suplicy,Pessoa
+O091,P188,1,0,0,1,1,,,49,Undirected,Partido dos Trabalhadores,Organização,Mecias de Jesus,Pessoa
+O091,P198,1,0,0,1,1,,,49,Undirected,Partido dos Trabalhadores,Organização,Plínio Valério,Pessoa
+O091,P201,1,0,0,1,1,,,9,Undirected,Partido dos Trabalhadores,Organização,Ricardo Cappelli,Pessoa
+O091,P202,1,0,0,1,1,,,20,Undirected,Partido dos Trabalhadores,Organização,Ricardo Nunes,Pessoa
+O091,P203,1,0,0,1,1,,,20,Undirected,Partido dos Trabalhadores,Organização,Ricardo Salles,Pessoa
+O091,P206,1,0,0,1,1,,,31,Undirected,Partido dos Trabalhadores,Organização,Rogério Carvalho,Pessoa
+O091,P213,1,0,0,1,1,,,49,Undirected,Partido dos Trabalhadores,Organização,Sergio Moro,Pessoa
+O091,P214,1,0,0,1,1,,,31,Undirected,Partido dos Trabalhadores,Organização,Silvinei Vasques,Pessoa
+O091,P217,1,0,0,1,1,,,9,Undirected,Partido dos Trabalhadores,Organização,Tomás Paiva,Pessoa
+O091,P220,1,0,0,1,1,,,32,Undirected,Partido dos Trabalhadores,Organização,Waldez Góes,Pessoa
+O091,P222,1,0,0,1,1,,,49,Undirected,Partido dos Trabalhadores,Organização,Zanin,Pessoa
+O091,P223,1,0,0,1,1,,,31,Undirected,Partido dos Trabalhadores,Organização,coronel Cid,Pessoa
+O092,O096,1,0,1,0,1,,11,,Undirected,Pfizer,Organização,Prefeitura,Organização
+O092,O097,1,0,1,0,1,,11,,Undirected,Pfizer,Organização,Prefeitura de São Paulo,Organização
+O092,P197,1,1,0,0,1,68,,,Undirected,Pfizer,Organização,Peter Marks,Pessoa
+O093,O107,1,0,0,1,1,,,72,Undirected,Podemos,Organização,Segunda Turma do STF,Organização
+O093,O108,1,0,0,1,1,,,72,Undirected,Podemos,Organização,Segunda Turma do Supremo Tribunal Federal,Organização
+O093,O115,1,0,0,1,1,,,72,Undirected,Podemos,Organização,Supremo Tribunal Federal,Organização
+O093,O118,1,0,0,1,1,,,72,Undirected,Podemos,Organização,Tribunal Superior Eleitoral,Organização
+O093,P132,1,0,0,1,1,,,72,Undirected,Podemos,Organização,Ari Vequi,Pessoa
+O093,P147,1,0,0,1,1,,,72,Undirected,Podemos,Organização,Deltan Dallagnol,Pessoa
+O093,P157,1,0,0,1,1,,,72,Undirected,Podemos,Organização,Fernando Francischini,Pessoa
+O093,P179,1,0,0,1,1,,,72,Undirected,Podemos,Organização,Luciano Hang,Pessoa
+O093,P194,1,0,0,1,1,,,72,Undirected,Podemos,Organização,Nunes Marques,Pessoa
+O093,P219,1,0,0,1,1,,,72,Undirected,Podemos,Organização,Valdevan Noventa,Pessoa
+O094,O095,1,0,0,1,1,,,58,Undirected,Polícia Federal,Organização,Polícia Rodoviária Federal,Organização
+O094,O101,1,0,0,1,1,,,62,Undirected,Polícia Federal,Organização,Progressistas,Organização
+O094,P127,1,0,0,1,1,,,58,Undirected,Polícia Federal,Organização,Alexandre de Moraes,Pessoa
+O094,P128,1,0,0,1,1,,,58,Undirected,Polícia Federal,Organização,Anderson Torres,Pessoa
+O094,P135,1,0,0,1,1,,,62,Undirected,Polícia Federal,Organização,Benedito de Lira,Pessoa
+O094,P159,1,0,0,1,1,,,58,Undirected,Polícia Federal,Organização,Flávio Reis,Pessoa
+O094,P177,1,0,0,1,1,,,34,Undirected,Polícia Federal,Organização,Luciano Cavalcante,Pessoa
+O094,P178,1,0,0,1,1,,,62,Undirected,Polícia Federal,Organização,Luciano Ferreira Cavalcante,Pessoa
+O094,P200,1,0,0,1,1,,,34,Undirected,Polícia Federal,Organização,Renan Calheiros,Pessoa
+O095,O115,1,0,0,1,1,,,58,Undirected,Polícia Rodoviária Federal,Organização,Supremo Tribunal Federal,Organização
+O095,P127,1,0,0,1,1,,,58,Undirected,Polícia Rodoviária Federal,Organização,Alexandre de Moraes,Pessoa
+O095,P128,1,0,0,1,1,,,58,Undirected,Polícia Rodoviária Federal,Organização,Anderson Torres,Pessoa
+O095,P159,1,0,0,1,1,,,58,Undirected,Polícia Rodoviária Federal,Organização,Flávio Reis,Pessoa
+O095,P181,1,0,0,1,1,,,58,Undirected,Polícia Rodoviária Federal,Organização,Luiz Inácio Lula da Silva,Pessoa
+O095,P206,1,0,0,1,1,,,31,Undirected,Polícia Rodoviária Federal,Organização,Rogério Carvalho,Pessoa
+O095,P214,1,0,0,1,1,,,31,Undirected,Polícia Rodoviária Federal,Organização,Silvinei Vasques,Pessoa
+O095,P223,1,0,0,1,1,,,31,Undirected,Polícia Rodoviária Federal,Organização,coronel Cid,Pessoa
+O096,O097,1,0,1,0,1,,11,,Undirected,Prefeitura,Organização,Prefeitura de São Paulo,Organização
+O098,P143,1,1,0,0,1,3,,,Undirected,Prefeitura do Rio de Janeiro,Organização,Daniel Soranz,Pessoa
+O099,O115,1,0,0,1,1,,,19,Undirected,Procuradoria-Geral da República,Organização,Supremo Tribunal Federal,Organização
+O099,P127,1,0,0,1,1,,,19,Undirected,Procuradoria-Geral da República,Organização,Alexandre de Moraes,Pessoa
+O099,P142,1,0,0,1,1,,,19,Undirected,Procuradoria-Geral da República,Organização,Cármen Lúcia,Pessoa
+O099,P150,1,0,0,1,1,,,19,Undirected,Procuradoria-Geral da República,Organização,Dias Toffoli,Pessoa
+O099,P153,1,0,0,1,1,,,19,Undirected,Procuradoria-Geral da República,Organização,Edson Fachin,Pessoa
+O100,O113,1,1,0,0,1,70,,,Undirected,Programa Nacional de Imunizações,Organização,Sociedade Brasileira de Imunizações,Organização
+O101,P133,1,0,0,1,1,,,62,Undirected,Progressistas,Organização,Arthur Lira,Pessoa
+O101,P135,1,0,0,1,1,,,62,Undirected,Progressistas,Organização,Benedito de Lira,Pessoa
+O101,P178,1,0,0,1,1,,,62,Undirected,Progressistas,Organização,Luciano Ferreira Cavalcante,Pessoa
+O103,O118,1,0,0,1,1,,,46,Undirected,Quaest,Organização,Tribunal Superior Eleitoral,Organização
+O103,P169,1,0,0,1,1,,,46,Undirected,Quaest,Organização,Jair Bolsonaro,Pessoa
+O103,P181,1,0,0,1,1,,,46,Undirected,Quaest,Organização,Luiz Inácio Lula da Silva,Pessoa
+O103,P191,1,0,0,1,1,,,46,Undirected,Quaest,Organização,Michele Bolsonaro,Pessoa
+O103,P207,1,0,0,1,1,,,46,Undirected,Quaest,Organização,Romeu Zema,Pessoa
+O103,P215,1,0,0,1,1,,,46,Undirected,Quaest,Organização,Tarcísio de Freitas,Pessoa
+O104,O105,1,0,0,1,1,,,49,Undirected,Rede,Organização,Rede Sustentabilidade,Organização
+O104,O106,1,0,0,1,1,,,49,Undirected,Rede,Organização,Republicanos,Organização
+O104,O109,1,0,0,1,1,,,49,Undirected,Rede,Organização,Senado Federal,Organização
+O104,P129,1,0,0,1,1,,,49,Undirected,Rede,Organização,André Mendonça,Pessoa
+O104,P139,1,0,0,1,1,,,49,Undirected,Rede,Organização,Carlos Portinho,Pessoa
+O104,P140,1,0,0,1,1,,,49,Undirected,Rede,Organização,Ciro Nogueira,Pessoa
+O104,P141,1,0,0,1,1,,,49,Undirected,Rede,Organização,Cristiano Zanin,Pessoa
+O104,P144,1,0,0,1,1,,,32,Undirected,Rede,Organização,Daniela Carneiro,Pessoa
+O104,P173,1,0,0,1,1,,,32,Undirected,Rede,Organização,Juscelino Filho,Pessoa
+O104,P188,1,0,0,1,1,,,49,Undirected,Rede,Organização,Mecias de Jesus,Pessoa
+O104,P198,1,0,0,1,1,,,49,Undirected,Rede,Organização,Plínio Valério,Pessoa
+O104,P213,1,0,0,1,1,,,49,Undirected,Rede,Organização,Sergio Moro,Pessoa
+O104,P220,1,0,0,1,1,,,32,Undirected,Rede,Organização,Waldez Góes,Pessoa
+O104,P222,1,0,0,1,1,,,49,Undirected,Rede,Organização,Zanin,Pessoa
+O105,O106,1,0,0,1,1,,,49,Undirected,Rede Sustentabilidade,Organização,Republicanos,Organização
+O105,O109,1,0,0,1,1,,,49,Undirected,Rede Sustentabilidade,Organização,Senado Federal,Organização
+O105,O125,1,0,0,1,1,,,49,Undirected,Rede Sustentabilidade,Organização,União Brasil,Organização
+O105,P129,1,0,0,1,1,,,49,Undirected,Rede Sustentabilidade,Organização,André Mendonça,Pessoa
+O105,P139,1,0,0,1,1,,,49,Undirected,Rede Sustentabilidade,Organização,Carlos Portinho,Pessoa
+O105,P140,1,0,0,1,1,,,49,Undirected,Rede Sustentabilidade,Organização,Ciro Nogueira,Pessoa
+O105,P141,1,0,0,1,1,,,49,Undirected,Rede Sustentabilidade,Organização,Cristiano Zanin,Pessoa
+O105,P181,1,0,0,1,1,,,49,Undirected,Rede Sustentabilidade,Organização,Luiz Inácio Lula da Silva,Pessoa
+O105,P188,1,0,0,1,1,,,49,Undirected,Rede Sustentabilidade,Organização,Mecias de Jesus,Pessoa
+O105,P198,1,0,0,1,1,,,49,Undirected,Rede Sustentabilidade,Organização,Plínio Valério,Pessoa
+O105,P213,1,0,0,1,1,,,49,Undirected,Rede Sustentabilidade,Organização,Sergio Moro,Pessoa
+O105,P222,1,0,0,1,1,,,49,Undirected,Rede Sustentabilidade,Organização,Zanin,Pessoa
+O106,O109,1,0,0,1,1,,,49,Undirected,Republicanos,Organização,Senado Federal,Organização
+O106,O125,1,0,0,1,1,,,49,Undirected,Republicanos,Organização,União Brasil,Organização
+O106,P129,1,0,0,1,1,,,49,Undirected,Republicanos,Organização,André Mendonça,Pessoa
+O106,P139,1,0,0,1,1,,,49,Undirected,Republicanos,Organização,Carlos Portinho,Pessoa
+O106,P140,1,0,0,1,1,,,49,Undirected,Republicanos,Organização,Ciro Nogueira,Pessoa
+O106,P141,1,0,0,1,1,,,49,Undirected,Republicanos,Organização,Cristiano Zanin,Pessoa
+O106,P181,1,0,0,1,1,,,49,Undirected,Republicanos,Organização,Luiz Inácio Lula da Silva,Pessoa
+O106,P188,1,0,0,1,1,,,49,Undirected,Republicanos,Organização,Mecias de Jesus,Pessoa
+O106,P198,1,0,0,1,1,,,49,Undirected,Republicanos,Organização,Plínio Valério,Pessoa
+O106,P213,1,0,0,1,1,,,49,Undirected,Republicanos,Organização,Sergio Moro,Pessoa
+O106,P222,1,0,0,1,1,,,49,Undirected,Republicanos,Organização,Zanin,Pessoa
+O107,O108,1,0,0,1,1,,,72,Undirected,Segunda Turma do STF,Organização,Segunda Turma do Supremo Tribunal Federal,Organização
+O107,O115,1,0,0,1,1,,,72,Undirected,Segunda Turma do STF,Organização,Supremo Tribunal Federal,Organização
+O107,O118,1,0,0,1,1,,,72,Undirected,Segunda Turma do STF,Organização,Tribunal Superior Eleitoral,Organização
+O107,P132,1,0,0,1,1,,,72,Undirected,Segunda Turma do STF,Organização,Ari Vequi,Pessoa
+O107,P147,1,0,0,1,1,,,72,Undirected,Segunda Turma do STF,Organização,Deltan Dallagnol,Pessoa
+O107,P157,1,0,0,1,1,,,72,Undirected,Segunda Turma do STF,Organização,Fernando Francischini,Pessoa
+O107,P179,1,0,0,1,1,,,72,Undirected,Segunda Turma do STF,Organização,Luciano Hang,Pessoa
+O107,P194,1,0,0,1,1,,,72,Undirected,Segunda Turma do STF,Organização,Nunes Marques,Pessoa
+O107,P219,1,0,0,1,1,,,72,Undirected,Segunda Turma do STF,Organização,Valdevan Noventa,Pessoa
+O108,O115,1,0,0,1,1,,,72,Undirected,Segunda Turma do Supremo Tribunal Federal,Organização,Supremo Tribunal Federal,Organização
+O108,O118,1,0,0,1,1,,,72,Undirected,Segunda Turma do Supremo Tribunal Federal,Organização,Tribunal Superior Eleitoral,Organização
+O108,P132,1,0,0,1,1,,,72,Undirected,Segunda Turma do Supremo Tribunal Federal,Organização,Ari Vequi,Pessoa
+O108,P147,1,0,0,1,1,,,72,Undirected,Segunda Turma do Supremo Tribunal Federal,Organização,Deltan Dallagnol,Pessoa
+O108,P157,1,0,0,1,1,,,72,Undirected,Segunda Turma do Supremo Tribunal Federal,Organização,Fernando Francischini,Pessoa
+O108,P179,1,0,0,1,1,,,72,Undirected,Segunda Turma do Supremo Tribunal Federal,Organização,Luciano Hang,Pessoa
+O108,P194,1,0,0,1,1,,,72,Undirected,Segunda Turma do Supremo Tribunal Federal,Organização,Nunes Marques,Pessoa
+O108,P219,1,0,0,1,1,,,72,Undirected,Segunda Turma do Supremo Tribunal Federal,Organização,Valdevan Noventa,Pessoa
+O109,O125,1,0,0,1,1,,,49,Undirected,Senado Federal,Organização,União Brasil,Organização
+O109,P129,1,0,0,1,1,,,49,Undirected,Senado Federal,Organização,André Mendonça,Pessoa
+O109,P139,1,0,0,1,1,,,49,Undirected,Senado Federal,Organização,Carlos Portinho,Pessoa
+O109,P140,1,0,0,1,1,,,49,Undirected,Senado Federal,Organização,Ciro Nogueira,Pessoa
+O109,P141,1,0,0,1,1,,,49,Undirected,Senado Federal,Organização,Cristiano Zanin,Pessoa
+O109,P181,1,0,0,1,1,,,49,Undirected,Senado Federal,Organização,Luiz Inácio Lula da Silva,Pessoa
+O109,P188,1,0,0,1,1,,,49,Undirected,Senado Federal,Organização,Mecias de Jesus,Pessoa
+O109,P198,1,0,0,1,1,,,49,Undirected,Senado Federal,Organização,Plínio Valério,Pessoa
+O109,P213,1,0,0,1,1,,,49,Undirected,Senado Federal,Organização,Sergio Moro,Pessoa
+O109,P222,1,0,0,1,1,,,49,Undirected,Senado Federal,Organização,Zanin,Pessoa
+O110,O114,1,0,0,1,1,,,47,Undirected,Serasa,Organização,Stellantis,Organização
+O110,P169,1,0,0,1,1,,,47,Undirected,Serasa,Organização,Jair Bolsonaro,Pessoa
+O110,P181,1,0,0,1,1,,,47,Undirected,Serasa,Organização,Luiz Inácio Lula da Silva,Pessoa
+O111,O122,1,0,1,0,1,,18,,Undirected,Smith College,Organização,Universidade de Washington,Organização
+O111,O123,1,0,1,0,1,,18,,Undirected,Smith College,Organização,Universidade de Yale,Organização
+O112,P221,1,0,1,0,1,,13,,Undirected,Snap,Organização,Young,Pessoa
+O114,P169,1,0,0,1,1,,,47,Undirected,Stellantis,Organização,Jair Bolsonaro,Pessoa
+O114,P181,1,0,0,1,1,,,47,Undirected,Stellantis,Organização,Luiz Inácio Lula da Silva,Pessoa
+O115,O118,1,0,0,1,1,,,72,Undirected,Supremo Tribunal Federal,Organização,Tribunal Superior Eleitoral,Organização
+O115,O125,1,0,0,1,1,,,2,Undirected,Supremo Tribunal Federal,Organização,União Brasil,Organização
+O115,P128,1,0,0,1,1,,,58,Undirected,Supremo Tribunal Federal,Organização,Anderson Torres,Pessoa
+O115,P132,1,0,0,1,1,,,72,Undirected,Supremo Tribunal Federal,Organização,Ari Vequi,Pessoa
+O115,P133,1,0,0,1,1,,,34,Undirected,Supremo Tribunal Federal,Organização,Arthur Lira,Pessoa
+O115,P134,1,0,0,1,1,,,2,Undirected,Supremo Tribunal Federal,Organização,Arthur Maia,Pessoa
+O115,P142,1,0,0,1,1,,,19,Undirected,Supremo Tribunal Federal,Organização,Cármen Lúcia,Pessoa
+O115,P147,1,0,0,1,1,,,72,Undirected,Supremo Tribunal Federal,Organização,Deltan Dallagnol,Pessoa
+O115,P150,1,0,0,1,1,,,19,Undirected,Supremo Tribunal Federal,Organização,Dias Toffoli,Pessoa
+O115,P153,1,0,0,1,1,,,19,Undirected,Supremo Tribunal Federal,Organização,Edson Fachin,Pessoa
+O115,P157,1,0,0,1,1,,,72,Undirected,Supremo Tribunal Federal,Organização,Fernando Francischini,Pessoa
+O115,P158,1,0,0,1,1,,,2,Undirected,Supremo Tribunal Federal,Organização,Flávio Dino,Pessoa
+O115,P159,1,0,0,1,1,,,58,Undirected,Supremo Tribunal Federal,Organização,Flávio Reis,Pessoa
+O115,P161,1,0,0,1,1,,,2,Undirected,Supremo Tribunal Federal,Organização,G. Dias,Pessoa
+O115,P169,1,0,0,1,1,,,2,Undirected,Supremo Tribunal Federal,Organização,Jair Bolsonaro,Pessoa
+O115,P170,1,0,0,1,1,,,2,Undirected,Supremo Tribunal Federal,Organização,Jean Lawand Júnior,Pessoa
+O115,P175,1,0,0,1,1,,,2,Undirected,Supremo Tribunal Federal,Organização,Lawand,Pessoa
+O115,P177,1,0,0,1,1,,,34,Undirected,Supremo Tribunal Federal,Organização,Luciano Cavalcante,Pessoa
+O115,P179,1,0,0,1,1,,,72,Undirected,Supremo Tribunal Federal,Organização,Luciano Hang,Pessoa
+O115,P183,1,0,0,1,1,,,2,Undirected,Supremo Tribunal Federal,Organização,Marco Edson Gonçalves Dias,Pessoa
+O115,P187,1,0,0,1,1,,,2,Undirected,Supremo Tribunal Federal,Organização,Mauro Cid,Pessoa
+O115,P194,1,0,0,1,1,,,72,Undirected,Supremo Tribunal Federal,Organização,Nunes Marques,Pessoa
+O115,P199,1,0,0,1,1,,,2,Undirected,Supremo Tribunal Federal,Organização,Randolfe Rodrigues,Pessoa
+O115,P200,1,0,0,1,1,,,34,Undirected,Supremo Tribunal Federal,Organização,Renan Calheiros,Pessoa
+O115,P212,1,0,0,1,1,,,2,Undirected,Supremo Tribunal Federal,Organização,Saulo Moura da Cunha,Pessoa
+O115,P219,1,0,0,1,1,,,72,Undirected,Supremo Tribunal Federal,Organização,Valdevan Noventa,Pessoa
+O116,O118,1,0,0,1,1,,,38,Undirected,TV Brasil,Organização,Tribunal Superior Eleitoral,Organização
+O116,P137,1,0,0,1,1,,,38,Undirected,TV Brasil,Organização,Braga Netto,Pessoa
+O116,P142,1,0,0,1,1,,,38,Undirected,TV Brasil,Organização,Cármen Lúcia,Pessoa
+O116,P169,1,0,0,1,1,,,38,Undirected,TV Brasil,Organização,Jair Bolsonaro,Pessoa
+O117,P154,1,0,0,1,1,,,67,Undirected,Tribunal Regional Federal da 4ª Região,Organização,Eduardo Appio,Pessoa
+O118,P132,1,0,0,1,1,,,72,Undirected,Tribunal Superior Eleitoral,Organização,Ari Vequi,Pessoa
+O118,P137,1,0,0,1,1,,,38,Undirected,Tribunal Superior Eleitoral,Organização,Braga Netto,Pessoa
+O118,P142,1,0,0,1,1,,,38,Undirected,Tribunal Superior Eleitoral,Organização,Cármen Lúcia,Pessoa
+O118,P147,1,0,0,1,1,,,72,Undirected,Tribunal Superior Eleitoral,Organização,Deltan Dallagnol,Pessoa
+O118,P157,1,0,0,1,1,,,72,Undirected,Tribunal Superior Eleitoral,Organização,Fernando Francischini,Pessoa
+O118,P179,1,0,0,1,1,,,72,Undirected,Tribunal Superior Eleitoral,Organização,Luciano Hang,Pessoa
+O118,P181,1,0,0,1,1,,,46,Undirected,Tribunal Superior Eleitoral,Organização,Luiz Inácio Lula da Silva,Pessoa
+O118,P191,1,0,0,1,1,,,46,Undirected,Tribunal Superior Eleitoral,Organização,Michele Bolsonaro,Pessoa
+O118,P194,1,0,0,1,1,,,72,Undirected,Tribunal Superior Eleitoral,Organização,Nunes Marques,Pessoa
+O118,P207,1,0,0,1,1,,,46,Undirected,Tribunal Superior Eleitoral,Organização,Romeu Zema,Pessoa
+O118,P215,1,0,0,1,1,,,46,Undirected,Tribunal Superior Eleitoral,Organização,Tarcísio de Freitas,Pessoa
+O118,P219,1,0,0,1,1,,,72,Undirected,Tribunal Superior Eleitoral,Organização,Valdevan Noventa,Pessoa
+O119,P155,1,0,1,0,1,,65,,Undirected,Uber,Organização,Eduardo Lima de Souza,Pessoa
+O120,P160,1,1,0,0,1,14,,,Undirected,Universidade Norueguesa de Ciência e Tecnologia,Organização,Frode Stenseng,Pessoa
+O122,O123,1,0,1,0,1,,18,,Undirected,Universidade de Washington,Organização,Universidade de Yale,Organização
+O124,P127,1,0,0,1,1,,,6,Undirected,União (ente federativo),Organização,Alexandre de Moraes,Pessoa
+O124,P129,1,0,0,1,1,,,6,Undirected,União (ente federativo),Organização,André Mendonça,Pessoa
+O124,P153,1,0,0,1,1,,,6,Undirected,União (ente federativo),Organização,Edson Fachin,Pessoa
+O124,P194,1,0,0,1,1,,,6,Undirected,União (ente federativo),Organização,Nunes Marques,Pessoa
+O125,P129,1,0,0,1,1,,,49,Undirected,União Brasil,Organização,André Mendonça,Pessoa
+O125,P134,1,0,0,1,1,,,2,Undirected,União Brasil,Organização,Arthur Maia,Pessoa
+O125,P139,1,0,0,1,1,,,49,Undirected,União Brasil,Organização,Carlos Portinho,Pessoa
+O125,P140,1,0,0,1,1,,,49,Undirected,União Brasil,Organização,Ciro Nogueira,Pessoa
+O125,P141,1,0,0,1,1,,,49,Undirected,União Brasil,Organização,Cristiano Zanin,Pessoa
+O125,P144,1,0,0,1,1,,,32,Undirected,União Brasil,Organização,Daniela Carneiro,Pessoa
+O125,P158,1,0,0,1,1,,,2,Undirected,União Brasil,Organização,Flávio Dino,Pessoa
+O125,P161,1,0,0,1,1,,,2,Undirected,União Brasil,Organização,G. Dias,Pessoa
+O125,P169,1,0,0,1,1,,,2,Undirected,União Brasil,Organização,Jair Bolsonaro,Pessoa
+O125,P170,1,0,0,1,1,,,2,Undirected,União Brasil,Organização,Jean Lawand Júnior,Pessoa
+O125,P173,1,0,0,1,1,,,32,Undirected,União Brasil,Organização,Juscelino Filho,Pessoa
+O125,P175,1,0,0,1,1,,,2,Undirected,União Brasil,Organização,Lawand,Pessoa
+O125,P183,1,0,0,1,1,,,2,Undirected,União Brasil,Organização,Marco Edson Gonçalves Dias,Pessoa
+O125,P187,1,0,0,1,1,,,2,Undirected,União Brasil,Organização,Mauro Cid,Pessoa
+O125,P188,1,0,0,1,1,,,49,Undirected,União Brasil,Organização,Mecias de Jesus,Pessoa
+O125,P198,1,0,0,1,1,,,49,Undirected,União Brasil,Organização,Plínio Valério,Pessoa
+O125,P199,1,0,0,1,1,,,2,Undirected,União Brasil,Organização,Randolfe Rodrigues,Pessoa
+O125,P212,1,0,0,1,1,,,2,Undirected,União Brasil,Organização,Saulo Moura da Cunha,Pessoa
+O125,P213,1,0,0,1,1,,,49,Undirected,União Brasil,Organização,Sergio Moro,Pessoa
+O125,P220,1,0,0,1,1,,,32,Undirected,União Brasil,Organização,Waldez Góes,Pessoa
+O125,P222,1,0,0,1,1,,,49,Undirected,União Brasil,Organização,Zanin,Pessoa
+P127,P128,1,0,0,1,1,,,58,Undirected,Alexandre de Moraes,Pessoa,Anderson Torres,Pessoa
+P127,P129,1,0,0,1,1,,,6,Undirected,Alexandre de Moraes,Pessoa,André Mendonça,Pessoa
+P127,P142,1,0,0,1,1,,,19,Undirected,Alexandre de Moraes,Pessoa,Cármen Lúcia,Pessoa
+P127,P150,1,0,0,1,1,,,19,Undirected,Alexandre de Moraes,Pessoa,Dias Toffoli,Pessoa
+P127,P159,1,0,0,1,1,,,58,Undirected,Alexandre de Moraes,Pessoa,Flávio Reis,Pessoa
+P127,P181,1,0,0,1,1,,,58,Undirected,Alexandre de Moraes,Pessoa,Luiz Inácio Lula da Silva,Pessoa
+P127,P194,1,0,0,1,1,,,6,Undirected,Alexandre de Moraes,Pessoa,Nunes Marques,Pessoa
+P128,P159,1,0,0,1,1,,,58,Undirected,Anderson Torres,Pessoa,Flávio Reis,Pessoa
+P128,P181,1,0,0,1,1,,,58,Undirected,Anderson Torres,Pessoa,Luiz Inácio Lula da Silva,Pessoa
+P129,P139,1,0,0,1,1,,,49,Undirected,André Mendonça,Pessoa,Carlos Portinho,Pessoa
+P129,P140,1,0,0,1,1,,,49,Undirected,André Mendonça,Pessoa,Ciro Nogueira,Pessoa
+P129,P141,1,0,0,1,1,,,49,Undirected,André Mendonça,Pessoa,Cristiano Zanin,Pessoa
+P129,P153,1,0,0,1,1,,,6,Undirected,André Mendonça,Pessoa,Edson Fachin,Pessoa
+P129,P181,1,0,0,1,1,,,49,Undirected,André Mendonça,Pessoa,Luiz Inácio Lula da Silva,Pessoa
+P129,P188,1,0,0,1,1,,,49,Undirected,André Mendonça,Pessoa,Mecias de Jesus,Pessoa
+P129,P194,1,0,0,1,1,,,6,Undirected,André Mendonça,Pessoa,Nunes Marques,Pessoa
+P129,P198,1,0,0,1,1,,,49,Undirected,André Mendonça,Pessoa,Plínio Valério,Pessoa
+P129,P213,1,0,0,1,1,,,49,Undirected,André Mendonça,Pessoa,Sergio Moro,Pessoa
+P129,P222,1,0,0,1,1,,,49,Undirected,André Mendonça,Pessoa,Zanin,Pessoa
+P130,P151,1,0,0,1,1,,,20,Undirected,Antonio Carlos Rodrigues,Pessoa,Dilma Rousseff,Pessoa
+P130,P169,1,0,0,1,1,,,20,Undirected,Antonio Carlos Rodrigues,Pessoa,Jair Bolsonaro,Pessoa
+P130,P186,1,0,0,1,1,,,20,Undirected,Antonio Carlos Rodrigues,Pessoa,Marta Suplicy,Pessoa
+P130,P202,1,0,0,1,1,,,20,Undirected,Antonio Carlos Rodrigues,Pessoa,Ricardo Nunes,Pessoa
+P130,P203,1,0,0,1,1,,,20,Undirected,Antonio Carlos Rodrigues,Pessoa,Ricardo Salles,Pessoa
+P131,P167,1,0,1,0,1,,64,,Undirected,Antonio Guterres,Pessoa,Iban Ameztoy,Pessoa
+P132,P147,1,0,0,1,1,,,72,Undirected,Ari Vequi,Pessoa,Deltan Dallagnol,Pessoa
+P132,P157,1,0,0,1,1,,,72,Undirected,Ari Vequi,Pessoa,Fernando Francischini,Pessoa
+P132,P179,1,0,0,1,1,,,72,Undirected,Ari Vequi,Pessoa,Luciano Hang,Pessoa
+P132,P194,1,0,0,1,1,,,72,Undirected,Ari Vequi,Pessoa,Nunes Marques,Pessoa
+P132,P219,1,0,0,1,1,,,72,Undirected,Ari Vequi,Pessoa,Valdevan Noventa,Pessoa
+P133,P135,1,0,0,1,1,,,62,Undirected,Arthur Lira,Pessoa,Benedito de Lira,Pessoa
+P133,P177,1,0,0,1,1,,,34,Undirected,Arthur Lira,Pessoa,Luciano Cavalcante,Pessoa
+P133,P178,1,0,0,1,1,,,62,Undirected,Arthur Lira,Pessoa,Luciano Ferreira Cavalcante,Pessoa
+P133,P181,1,0,0,1,1,,,34,Undirected,Arthur Lira,Pessoa,Luiz Inácio Lula da Silva,Pessoa
+P133,P200,1,0,0,1,1,,,34,Undirected,Arthur Lira,Pessoa,Renan Calheiros,Pessoa
+P134,P158,1,0,0,1,1,,,2,Undirected,Arthur Maia,Pessoa,Flávio Dino,Pessoa
+P134,P161,1,0,0,1,1,,,2,Undirected,Arthur Maia,Pessoa,G. Dias,Pessoa
+P134,P169,1,0,0,1,1,,,2,Undirected,Arthur Maia,Pessoa,Jair Bolsonaro,Pessoa
+P134,P170,1,0,0,1,1,,,2,Undirected,Arthur Maia,Pessoa,Jean Lawand Júnior,Pessoa
+P134,P175,1,0,0,1,1,,,2,Undirected,Arthur Maia,Pessoa,Lawand,Pessoa
+P134,P183,1,0,0,1,1,,,2,Undirected,Arthur Maia,Pessoa,Marco Edson Gonçalves Dias,Pessoa
+P134,P187,1,0,0,1,1,,,2,Undirected,Arthur Maia,Pessoa,Mauro Cid,Pessoa
+P134,P199,1,0,0,1,1,,,2,Undirected,Arthur Maia,Pessoa,Randolfe Rodrigues,Pessoa
+P134,P212,1,0,0,1,1,,,2,Undirected,Arthur Maia,Pessoa,Saulo Moura da Cunha,Pessoa
+P135,P178,1,0,0,1,1,,,62,Undirected,Benedito de Lira,Pessoa,Luciano Ferreira Cavalcante,Pessoa
+P136,P208,1,0,1,0,1,,56,,Undirected,Bob Iger,Pessoa,Ron DeSantis,Pessoa
+P137,P142,1,0,0,1,1,,,38,Undirected,Braga Netto,Pessoa,Cármen Lúcia,Pessoa
+P137,P169,1,0,0,1,1,,,38,Undirected,Braga Netto,Pessoa,Jair Bolsonaro,Pessoa
+P138,P185,1,1,0,0,1,33,,,Undirected,Carlos Fávaro,Pessoa,Marina Silva,Pessoa
+P138,P195,1,1,0,0,1,33,,,Undirected,Carlos Fávaro,Pessoa,Nísia Trindade,Pessoa
+P139,P140,1,0,0,1,1,,,49,Undirected,Carlos Portinho,Pessoa,Ciro Nogueira,Pessoa
+P139,P141,1,0,0,1,1,,,49,Undirected,Carlos Portinho,Pessoa,Cristiano Zanin,Pessoa
+P139,P181,1,0,0,1,1,,,49,Undirected,Carlos Portinho,Pessoa,Luiz Inácio Lula da Silva,Pessoa
+P139,P188,1,0,0,1,1,,,49,Undirected,Carlos Portinho,Pessoa,Mecias de Jesus,Pessoa
+P139,P198,1,0,0,1,1,,,49,Undirected,Carlos Portinho,Pessoa,Plínio Valério,Pessoa
+P139,P213,1,0,0,1,1,,,49,Undirected,Carlos Portinho,Pessoa,Sergio Moro,Pessoa
+P139,P222,1,0,0,1,1,,,49,Undirected,Carlos Portinho,Pessoa,Zanin,Pessoa
+P140,P141,1,0,0,1,1,,,49,Undirected,Ciro Nogueira,Pessoa,Cristiano Zanin,Pessoa
+P140,P181,1,0,0,1,1,,,49,Undirected,Ciro Nogueira,Pessoa,Luiz Inácio Lula da Silva,Pessoa
+P140,P188,1,0,0,1,1,,,49,Undirected,Ciro Nogueira,Pessoa,Mecias de Jesus,Pessoa
+P140,P198,1,0,0,1,1,,,49,Undirected,Ciro Nogueira,Pessoa,Plínio Valério,Pessoa
+P140,P213,1,0,0,1,1,,,49,Undirected,Ciro Nogueira,Pessoa,Sergio Moro,Pessoa
+P140,P222,1,0,0,1,1,,,49,Undirected,Ciro Nogueira,Pessoa,Zanin,Pessoa
+P141,P181,1,0,0,1,1,,,49,Undirected,Cristiano Zanin,Pessoa,Luiz Inácio Lula da Silva,Pessoa
+P141,P188,1,0,0,1,1,,,49,Undirected,Cristiano Zanin,Pessoa,Mecias de Jesus,Pessoa
+P141,P198,1,0,0,1,1,,,49,Undirected,Cristiano Zanin,Pessoa,Plínio Valério,Pessoa
+P141,P213,1,0,0,1,1,,,49,Undirected,Cristiano Zanin,Pessoa,Sergio Moro,Pessoa
+P141,P222,1,0,0,1,1,,,49,Undirected,Cristiano Zanin,Pessoa,Zanin,Pessoa
+P142,P150,1,0,0,1,1,,,19,Undirected,Cármen Lúcia,Pessoa,Dias Toffoli,Pessoa
+P142,P153,1,0,0,1,1,,,19,Undirected,Cármen Lúcia,Pessoa,Edson Fachin,Pessoa
+P142,P169,1,0,0,1,1,,,38,Undirected,Cármen Lúcia,Pessoa,Jair Bolsonaro,Pessoa
+P144,P173,1,0,0,1,1,,,32,Undirected,Daniela Carneiro,Pessoa,Juscelino Filho,Pessoa
+P144,P181,1,0,0,1,1,,,32,Undirected,Daniela Carneiro,Pessoa,Luiz Inácio Lula da Silva,Pessoa
+P144,P220,1,0,0,1,1,,,32,Undirected,Daniela Carneiro,Pessoa,Waldez Góes,Pessoa
+P145,P196,1,0,1,0,1,,22,,Undirected,Danielle Coffey,Pessoa,Pablo Rodriguez,Pessoa
+P146,P148,1,0,1,0,1,,29,,Undirected,Darren Orbach,Pessoa,Denver Coleman,Pessoa
+P146,P174,1,0,1,0,1,,29,,Undirected,Darren Orbach,Pessoa,Kenyatta Coleman,Pessoa
+P147,P157,1,0,0,1,1,,,72,Undirected,Deltan Dallagnol,Pessoa,Fernando Francischini,Pessoa
+P147,P179,1,0,0,1,1,,,72,Undirected,Deltan Dallagnol,Pessoa,Luciano Hang,Pessoa
+P147,P194,1,0,0,1,1,,,72,Undirected,Deltan Dallagnol,Pessoa,Nunes Marques,Pessoa
+P147,P219,1,0,0,1,1,,,72,Undirected,Deltan Dallagnol,Pessoa,Valdevan Noventa,Pessoa
+P148,P174,1,0,1,0,1,,29,,Undirected,Denver Coleman,Pessoa,Kenyatta Coleman,Pessoa
+P149,P164,1,1,0,0,1,17,,,Undirected,Diahnne Abbott,Pessoa,Grace Hightower,Pessoa
+P149,P205,1,1,0,0,1,17,,,Undirected,Diahnne Abbott,Pessoa,Robert De Niro,Pessoa
+P149,P218,1,1,0,0,1,17,,,Undirected,Diahnne Abbott,Pessoa,Toukie Smith,Pessoa
+P150,P153,1,0,0,1,1,,,19,Undirected,Dias Toffoli,Pessoa,Edson Fachin,Pessoa
+P151,P169,1,0,0,1,1,,,20,Undirected,Dilma Rousseff,Pessoa,Jair Bolsonaro,Pessoa
+P151,P186,1,0,0,1,1,,,20,Undirected,Dilma Rousseff,Pessoa,Marta Suplicy,Pessoa
+P151,P202,1,0,0,1,1,,,20,Undirected,Dilma Rousseff,Pessoa,Ricardo Nunes,Pessoa
+P151,P203,1,0,0,1,1,,,20,Undirected,Dilma Rousseff,Pessoa,Ricardo Salles,Pessoa
+P153,P194,1,0,0,1,1,,,6,Undirected,Edson Fachin,Pessoa,Nunes Marques,Pessoa
+P156,P173,1,0,0,1,1,,,10,Undirected,Fernando Fialho,Pessoa,Juscelino Filho,Pessoa
+P156,P209,1,0,0,1,1,,,10,Undirected,Fernando Fialho,Pessoa,Roseana Sarney,Pessoa
+P157,P179,1,0,0,1,1,,,72,Undirected,Fernando Francischini,Pessoa,Luciano Hang,Pessoa
+P157,P194,1,0,0,1,1,,,72,Undirected,Fernando Francischini,Pessoa,Nunes Marques,Pessoa
+P157,P219,1,0,0,1,1,,,72,Undirected,Fernando Francischini,Pessoa,Valdevan Noventa,Pessoa
+P158,P161,1,0,0,1,1,,,2,Undirected,Flávio Dino,Pessoa,G. Dias,Pessoa
+P158,P169,1,0,0,1,1,,,2,Undirected,Flávio Dino,Pessoa,Jair Bolsonaro,Pessoa
+P158,P170,1,0,0,1,1,,,2,Undirected,Flávio Dino,Pessoa,Jean Lawand Júnior,Pessoa
+P158,P175,1,0,0,1,1,,,2,Undirected,Flávio Dino,Pessoa,Lawand,Pessoa
+P158,P183,1,0,0,1,1,,,2,Undirected,Flávio Dino,Pessoa,Marco Edson Gonçalves Dias,Pessoa
+P158,P187,1,0,0,1,1,,,2,Undirected,Flávio Dino,Pessoa,Mauro Cid,Pessoa
+P158,P199,1,0,0,1,1,,,2,Undirected,Flávio Dino,Pessoa,Randolfe Rodrigues,Pessoa
+P158,P212,1,0,0,1,1,,,2,Undirected,Flávio Dino,Pessoa,Saulo Moura da Cunha,Pessoa
+P159,P181,1,0,0,1,1,,,58,Undirected,Flávio Reis,Pessoa,Luiz Inácio Lula da Silva,Pessoa
+P161,P169,1,0,0,1,1,,,2,Undirected,G. Dias,Pessoa,Jair Bolsonaro,Pessoa
+P161,P170,1,0,0,1,1,,,2,Undirected,G. Dias,Pessoa,Jean Lawand Júnior,Pessoa
+P161,P175,1,0,0,1,1,,,2,Undirected,G. Dias,Pessoa,Lawand,Pessoa
+P161,P183,1,0,0,1,1,,,2,Undirected,G. Dias,Pessoa,Marco Edson Gonçalves Dias,Pessoa
+P161,P187,1,0,0,1,1,,,2,Undirected,G. Dias,Pessoa,Mauro Cid,Pessoa
+P161,P199,1,0,0,1,1,,,2,Undirected,G. Dias,Pessoa,Randolfe Rodrigues,Pessoa
+P161,P212,1,0,0,1,1,,,2,Undirected,G. Dias,Pessoa,Saulo Moura da Cunha,Pessoa
+P162,P181,1,0,0,1,1,,,73,Undirected,Geraldo Alckmin,Pessoa,Luiz Inácio Lula da Silva,Pessoa
+P163,P171,1,0,0,1,1,,,9,Undirected,Gonçalves Dias,Pessoa,José Múcio,Pessoa
+P163,P181,1,0,0,1,1,,,9,Undirected,Gonçalves Dias,Pessoa,Luiz Inácio Lula da Silva,Pessoa
+P163,P184,1,0,0,1,1,,,9,Undirected,Gonçalves Dias,Pessoa,Marcos Antônio Amaro dos Santos,Pessoa
+P163,P201,1,0,0,1,1,,,9,Undirected,Gonçalves Dias,Pessoa,Ricardo Cappelli,Pessoa
+P163,P217,1,0,0,1,1,,,9,Undirected,Gonçalves Dias,Pessoa,Tomás Paiva,Pessoa
+P164,P205,1,1,0,0,1,17,,,Undirected,Grace Hightower,Pessoa,Robert De Niro,Pessoa
+P164,P218,1,1,0,0,1,17,,,Undirected,Grace Hightower,Pessoa,Toukie Smith,Pessoa
+P165,P168,1,0,1,0,1,,52,,Undirected,Greg Brockman,Pessoa,Ilya Sutskever,Pessoa
+P165,P211,1,0,1,0,1,,52,,Undirected,Greg Brockman,Pessoa,Sam Altman,Pessoa
+P168,P211,1,0,1,0,1,,52,,Undirected,Ilya Sutskever,Pessoa,Sam Altman,Pessoa
+P169,P170,1,0,0,1,1,,,2,Undirected,Jair Bolsonaro,Pessoa,Jean Lawand Júnior,Pessoa
+P169,P175,1,0,0,1,1,,,2,Undirected,Jair Bolsonaro,Pessoa,Lawand,Pessoa
+P169,P183,1,0,0,1,1,,,2,Undirected,Jair Bolsonaro,Pessoa,Marco Edson Gonçalves Dias,Pessoa
+P169,P186,1,0,0,1,1,,,20,Undirected,Jair Bolsonaro,Pessoa,Marta Suplicy,Pessoa
+P169,P187,1,0,0,1,1,,,2,Undirected,Jair Bolsonaro,Pessoa,Mauro Cid,Pessoa
+P169,P191,1,0,0,1,1,,,46,Undirected,Jair Bolsonaro,Pessoa,Michele Bolsonaro,Pessoa
+P169,P199,1,0,0,1,1,,,2,Undirected,Jair Bolsonaro,Pessoa,Randolfe Rodrigues,Pessoa
+P169,P202,1,0,0,1,1,,,20,Undirected,Jair Bolsonaro,Pessoa,Ricardo Nunes,Pessoa
+P169,P203,1,0,0,1,1,,,20,Undirected,Jair Bolsonaro,Pessoa,Ricardo Salles,Pessoa
+P169,P207,1,0,0,1,1,,,46,Undirected,Jair Bolsonaro,Pessoa,Romeu Zema,Pessoa
+P169,P212,1,0,0,1,1,,,2,Undirected,Jair Bolsonaro,Pessoa,Saulo Moura da Cunha,Pessoa
+P169,P215,1,0,0,1,1,,,46,Undirected,Jair Bolsonaro,Pessoa,Tarcísio de Freitas,Pessoa
+P170,P175,1,0,0,1,1,,,2,Undirected,Jean Lawand Júnior,Pessoa,Lawand,Pessoa
+P170,P183,1,0,0,1,1,,,2,Undirected,Jean Lawand Júnior,Pessoa,Marco Edson Gonçalves Dias,Pessoa
+P170,P187,1,0,0,1,1,,,2,Undirected,Jean Lawand Júnior,Pessoa,Mauro Cid,Pessoa
+P170,P199,1,0,0,1,1,,,2,Undirected,Jean Lawand Júnior,Pessoa,Randolfe Rodrigues,Pessoa
+P170,P212,1,0,0,1,1,,,2,Undirected,Jean Lawand Júnior,Pessoa,Saulo Moura da Cunha,Pessoa
+P171,P181,1,0,0,1,1,,,9,Undirected,José Múcio,Pessoa,Luiz Inácio Lula da Silva,Pessoa
+P171,P184,1,0,0,1,1,,,9,Undirected,José Múcio,Pessoa,Marcos Antônio Amaro dos Santos,Pessoa
+P171,P201,1,0,0,1,1,,,9,Undirected,José Múcio,Pessoa,Ricardo Cappelli,Pessoa
+P171,P217,1,0,0,1,1,,,9,Undirected,José Múcio,Pessoa,Tomás Paiva,Pessoa
+P173,P181,1,0,0,1,1,,,32,Undirected,Juscelino Filho,Pessoa,Luiz Inácio Lula da Silva,Pessoa
+P173,P209,1,0,0,1,1,,,10,Undirected,Juscelino Filho,Pessoa,Roseana Sarney,Pessoa
+P173,P220,1,0,0,1,1,,,32,Undirected,Juscelino Filho,Pessoa,Waldez Góes,Pessoa
+P175,P183,1,0,0,1,1,,,2,Undirected,Lawand,Pessoa,Marco Edson Gonçalves Dias,Pessoa
+P175,P187,1,0,0,1,1,,,2,Undirected,Lawand,Pessoa,Mauro Cid,Pessoa
+P175,P199,1,0,0,1,1,,,2,Undirected,Lawand,Pessoa,Randolfe Rodrigues,Pessoa
+P175,P212,1,0,0,1,1,,,2,Undirected,Lawand,Pessoa,Saulo Moura da Cunha,Pessoa
+P177,P181,1,0,0,1,1,,,34,Undirected,Luciano Cavalcante,Pessoa,Luiz Inácio Lula da Silva,Pessoa
+P177,P200,1,0,0,1,1,,,34,Undirected,Luciano Cavalcante,Pessoa,Renan Calheiros,Pessoa
+P179,P194,1,0,0,1,1,,,72,Undirected,Luciano Hang,Pessoa,Nunes Marques,Pessoa
+P179,P219,1,0,0,1,1,,,72,Undirected,Luciano Hang,Pessoa,Valdevan Noventa,Pessoa
+P180,P182,1,1,0,0,1,42,,,Undirected,Luiz Artur Caldeira,Pessoa,Marcelo Gomes,Pessoa
+P181,P184,1,0,0,1,1,,,9,Undirected,Luiz Inácio Lula da Silva,Pessoa,Marcos Antônio Amaro dos Santos,Pessoa
+P181,P188,1,0,0,1,1,,,49,Undirected,Luiz Inácio Lula da Silva,Pessoa,Mecias de Jesus,Pessoa
+P181,P191,1,0,0,1,1,,,46,Undirected,Luiz Inácio Lula da Silva,Pessoa,Michele Bolsonaro,Pessoa
+P181,P198,1,0,0,1,1,,,49,Undirected,Luiz Inácio Lula da Silva,Pessoa,Plínio Valério,Pessoa
+P181,P200,1,0,0,1,1,,,34,Undirected,Luiz Inácio Lula da Silva,Pessoa,Renan Calheiros,Pessoa
+P181,P201,1,0,0,1,1,,,9,Undirected,Luiz Inácio Lula da Silva,Pessoa,Ricardo Cappelli,Pessoa
+P181,P207,1,0,0,1,1,,,46,Undirected,Luiz Inácio Lula da Silva,Pessoa,Romeu Zema,Pessoa
+P181,P213,1,0,0,1,1,,,49,Undirected,Luiz Inácio Lula da Silva,Pessoa,Sergio Moro,Pessoa
+P181,P215,1,0,0,1,1,,,46,Undirected,Luiz Inácio Lula da Silva,Pessoa,Tarcísio de Freitas,Pessoa
+P181,P217,1,0,0,1,1,,,9,Undirected,Luiz Inácio Lula da Silva,Pessoa,Tomás Paiva,Pessoa
+P181,P220,1,0,0,1,1,,,32,Undirected,Luiz Inácio Lula da Silva,Pessoa,Waldez Góes,Pessoa
+P181,P222,1,0,0,1,1,,,49,Undirected,Luiz Inácio Lula da Silva,Pessoa,Zanin,Pessoa
+P183,P187,1,0,0,1,1,,,2,Undirected,Marco Edson Gonçalves Dias,Pessoa,Mauro Cid,Pessoa
+P183,P199,1,0,0,1,1,,,2,Undirected,Marco Edson Gonçalves Dias,Pessoa,Randolfe Rodrigues,Pessoa
+P183,P212,1,0,0,1,1,,,2,Undirected,Marco Edson Gonçalves Dias,Pessoa,Saulo Moura da Cunha,Pessoa
+P184,P201,1,0,0,1,1,,,9,Undirected,Marcos Antônio Amaro dos Santos,Pessoa,Ricardo Cappelli,Pessoa
+P184,P217,1,0,0,1,1,,,9,Undirected,Marcos Antônio Amaro dos Santos,Pessoa,Tomás Paiva,Pessoa
+P185,P195,1,1,0,0,1,33,,,Undirected,Marina Silva,Pessoa,Nísia Trindade,Pessoa
+P186,P202,1,0,0,1,1,,,20,Undirected,Marta Suplicy,Pessoa,Ricardo Nunes,Pessoa
+P186,P203,1,0,0,1,1,,,20,Undirected,Marta Suplicy,Pessoa,Ricardo Salles,Pessoa
+P187,P199,1,0,0,1,1,,,2,Undirected,Mauro Cid,Pessoa,Randolfe Rodrigues,Pessoa
+P187,P212,1,0,0,1,1,,,2,Undirected,Mauro Cid,Pessoa,Saulo Moura da Cunha,Pessoa
+P188,P198,1,0,0,1,1,,,49,Undirected,Mecias de Jesus,Pessoa,Plínio Valério,Pessoa
+P188,P213,1,0,0,1,1,,,49,Undirected,Mecias de Jesus,Pessoa,Sergio Moro,Pessoa
+P188,P222,1,0,0,1,1,,,49,Undirected,Mecias de Jesus,Pessoa,Zanin,Pessoa
+P189,P192,1,1,0,0,1,71,,,Undirected,Michael Meaney,Pessoa,Moshe Szyf,Pessoa
+P190,P216,1,1,0,0,1,59,,,Undirected,Michael Ryan,Pessoa,Tedros Adhanom Ghebreyesus,Pessoa
+P191,P207,1,0,0,1,1,,,46,Undirected,Michele Bolsonaro,Pessoa,Romeu Zema,Pessoa
+P191,P215,1,0,0,1,1,,,46,Undirected,Michele Bolsonaro,Pessoa,Tarcísio de Freitas,Pessoa
+P194,P219,1,0,0,1,1,,,72,Undirected,Nunes Marques,Pessoa,Valdevan Noventa,Pessoa
+P198,P213,1,0,0,1,1,,,49,Undirected,Plínio Valério,Pessoa,Sergio Moro,Pessoa
+P198,P222,1,0,0,1,1,,,49,Undirected,Plínio Valério,Pessoa,Zanin,Pessoa
+P199,P212,1,0,0,1,1,,,2,Undirected,Randolfe Rodrigues,Pessoa,Saulo Moura da Cunha,Pessoa
+P201,P217,1,0,0,1,1,,,9,Undirected,Ricardo Cappelli,Pessoa,Tomás Paiva,Pessoa
+P202,P203,1,0,0,1,1,,,20,Undirected,Ricardo Nunes,Pessoa,Ricardo Salles,Pessoa
+P205,P218,1,1,0,0,1,17,,,Undirected,Robert De Niro,Pessoa,Toukie Smith,Pessoa
+P206,P214,1,0,0,1,1,,,31,Undirected,Rogério Carvalho,Pessoa,Silvinei Vasques,Pessoa
+P206,P223,1,0,0,1,1,,,31,Undirected,Rogério Carvalho,Pessoa,coronel Cid,Pessoa
+P207,P215,1,0,0,1,1,,,46,Undirected,Romeu Zema,Pessoa,Tarcísio de Freitas,Pessoa
+P213,P222,1,0,0,1,1,,,49,Undirected,Sergio Moro,Pessoa,Zanin,Pessoa
+P214,P223,1,0,0,1,1,,,31,Undirected,Silvinei Vasques,Pessoa,coronel Cid,Pessoa
